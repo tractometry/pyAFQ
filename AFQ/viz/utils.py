@@ -376,7 +376,7 @@ class PanelFigure:
                     y_coord,
                     x_coord,
                     subplot_label_pos,
-                    f"{chr(65 + self.subplot_count)}",
+                    f"{chr(97 + self.subplot_count)}",
                     this_pl_kwargs,
                 )
             )
