@@ -244,21 +244,23 @@ def read_callosum_templates(as_img=True, resample_to=False):
     return template_dict
 
 
-synthseg_remote_fnames = ["60017432", "62817277", "62900542"]
-
 synthseg_fnames = ["synthseg2.onnx", "synthseg2pc_only.onnx", "synthseg_hypo.onnx"]
 
 synthseg_md5_hashes = [
-    "c9e74653b96ce1725ec078bae4d63eb4",
-    "ab93a9160958f713dee6a5a63fd6fdd8",
-    "7f4908aebaed11b7edea12ba59a56e20",
+    "df32c1055baf5b5bc40e87f825a2aa72",
+    "499e64069f4b196a4ac48615b2798e96",
+    "ea640cdd5812f469e1a9b68715e4dec7",
 ]
 
-fetch_synthseg_models = _make_reusable_fetcher(
+synthseg_host = (
+    "https://github.com/tractometry/tractometry-data/releases/download/Synthseg_ONNX/"
+)
+
+fetch_synthseg_models = _make_fetcher(
     "fetch_synthseg_models",
     op.join(afq_home, "synthseg_onnx"),
-    baseurl,
-    synthseg_remote_fnames,
+    synthseg_host,
+    synthseg_fnames,
     synthseg_fnames,
     md5_list=synthseg_md5_hashes,
     doc="Download ONNX SynthSeg models",

@@ -85,6 +85,18 @@ def onnx_kwargs(
         options.enable_cpu_mem_arena = False
         options.enable_mem_pattern = False
 
+    if onnx_execution_provider == "CUDAExecutionProvider":
+        if hasattr(ort, "preload_dlls"):
+            ort.preload_dlls(cuda=True, cudnn=True)
+        onnx_execution_provider = (
+            "CUDAExecutionProvider",
+            {
+                "arena_extend_strategy": "kSameAsRequested",
+                "cudnn_conv_algo_search": "HEURISTIC",
+                "cudnn_conv_use_max_workspace": "0",
+            },
+        )
+
     onnx_kwargs = {"providers": [onnx_execution_provider], "sess_options": options}
 
     return {"onnx_kwargs": onnx_kwargs}

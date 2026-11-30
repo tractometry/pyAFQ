@@ -54,7 +54,7 @@ class SegmentedSFT:
             self.bundle_names.append(b_name)
 
         self.bundle_idxs = idxs
-        if len(this_tracking_idxs) > 1:
+        if len(this_tracking_idxs) > 0:
             self.this_tracking_idxs = this_tracking_idxs
         else:
             self.this_tracking_idxs = None
