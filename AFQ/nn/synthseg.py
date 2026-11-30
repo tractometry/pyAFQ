@@ -137,6 +137,14 @@ def _get_model(model_name, model_dir=None):
 
 
 def _hypo_crop(seg, roi_margin=12, rf_halo=24):
+    """
+    Compute an exact 3D crop around diencephalic anchor labels (third
+    ventricle, bilateral ventral DC, thalamus, and amygdala) for the
+    3-level hypothalamus U-Net (bounds divisible by 4, halo >= 22-voxel
+    receptive field radius). Returns ``(crop, dst, src)`` slice tuples
+    for cropping input and writing back the uncontaminated interior, or
+    ``None`` if no anchor labels are present.
+    """
     anchors = (
         SynthSegLabels.THIRD_VENTRICLE,
         SynthSegLabels.LEFT_VENTRAL_DC,
