@@ -1,3 +1,4 @@
+import gc
 import logging
 import os.path as op
 from enum import IntEnum
@@ -7,7 +8,7 @@ import numpy as np
 from scipy.ndimage import gaussian_filter
 from skimage.segmentation import find_boundaries
 
-from AFQ.data.fetch import afq_home, fetch_synthseg_models
+from AFQ.data.fetch import fetch_synthseg_models
 from AFQ.nn.utils import prepare_t1_for_nn, resample_output
 
 logger = logging.getLogger("AFQ")
@@ -123,19 +124,53 @@ class SynthSegLabels(IntEnum):
     RIGHT_HYPOTHALAMUS = 103
 
 
-def _get_model(model_name):
-    model_dir = op.join(afq_home, "synthseg_onnx")
+def _get_model(model_name, model_dir=None):
+    if model_dir is None:
+        _, model_dir = fetch_synthseg_models()
     model_dictionary = {
         "synthseg2": "synthseg2.onnx",
         "synthseg2pc": "synthseg2pc_only.onnx",
         "synthseg_hypo": "synthseg_hypo.onnx",
     }
 
-    model_fname = op.join(model_dir, model_dictionary[model_name])
-    if not op.exists(model_fname):
-        fetch_synthseg_models()
+    return op.join(model_dir, model_dictionary[model_name])
 
-    return model_fname
+
+def _hypo_crop(seg, roi_margin=12, rf_halo=24):
+    """
+    Compute an exact 3D crop around diencephalic anchor labels (third
+    ventricle, bilateral ventral DC, thalamus, and amygdala) for the
+    3-level hypothalamus U-Net (bounds divisible by 4, halo >= 22-voxel
+    receptive field radius). Returns ``(crop, dst, src)`` slice tuples
+    for cropping input and writing back the uncontaminated interior, or
+    ``None`` if no anchor labels are present.
+    """
+    anchors = (
+        SynthSegLabels.THIRD_VENTRICLE,
+        SynthSegLabels.LEFT_VENTRAL_DC,
+        SynthSegLabels.RIGHT_VENTRAL_DC,
+        SynthSegLabels.LEFT_THALAMUS,
+        SynthSegLabels.RIGHT_THALAMUS,
+        SynthSegLabels.LEFT_AMYGDALA,
+        SynthSegLabels.RIGHT_AMYGDALA,
+    )
+    nz = np.argwhere(np.isin(seg, anchors))
+    if nz.size == 0:
+        return None
+    lo, hi = nz.min(axis=0), nz.max(axis=0) + 1
+    crop, dst, src = [], [], []
+    for ax, n in enumerate(seg.shape):
+        c0 = max(0, ((int(lo[ax]) - roi_margin - rf_halo) // 4) * 4)
+        c1 = min(n, ((int(hi[ax]) + roi_margin + rf_halo + 3) // 4) * 4)
+        c1 = c0 + ((c1 - c0) // 4) * 4
+        v0 = 0 if c0 == 0 else c0 + 22  # exact 3-level U-Net RF radius
+        v1 = n if c1 == n else c1 - 22
+        if v1 <= v0:
+            return None
+        crop.append(slice(c0, c1))
+        dst.append(slice(v0, v1))
+        src.append(slice(v0 - c0, v1 - c0))
+    return tuple(crop), tuple(dst), tuple(src)
 
 
 def run_synthseg(
@@ -154,79 +189,77 @@ def run_synthseg(
         of any contrast and resolution without retraining." Medical image
         analysis 86 (2023): 102789.
     """
-    model = _get_model(model_name)
+    _, model_dir = fetch_synthseg_models()
+    model = _get_model(model_name, model_dir)
     t1_data, conformed_affine = prepare_t1_for_nn(t1_img)
 
-    image = t1_data.astype(np.float32)[None, ..., None]
+    image = t1_data.astype(np.float32)[None, None, ...]
+    del t1_data
 
     logger.info(f"Running {model_name}...")
     start_time = time()
     sess = ort.InferenceSession(model, **onnx_kwargs)
     input_name = sess.get_inputs()[0].name
     output_name = sess.get_outputs()[0].name
-    output_channels = sess.run([output_name], {input_name: image})[0]
+    output = sess.run([output_name], {input_name: image})[0][0].astype(np.uint8)
+    del sess
+    gc.collect()
     total_time = time() - start_time
     logger.info((f"Finished {model_name} in {total_time:.2f} seconds."))
 
-    output = output_channels.argmax(axis=4)[0].astype(np.uint8)
-
     if parc_cortex:
-        parc_model = _get_model("synthseg2pc")
-
-        cortex_mask = np.zeros((1, 256, 256, 256, 2), dtype=np.float32)
-        cortex_mask[0, ..., 0] = np.where(
-            (output == SynthSegLabels.LEFT_CEREBRAL_CORTEX)
-            | (output == SynthSegLabels.RIGHT_CEREBRAL_CORTEX),
-            0,
-            1,
+        parc_model = _get_model("synthseg2pc", model_dir)
+        cortex_mask = (output == SynthSegLabels.LEFT_CEREBRAL_CORTEX) | (
+            output == SynthSegLabels.RIGHT_CEREBRAL_CORTEX
         )
-        cortex_mask[0, ..., 1] = np.where(
-            (output == SynthSegLabels.LEFT_CEREBRAL_CORTEX)
-            | (output == SynthSegLabels.RIGHT_CEREBRAL_CORTEX),
-            1,
-            0,
-        )
+        parc_input = np.empty((1, 3, *output.shape), dtype=np.float32)
+        parc_input[0, 0] = image[0, 0]
+        parc_input[0, 1] = ~cortex_mask
+        parc_input[0, 2] = cortex_mask
 
         sess_parc = ort.InferenceSession(parc_model, **onnx_kwargs)
-        parc_inputs = {
-            sess_parc.get_inputs()[0].name: image,
-            sess_parc.get_inputs()[1].name: cortex_mask,
-        }
         logger.info(
             "Running Synthseg2 Cortical Parcellation (this will take longer)..."
         )
         start_time = time()
-        parc_output_channels = sess_parc.run(None, parc_inputs)[0]
+        parc_labels = sess_parc.run(None, {sess_parc.get_inputs()[0].name: parc_input})[
+            0
+        ][0]
+        del sess_parc, parc_input
+        gc.collect()
         total_time = time() - start_time
         logger.info(
             f"Finished Synthseg2 Cortical Parcellation in {total_time:.2f} seconds."
         )
-        parc_labels = parc_output_channels.argmax(axis=-1)[0]
 
-        offset = output_channels.shape[-1]
         output = np.where(
-            (output == SynthSegLabels.LEFT_CEREBRAL_CORTEX)
-            | (output == SynthSegLabels.RIGHT_CEREBRAL_CORTEX),
-            parc_labels + offset,
+            cortex_mask,
+            parc_labels + int(SynthSegLabels.BACKGROUND_PARC),
             output,
-        )
+        ).astype(np.uint8)
 
     if parc_hypothalamus:
-        parc_model = _get_model("synthseg_hypo")
+        parc_model = _get_model("synthseg_hypo", model_dir)
+        crop = _hypo_crop(output)
+        hypo_input = (
+            np.ascontiguousarray(image[0, 0][crop[0]])[None, None] if crop else image
+        )
 
         logger.info("Running Synthseg Hypothalamus...")
         start_time = time()
         sess = ort.InferenceSession(parc_model, **onnx_kwargs)
         input_name = sess.get_inputs()[0].name
         output_name = sess.get_outputs()[0].name
-        output_channels = sess.run([output_name], {input_name: image})[0]
+        hypo_output = sess.run([output_name], {input_name: hypo_input})[0][0]
+        del sess, hypo_input
+        gc.collect()
         total_time = time() - start_time
         logger.info((f"Finished Synthseg Hypothalamus in {total_time:.2f} seconds."))
-        hypo_output = output_channels.argmax(axis=4)[0].astype(np.uint8)
-        output[(hypo_output >= 1) & (hypo_output <= 5)] = (
-            SynthSegLabels.LEFT_HYPOTHALAMUS
-        )
-        output[(hypo_output >= 6) & (hypo_output <= 10)] = (
+
+        out_view = output[crop[1]] if crop else output
+        hypo_view = hypo_output[crop[2]] if crop else hypo_output
+        out_view[(hypo_view >= 1) & (hypo_view <= 5)] = SynthSegLabels.LEFT_HYPOTHALAMUS
+        out_view[(hypo_view >= 6) & (hypo_view <= 10)] = (
             SynthSegLabels.RIGHT_HYPOTHALAMUS
         )
 
