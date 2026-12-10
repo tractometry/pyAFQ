@@ -1672,6 +1672,7 @@ fetch_stanford_hardi_lv1 = _make_reusable_fetcher(
     md5_list=["e403c602e53e5491414f86af5f08a913"],
     doc="Download the LV1 segmentation for the Standord Hardi subject",
     unzip=False,
+    use_headers=True,
 )
 
 

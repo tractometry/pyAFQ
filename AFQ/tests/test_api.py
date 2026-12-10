@@ -235,8 +235,8 @@ def test_AFQ_custom_tract():
         "Right Corticospinal",
     ]
 
-    # move subsampled tractography into bids folder
-    os.rename(
+    # copy subsampled tractography into bids folder
+    shutil.copy(
         op.join(
             op.expanduser("~"),
             "AFQ_data",
