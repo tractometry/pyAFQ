@@ -72,6 +72,10 @@ else:
     afq_home = op.join(op.expanduser("~"), "AFQ_data")
 
 baseurl = "https://ndownloader.figshare.com/files/"
+gh_releases_url = "https://github.com/tractometry/tractometry-data/releases/download/"
+afq_templates_host = f"{gh_releases_url}AFQ-templates/"
+afq_extratemplates_host = f"{gh_releases_url}AFQ-extratemplates/"
+baby_templates_host = f"{gh_releases_url}baby-templates/"
 
 
 def _make_reusable_fetcher(
@@ -105,6 +109,7 @@ def _make_reusable_fetcher(
                 remote_fnames,
                 local_fnames,
                 doc=doc,
+                md5_list=md5_list,
                 **make_fetcher_kwargs,
             )()
 
@@ -160,26 +165,6 @@ callosum_fnames = [
     "R_Temporal.nii.gz",
 ]
 
-callosum_remote_fnames = [
-    "5273794",
-    "5273797",
-    "5273800",
-    "5273803",
-    "5273806",
-    "5273809",
-    "5273812",
-    "5273815",
-    "5273821",
-    "5273818",
-    "5273824",
-    "5273827",
-    "5273830",
-    "5273833",
-    "5273836",
-    "5273839",
-    "5273842",
-]
-
 callosum_md5_hashes = [
     "709fa90baadeacd64f1d62b5049a4125",
     "987c6169de807c4e93dc2cbd7a25d506",
@@ -203,8 +188,8 @@ callosum_md5_hashes = [
 fetch_callosum_templates = _make_reusable_fetcher(
     "fetch_callosum_templates",
     op.join(afq_home, "callosum_templates"),
-    baseurl,
-    callosum_remote_fnames,
+    afq_extratemplates_host,
+    callosum_fnames,
     callosum_fnames,
     md5_list=callosum_md5_hashes,
     doc="Download AFQ callosum templates",
@@ -252,9 +237,7 @@ synthseg_md5_hashes = [
     "ea640cdd5812f469e1a9b68715e4dec7",
 ]
 
-synthseg_host = (
-    "https://github.com/tractometry/tractometry-data/releases/download/Synthseg_ONNX/"
-)
+synthseg_host = f"{gh_releases_url}Synthseg_ONNX/"
 
 fetch_synthseg_models = _make_fetcher(
     "fetch_synthseg_models",
@@ -355,7 +338,7 @@ fetch_brainchop_models = _make_reusable_fetcher(
 #
 # Templates downloaded from:
 #
-# - https://figshare.com/articles/dataset/ROIs_probabilistic_maps_and_transform_data_for_pediatric_automated_fiber_quantification/13027487  # noqa
+# - https://github.com/tractometry/tractometry-data/releases/tag/baby-templates
 #
 
 pediatric_fnames = [
@@ -502,83 +485,11 @@ pediatric_md5_hashes = [
     "4c93bea7a72ac2b7475201acef5a1fc4",
 ]
 
-pediatric_remote_fnames = [
-    "24880625",
-    "24880628",
-    "24880631",
-    "24880634",
-    "24880637",
-    "24880640",
-    "24880643",
-    "24880646",
-    "24880649",
-    "24880652",
-    "24880655",
-    "24880661",
-    "24880664",
-    "24880667",
-    "46407571",
-    "46407568",
-    "24880676",
-    "24880679",
-    "24880685",
-    "24880688",
-    "24880691",
-    "24880694",
-    "24880697",
-    "24880700",
-    "24880703",
-    "24880706",
-    "24880712",
-    "24880715",
-    "24880718",
-    "24880721",
-    "24880724",
-    "24880727",
-    "24880730",
-    "24880733",
-    "24880736",
-    "24880748",
-    "24880739",
-    "24880742",
-    "24880754",
-    "24880757",
-    "24880760",
-    "24880763",
-    "24880769",
-    "24880772",
-    "24880775",
-    "24880778",
-    "24880781",
-    "24880787",
-    "24880790",
-    "24880793",
-    "24880796",
-    "24880802",
-    "24880805",
-    "24880808",
-    "24880616",
-    "24880613",
-    "54869903",
-    "42120480",
-    "42120483",
-    "42120486",
-    "42120489",
-    "42120492",
-    "42120495",
-    "42121791",
-    "42121794",
-    "42121836",
-    "42121839",
-    "42121803",
-    "42121806",
-]
-
 fetch_pediatric_templates = _make_reusable_fetcher(
     "fetch_pediatric_templates",
     op.join(afq_home, "pediatric_templates"),
-    "https://ndownloader.figshare.com/files/",
-    pediatric_remote_fnames,
+    baby_templates_host,
+    pediatric_fnames,
     pediatric_fnames,
     md5_list=pediatric_md5_hashes,
     doc="Download pediatric templates",
@@ -809,128 +720,6 @@ template_fnames = [
 ]
 
 
-template_remote_fnames = [
-    "5273680",
-    "5273683",
-    "5273686",
-    "5273689",
-    "11458274",
-    "11458277",
-    "5273695",
-    "5273692",
-    "5273698",
-    "5273701",
-    "11458268",
-    "11458271",
-    "5273704",
-    "5273707",
-    "46407574",
-    "46407577",
-    "11458262",
-    "11458265",
-    "5273716",
-    "5273719",
-    "11458220",
-    "5273722",
-    "5273725",
-    "11458226",
-    "5273728",
-    "5273731",
-    "5273734",
-    "5273746",
-    "11458259",
-    "11458256",
-    "5273737",
-    "5273740",
-    "5273743",
-    "5273749",
-    "11458250",
-    "11458253",
-    "5273752",
-    "5273755",
-    "5273758",
-    "5273761",
-    "11458244",
-    "11458247",
-    "5273764",
-    "5273767",
-    "5273770",
-    "5273773",
-    "5273776",
-    "5273791",
-    "11458238",
-    "11458241",
-    "5273779",
-    "5273782",
-    "5273785",
-    "5273788",
-    "11458223",
-    "11458229",
-    "11458232",
-    "11458235",
-    "40943972",
-    "40943975",
-    "40943978",
-    "40943981",
-    "40943984",
-    "40943987",
-    "40943990",
-    "40943993",
-    "40943996",
-    "40943999",
-    "40944002",
-    "40944005",
-    "40944008",
-    "40944011",
-    "40944014",
-    "40944017",
-    "40944020",
-    "40944023",
-    "40944026",
-    "40944029",
-    "40944032",
-    "40944035",
-    "40944038",
-    "40944041",
-    "40944044",
-    "40944047",
-    "40944050",
-    "40944053",
-    "40944056",
-    "40944059",
-    "40944062",
-    "40944065",
-    "40944068",
-    "40944074",
-    "40944077",
-    "40944080",
-    "61737616",
-    "61737619",
-    "61970155",
-    "61970158",
-    "62582581",
-    "62582587",
-    "62582584",
-    "62582590",
-    "62213933",
-    "62213936",
-    "62213939",
-    "62213942",
-    "62282968",
-    "62282971",
-    "62316400",
-    "62316403",
-    "62283226",
-    "62283229",
-    "62582593",
-    "62582596",
-    "62582599",
-    "62582602",
-    "64928463",
-    "64928466",
-]
-
-
 template_md5_hashes = [
     "6b7aaed1a2982fd0ea436a223133908b",
     "fd60d46d4e3cbd906c86e4c9e4fd6e2a",
@@ -990,7 +779,6 @@ template_md5_hashes = [
     "71a7455cb4062dc39b1677c118c7b5a5",
     "19590c712f1776da1fdba64d4eb7f1f6",
     "04d5af0feb2c1b5b52a87ccbbf148e4b",
-    "53c277be990d00f7de04f2ea35e74d73",
     "a06b2e2e52c09a601f683dc39859a7f1",
     "bee876a34fdb03e69a418b791f90975a",
     "680749c9e4565bc02492019d57d8e7d7",
@@ -1056,8 +844,8 @@ template_md5_hashes = [
 fetch_templates = _make_reusable_fetcher(
     "fetch_templates",
     op.join(afq_home, "templates"),
-    baseurl,
-    template_remote_fnames,
+    afq_templates_host,
+    template_fnames,
     template_fnames,
     md5_list=template_md5_hashes,
     doc="Download AFQ templates",
@@ -1189,19 +977,6 @@ org800_fnames = [
 ]
 
 
-org800_remote_fnames = [
-    "61762231",
-    "61762267",
-    "61762270",
-    "61762273",
-    "61762276",
-    "61762279",
-    "61762282",
-    "61762285",
-    "61762288",
-]
-
-
 org800_md5_hashes = [
     "9022799a73359209080ea832b22ec09b",
     "09bfa384f5c44801dfa382d31392a979",
@@ -1217,8 +992,8 @@ org800_md5_hashes = [
 fetch_org800_templates = _make_reusable_fetcher(
     "fetch_org800_templates",
     op.join(afq_home, "org800_templates"),
-    baseurl,
-    org800_remote_fnames,
+    afq_extratemplates_host,
+    org800_fnames,
     org800_fnames,
     md5_list=org800_md5_hashes,
     doc="Download AFQ org800 templates",
@@ -1362,7 +1137,7 @@ cp_fnames = [
 ]
 
 cp_remote_fnames = [
-    "40897772",
+    "40897802",
     "40897787",
     "40897805",
     "40897769",
@@ -1452,19 +1227,6 @@ slf_fnames = [
     "SLFt_roi2_R.nii.gz",
 ]
 
-slf_remote_fnames = [
-    "60885217",
-    "60885220",
-    "60885223",
-    "60885226",
-    "60885229",
-    "60885232",
-    "60885235",
-    "60885238",
-    "60885241",
-    "60885244",
-]
-
 slf_md5_hashes = [
     "b9515633cb4fce35a1407bc0b73f553b",
     "7dfdaffb567c8cb11cda6823f199af1a",
@@ -1481,8 +1243,8 @@ slf_md5_hashes = [
 fetch_slf_templates = _make_reusable_fetcher(
     "fetch_slf_templates",
     op.join(afq_home, "slf_templates"),
-    baseurl,
-    slf_remote_fnames,
+    afq_extratemplates_host,
+    slf_fnames,
     slf_fnames,
     md5_list=slf_md5_hashes,
     doc="Download AFQ SLF templates",
@@ -1537,23 +1299,6 @@ or_fnames = [
     "right_OR_2.nii.gz",
     "right_pos_thal_MNI.nii.gz",
     "right_TP_MNI.nii.gz",
-]
-
-or_remote_fnames = [
-    "36514170",
-    "26831633",
-    "36514173",
-    "26831639",
-    "26831642",
-    "26831645",
-    "26831648",
-    "63998848",
-    "26831654",
-    "26831657",
-    "26831660",
-    "26831663",
-    "26831666",
-    "26831669",
 ]
 
 or_md5_hashes = [
@@ -1642,8 +1387,8 @@ def read_ar_templates(as_img=True, resample_to=False):
 fetch_or_templates = _make_reusable_fetcher(
     "fetch_or_templates",
     op.join(afq_home, "or_templates"),
-    baseurl,
-    or_remote_fnames,
+    afq_extratemplates_host,
+    or_fnames,
     or_fnames,
     md5_list=or_md5_hashes,
     doc="Download AFQ or templates",
