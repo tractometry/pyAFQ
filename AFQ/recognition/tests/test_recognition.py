@@ -82,10 +82,17 @@ def test_segment():
     npt.assert_equal(len(clean_sl), len(CST_R_sl))
 
 
-def test_segment_mixed_roi():
-    lv1_files, lv1_folder = afd.fetch_stanford_hardi_lv1()
+def test_segment_mixed_roi(tmp_path):
     ar_rois = afd.read_ar_templates()
-    lv1_fname = op.join(lv1_folder, list(lv1_files.keys())[0])
+    _, _, labels_img = dpd.read_stanford_labels()
+    lv1_fname = str(tmp_path / "lv1.nii.gz")
+    nib.save(
+        nib.Nifti1Image(
+            (labels_img.get_fdata() == 35).astype(np.float32),
+            labels_img.affine,
+        ),
+        lv1_fname,
+    )
 
     bundle_info = {
         "OR LV1": {

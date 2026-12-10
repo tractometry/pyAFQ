@@ -235,8 +235,8 @@ def test_AFQ_custom_tract():
         "Right Corticospinal",
     ]
 
-    # move subsampled tractography into bids folder
-    os.rename(
+    # copy subsampled tractography into bids folder
+    shutil.copy(
         op.join(
             op.expanduser("~"),
             "AFQ_data",
@@ -777,9 +777,13 @@ def test_AFQ_data_waypoint():
         LabelledImageFile(path=seg_file, inclusive_labels=[1, 2]),
     )
 
-    # Prepare LV1 ROI
-    lv1_files, lv1_folder = afd.fetch_stanford_hardi_lv1()
-    lv1_fname = op.join(lv1_folder, list(lv1_files.keys())[0])
+    # Prepare LV1 (ctx-lh-pericalcarine, label 35) ROI in subject space
+    seg_img = nib.load(seg_file)
+    lv1_fname = op.join(freesurfer_folder, "sub-01_ses-01_desc-LV1_mask.nii.gz")
+    nib.save(
+        nib.Nifti1Image((seg_img.get_fdata() == 35).astype(np.float32), seg_img.affine),
+        lv1_fname,
+    )
     bundle_names = [
         "Left Inferior Longitudinal",
         "Right Inferior Longitudinal",
