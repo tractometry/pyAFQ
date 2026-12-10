@@ -103,6 +103,8 @@ bundle. For example:
 .. code-block:: python
 
   import os.path as op
+  import nibabel as nib
+  import numpy as np
   import AFQ.api.bundle_dict as abd
   import AFQ.data.fetch as afd
 
@@ -111,10 +113,17 @@ bundle. For example:
   bids_path = op.join(op.expanduser('~'), 'AFQ_data', 'stanford_hardi')
   sub_path = op.join(bids_path, 'derivatives', 'vistasoft', 'sub-01', 'ses-01')
   dwi_path = op.join(sub_path, 'dwi', 'sub-01_ses-01_dwi.nii.gz')
+  anat_path = op.join(
+      bids_path, 'derivatives', 'freesurfer', 'sub-01', 'ses-01', 'anat'
+  )
 
-  lv1_files, lv1_folder = afd.fetch_stanford_hardi_lv1()
+  seg_img = nib.load(op.join(anat_path, 'sub-01_ses-01_seg.nii.gz'))
+  lv1_fname = op.join(anat_path, 'sub-01_ses-01_desc-LV1_mask.nii.gz')
+  nib.save(
+      nib.Nifti1Image((seg_img.get_fdata() == 35).astype(np.float32), seg_img.affine),
+      lv1_fname,
+  )
   ar_rois = afd.read_ar_templates()
-  lv1_fname = op.join(lv1_folder, list(lv1_files.keys())[0])
 
   # Then, prepare the bundle dictionary
   bundle_info = abd.BundleDict({

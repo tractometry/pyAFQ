@@ -61,7 +61,6 @@ __all__ = [
     "fetch_stanford_hardi_tractography",
     "read_stanford_hardi_tractography",
     "organize_stanford_data",
-    "fetch_stanford_hardi_lv1",
 ]
 
 
@@ -1661,19 +1660,6 @@ def organize_stanford_data(path=None, clear_previous_afq=None):
             "GeneratedBy": [{"Name": "freesurfer"}],
         },
     )
-
-
-fetch_stanford_hardi_lv1 = _make_reusable_fetcher(
-    "fetch_stanford_hardi_lv1",
-    op.join(afq_home, "stanford_hardi", "derivatives/freesurfer/sub-01/ses-01/anat"),
-    "https://stacks.stanford.edu/file/druid:ng782rw8378/",
-    ["SUB1_LV1.nii.gz"],
-    ["sub-01_ses-01_desc-LV1_anat.nii.gz"],
-    md5_list=["e403c602e53e5491414f86af5f08a913"],
-    doc="Download the LV1 segmentation for the Standord Hardi subject",
-    unzip=False,
-    use_headers=True,
-)
 
 
 fetch_hcp_atlas_16_bundles = _make_reusable_fetcher(

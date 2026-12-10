@@ -101,9 +101,15 @@ nib.save(
         freesurfer_subject_folder,
         "sub-01_ses-01_desc-leftThal_mask.nii.gz"))
 
-# Fetch LV1 ROI
-# which was already generated using the process above
-afd.fetch_stanford_hardi_lv1()
+# Generate left V1 (pericalcarine, label 35) ROI from the same segmentation
+left_v1 = seg_file.get_fdata() == 35
+nib.save(
+    nib.Nifti1Image(
+        left_v1.astype(np.float32),
+        seg_file.affine),
+    op.join(
+        freesurfer_subject_folder,
+        "sub-01_ses-01_desc-LV1_mask.nii.gz"))
 ```
 
 ## Set tractography parameters (optional)
@@ -136,7 +142,7 @@ bundles = abd.BundleDict({
             "desc": "leftThal"},
         "end": {
             "scope": "freesurfer",
-            "suffix": "anat",
+            "suffix": "mask",
             "desc": "LV1"
         },
         "cross_midline": False,
