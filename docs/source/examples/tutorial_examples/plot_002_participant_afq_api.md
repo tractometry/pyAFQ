@@ -288,8 +288,6 @@ embed_html(bundle_html[1])
 
 We can also visualize the tract profiles in all of the bundles. These
 plots show both FA (left) and MD (right) laid out anatomically.
-To make this plot, it is required that you install with
-`pip install pyAFQ[plot]` so that you have the necessary dependencies.
 
 ```{code-cell} ipython3
 fig_files = myafq.export("tract_profile_plots")
