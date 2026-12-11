@@ -16,71 +16,78 @@ are subject to the terms and conditions in LICENSE_MKCURVE.txt, located
 next to this file.
 """
 
+from concurrent.futures import ThreadPoolExecutor
+
 import numpy as np
 from dipy.core.gradients import gradient_table
 from dipy.data import get_sphere
 from dipy.reconst.dki import design_matrix
 from scipy.ndimage import convolve
+from threadpoolctl import threadpool_limits
 from tqdm.auto import tqdm
 
 __all__ = ["mkcurve_correct"]
 
+# Bounds from dipy.reconst.dki (DiffusionKurtosisFit.mk); -3/7 is the
+# analytical spherical-pore lower limit (Jensen 2005).
+MIN_MK, MAX_MK = -3.0 / 7, 10.0
 
-from concurrent.futures import ThreadPoolExecutor
 
-from threadpoolctl import threadpool_limits
-
-
-def _mk_curves(Y, B, syn, n_threads=1, tile=4096, min_log_weight=-600.0, progress=True):
-    """MK for every voxel (rows of Y, b0 in column 0) at each synthetic b0."""
-    scale = np.sqrt((B**2).sum(0))
-    B = B / scale  # equilibrate columns: keeps the normal equations stable
-    H = B @ np.linalg.pinv(B)  # hat matrix: log OLS-predicted signal = L @ H.T
-    BB = (B[:, :, None] * B[:, None, :]).reshape(len(B), -1)
-    n = get_sphere(name="repulsion200").vertices
-    Bd = design_matrix(gradient_table(np.ones(len(n)), bvecs=n, b0_threshold=0))
-    T2, T4 = -Bd[:, :6] / scale[:6], 6 * Bd[:, 6:21] / scale[6:21]
-    logs = np.log(syn)
-    out = np.empty((len(syn), len(Y)))
-    tiles = range(0, len(Y), tile)
+def _mk_curves(
+    signals, dmat, syn, n_threads=1, tile=4096, min_log_weight=-600.0, progress=True
+):
+    """MK for every voxel (rows of signals, b0 in column 0) at each synthetic b0."""
+    scale = np.sqrt((dmat**2).sum(0))
+    dmat = dmat / scale  # equilibrate columns: keeps the normal equations stable
+    hat = dmat @ np.linalg.pinv(dmat)  # log OLS-predicted signal = log_sig @ hat.T
+    dmat2 = (dmat[:, :, None] * dmat[:, None, :]).reshape(len(dmat), -1)
+    dirs = get_sphere(name="repulsion200").vertices
+    dir_dmat = design_matrix(
+        gradient_table(np.ones(len(dirs)), bvecs=dirs, b0_threshold=0)
+    )
+    dt_proj = -dir_dmat[:, :6] / scale[:6]
+    kt_proj = 6 * dir_dmat[:, 6:21] / scale[6:21]
+    log_syn = np.log(syn)
+    out = np.empty((len(syn), len(signals)))
+    tiles = range(0, len(signals), tile)
     pbar = tqdm(
         total=len(tiles) * len(syn), desc="MK-Curve sweep", disable=not progress
     )
 
-    def sweep(a):
-        L = np.log(np.maximum(Y[a : a + tile], np.finfo(float).eps))
-        L[:, 0] = 0.0
-        lw0 = L @ H.T  # only the b0 changes; it adds logs[i] * H[:, 0] below
-        for i, t in enumerate(logs):
-            L[:, 0] = t
-            lw = lw0 + t * H[:, 0]
-            # WLS weights; clamp avoids slow subnormals, which would change how
-            # numpy does solve, slowing it down
-            w2 = np.exp(np.maximum(2 * (lw - lw.max(1, keepdims=True)), min_log_weight))
-            G = (w2 @ BB).reshape(-1, 22, 22)
-            r = ((w2 * L) @ B)[..., None]
-            try:
-                x = np.linalg.solve(G, r)[..., 0]
-            except np.linalg.LinAlgError:  # rare exactly singular voxel
-                x = (np.linalg.pinv(G) @ r)[..., 0]
-            # MK = mean over directions of W(n) MD^2 / ADC(n)^2; x[6:21] = W MD^2
-            out[i, a : a + tile] = ((x[:, 6:21] @ T4.T) / (x[:, :6] @ T2.T) ** 2).mean(
-                1
+    def sweep(start):
+        log_sig = np.log(np.maximum(signals[start : start + tile], np.finfo(float).eps))
+        log_sig[:, 0] = 0.0
+        pred0 = log_sig @ hat.T  # only b0 changes; adds log_b0 * hat[:, 0] below
+        for idx, log_b0 in enumerate(log_syn):
+            log_sig[:, 0] = log_b0
+            pred = pred0 + log_b0 * hat[:, 0]
+            # Clamp avoids subnormals that slow numpy solve
+            weights = np.exp(
+                np.maximum(2 * (pred - pred.max(1, keepdims=True)), min_log_weight)
             )
+            lhs = (weights @ dmat2).reshape(-1, 22, 22)
+            rhs = ((weights * log_sig) @ dmat)[..., None]
+            try:
+                fit = np.linalg.solve(lhs, rhs)[..., 0]
+            except np.linalg.LinAlgError:
+                fit = (np.linalg.pinv(lhs) @ rhs)[..., 0]
+            out[idx, start : start + tile] = (
+                (fit[:, 6:21] @ kt_proj.T) / (fit[:, :6] @ dt_proj.T) ** 2
+            ).mean(1)
             pbar.update()
 
-    # NumPy releases the GIL in matmul, exp and solve, so threads scale;
-    # BLAS is pinned to 1 thread per worker to avoid oversubscription.
-    with threadpool_limits(1), ThreadPoolExecutor(n_threads) as ex:
-        list(ex.map(sweep, tiles))
+    # NumPy releases the GIL in matmul, exp and solve; pin BLAS to 1 thread/worker.
+    with threadpool_limits(1), ThreadPoolExecutor(n_threads) as pool:
+        for _ in pool.map(sweep, tiles):
+            pass
     pbar.close()
     return out
 
 
 def _detect(mk, b0, syn, th):
     """abnormal_voxel_detection.m, vectorised. Returns (flag, corrected b0)."""
-    ns, nv = mk.shape
-    mk = np.where(mk > 5, -1.0, mk)
+    ns = len(mk)
+    mk = np.where(mk > MAX_MK, MIN_MK, mk)
     neg = (mk < 0)[::-1]
     first = np.where(neg.any(0), neg.argmax(0) + 1, ns)
     first[first == 1] = ns
@@ -96,17 +103,16 @@ def _detect(mk, b0, syn, th):
 
 def _fill_nonpositive(data, mask):
     """Replace in-mask values <= 0 or NaN by the mean of valid 26-neighbours."""
-    k = np.ones((3, 3, 3))
-    k[1, 1, 1] = 0
-    for g in range(data.shape[-1]):
-        vol = data[..., g]
+    kernel = np.ones((3, 3, 3))
+    kernel[1, 1, 1] = 0
+    for vol in np.moveaxis(data, -1, 0):
         bad = mask & ~(vol > 0)
         if bad.any():
             ok = np.where(vol > 0, vol, 0.0)
-            n = convolve((vol > 0).astype(float), k, mode="constant")
+            count = convolve((vol > 0).astype(float), kernel, mode="constant")
             with np.errstate(invalid="ignore", divide="ignore"):
-                mean = convolve(ok, k, mode="constant") / n
-            vol[bad] = np.where(n > 0, mean, vol)[bad]
+                mean = convolve(ok, kernel, mode="constant") / count
+            vol[bad] = np.where(count > 0, mean, vol)[bad]
     return data
 
 
@@ -138,16 +144,16 @@ def mkcurve_correct(data, gtab, mask, threshold=0.5, syn_b0=None, n_threads=1):
     bvecs = np.vstack([[0, 0, 0], gtab.bvecs[~b0s]])
     new_gtab = gradient_table(bvals, bvecs=bvecs, b0_threshold=gtab.b0_threshold)
 
-    Y = out[mask]
+    signals = out[mask]
     if syn_b0 is None:
-        m = np.nanmean(Y[:, 0])
-        lo, hi = np.round(0.1 * m), np.round(2 * m)
+        mean_b0 = np.nanmean(signals[:, 0])
+        lo, hi = np.round(0.1 * mean_b0), np.round(2 * mean_b0)
         step = max(1.0, np.round((hi - lo) / 200))
         syn_b0 = lo + step * np.arange(int(np.floor((hi - lo) / step)) + 1)
     syn_b0 = np.asarray(syn_b0, float)
 
-    curves = _mk_curves(Y, design_matrix(new_gtab), syn_b0, n_threads=n_threads)
-    flag, fixed = _detect(curves, Y[:, 0], syn_b0, threshold)
+    curves = _mk_curves(signals, design_matrix(new_gtab), syn_b0, n_threads=n_threads)
+    flag, fixed = _detect(curves, signals[:, 0], syn_b0, threshold)
     out[mask, 0] = fixed
     flagged = np.zeros(mask.shape, bool)
     flagged[mask] = flag

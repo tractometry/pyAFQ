@@ -148,16 +148,24 @@ def download_templates():
     afd.read_templates()
     afd.read_pediatric_templates()
     afd.read_callosum_templates()
-    afd.read_cp_templates()
     afd.read_or_templates()
-    afd.read_ar_templates()
     afd.read_slf_templates()
-    afd.read_callosum_templates()
+    afd.read_org800_templates()
     afd.fetch_synthseg_models()
     afd.read_mni_template(mask=True, weight="T2w")
     afd.read_mni_template(mask=True, weight="T1w")
-    afd.read_org800_templates()
-    afd.fetch_brainchop_models()
+
+    for figshare_fn in (
+        afd.read_cp_templates,
+        afd.read_ar_templates,
+        afd.fetch_brainchop_models,
+    ):
+        try:
+            figshare_fn()
+        except Exception as err:
+            logger.warning(
+                f"Optional Figshare download {figshare_fn.__name__} failed: {err}"
+            )
 
 
 if __name__ == "__main__":

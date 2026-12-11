@@ -20,7 +20,7 @@ from dipy.reconst.weights_method import weights_method_wls_m_est
 
 import AFQ.api.bundle_dict as abd
 import AFQ.data.fetch as afd
-import AFQ.models.mkcurve as afq_mkcurve
+import AFQ.models.mkcurve as mkc
 from AFQ._fixes import gwi_odf
 from AFQ.definitions.utils import Definition
 from AFQ.models.asym_filtering import (
@@ -403,16 +403,14 @@ def dki_params(
     if use_mkcurve:
         citations.add("zhang2019mk")
         try:
-            logger.info(
-                Path(afq_mkcurve.__file__).with_name("LICENSE_MKCURVE.txt").read_text()
-            )
+            logger.info(Path(mkc.__file__).with_name("LICENSE_MKCURVE.txt").read_text())
         except OSError:
             logger.warning(
                 "MK-Curve is used under license from The Brigham and Women's "
                 "Hospital, Inc. (https://github.com/zhangfanmark/MK-Curve); "
                 "the full license text, LICENSE_MKCURVE.txt, could not be read."
             )
-        data, gtab, _ = afq_mkcurve.mkcurve_correct(
+        data, gtab, _ = mkc.mkcurve_correct(
             data, gtab, mask > 0, n_threads=structural_imap["n_threads"]
         )
         outlier_rejection_method = "MK-Curve"

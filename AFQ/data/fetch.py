@@ -1,3 +1,4 @@
+import hashlib
 import json
 import logging
 import os
@@ -77,6 +78,14 @@ afq_extratemplates_host = f"{gh_releases_url}AFQ-extratemplates/"
 baby_templates_host = f"{gh_releases_url}baby-templates/"
 
 
+def _file_md5(fpath):
+    try:
+        with open(fpath, "rb") as fobj:
+            return hashlib.file_digest(fobj, "md5").hexdigest()
+    except OSError:
+        return None
+
+
 def _make_reusable_fetcher(
     name,
     folder,
@@ -87,12 +96,23 @@ def _make_reusable_fetcher(
     md5_list=None,
     **make_fetcher_kwargs,
 ):
+    verified = False
+
     def fetcher():
+        nonlocal verified
         all_files_downloaded = True
-        for fname in local_fnames:
-            if not op.exists(op.join(folder, fname)):
+        for i, fname in enumerate(local_fnames):
+            fpath = op.join(folder, fname)
+            if not op.exists(fpath):
                 all_files_downloaded = False
+                verified = False
+                break
+            if not verified and md5_list is not None and md5_list[i] is not None:
+                if _file_md5(fpath) != md5_list[i]:
+                    all_files_downloaded = False
+                    break
         if all_files_downloaded:
+            verified = True
             files = {}
             for (
                 i,
@@ -101,7 +121,7 @@ def _make_reusable_fetcher(
                 files[n] = (baseurl + f, md5_list[i] if md5_list is not None else None)
             return files, folder
         else:
-            return _make_fetcher(
+            res = _make_fetcher(
                 name,
                 folder,
                 baseurl,
@@ -111,6 +131,8 @@ def _make_reusable_fetcher(
                 md5_list=md5_list,
                 **make_fetcher_kwargs,
             )()
+            verified = True
+            return res
 
     fetcher.__name__ = name
     fetcher.__doc__ = doc
