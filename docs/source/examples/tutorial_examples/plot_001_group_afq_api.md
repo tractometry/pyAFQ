@@ -115,7 +115,9 @@ By default, pyAFQ will register each subject to the MNI template itself.
 However, QSIPrep already computes this registration, so we can use QSIPrep's
 transforms instead, which is faster. HBN POD2 was processed with an older
 version of QSIPrep, which labels the subject space "T1w" rather than "ACPC".
-This requires antspyx to be installed.
+Note that this functionality requires `antspyx` to be installed, and installing
+pyAFQ with `pip install 'pyAFQ[examples]'` (or `pip install 'pyAFQ[ants]'` /
+`pip install 'pyAFQ[all]'`) will include that.
 
 ```{code-cell} ipython3
 mapping_definition = AntsMap(sub_space="T1w")

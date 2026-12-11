@@ -135,7 +135,10 @@ brain_mask_definition = afm.ImageFile(
 
 By default, pyAFQ will register the subject to the MNI template itself.
 However, QSIPrep already computes this registration, so we can use QSIPrep's
-transforms instead, which is faster. This requires antspyx to be installed.
+transforms instead, which is faster. This requires `antspyx` to be installed,
+which can be achieved by installing pyAFQ with the option:
+`pip install 'pyAFQ[examples]'` (or `pip install 'pyAFQ[ants]'` /
+`pip install 'pyAFQ[all]'`).
 
 ```{code-cell} ipython3
 mapping_definition = AntsMap(

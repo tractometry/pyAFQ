@@ -39,7 +39,7 @@ for this operation, look to see whether the acquisition volume includes the
 cerbellum. If it does not, it will be hard to delineate the CPs.
 
 ```{code-cell} ipython3
-bids_path = afd.fetch_hbn_afq(["NDARAA948VFH"])[1]
+bids_path = afd.fetch_hbn_preproc(["NDARAA948VFH"])[1]
 ```
 
 The next line downloads the cerebellar peduncle templates from `Figshare <https://figshare.com/articles/dataset/Regions_of_interest_for_automated_fiber_quantification_of_cerebellar_bundles/23201630>`_.

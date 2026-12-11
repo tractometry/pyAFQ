@@ -263,8 +263,12 @@ class AntsMap(Definition):
                 "Pass both `sub_to_tmpl_path` and `tmpl_to_sub_path`, "
                 "or neither to find them with BIDS."
             )
-        self.sub_to_tmpl_path = sub_to_tmpl_path
-        self.tmpl_to_sub_path = tmpl_to_sub_path
+        self.sub_to_tmpl_path = (
+            op.expanduser(sub_to_tmpl_path) if sub_to_tmpl_path is not None else None
+        )
+        self.tmpl_to_sub_path = (
+            op.expanduser(tmpl_to_sub_path) if tmpl_to_sub_path is not None else None
+        )
         self.sub_space = sub_space
         self.tmpl_space = tmpl_space
         self.filters = filters

@@ -95,7 +95,10 @@ has already been computed for them. These data also have a mapping to the MNI
 template calculated for them, which we use here instead of having pyAFQ
 calculate its own, by passing `mapping_definition=AntsMap(sub_space="T1w")`.
 (HBN POD2 was processed with an older version of qsiprep, which labels the
-subject space "T1w" rather than "ACPC").
+subject space "T1w" rather than "ACPC"). Note that this functionality requires
+the `antspyx` software, which can be installed together with pyAFQ using the
+`pip install 'pyAFQ[examples]'` (or `pip install 'pyAFQ[ants]'` /
+`pip install 'pyAFQ[all]'`) option.
 
 For tractography, we use CSD-based probabilistic tractography seeding
 extensively (`n_seeds=4` means 81 seeds per voxel!), but only within the ROIs
