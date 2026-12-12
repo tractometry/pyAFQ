@@ -30,6 +30,7 @@ import AFQ.data.fetch as afd
 import AFQ.api.bundle_dict as abd
 from AFQ.api.group import GroupAFQ
 from AFQ.definitions.image import RoiImage, ImageFile
+from AFQ.definitions.mapping import AntsMap
 ```
 
 
@@ -38,7 +39,7 @@ for this operation, look to see whether the acquisition volume includes the
 cerbellum. If it does not, it will be hard to delineate the CPs.
 
 ```{code-cell} ipython3
-bids_path = afd.fetch_hbn_afq(["NDARAA948VFH"])[1]
+bids_path = afd.fetch_hbn_preproc(["NDARAA948VFH"])[1]
 ```
 
 The next line downloads the cerebellar peduncle templates from `Figshare <https://figshare.com/articles/dataset/Regions_of_interest_for_automated_fiber_quantification_of_cerebellar_bundles/23201630>`_.
@@ -71,6 +72,7 @@ cp_afq = GroupAFQ(
     name="cp_afq",
     bids_path=bids_path,
     dwi_preproc_pipeline="qsiprep",
+    mapping_definition=AntsMap(sub_space="T1w"),
     tracking_params={
         "n_seeds": 4,
         "random_seeds": False,

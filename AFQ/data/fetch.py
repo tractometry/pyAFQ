@@ -26,7 +26,6 @@ from dipy.segment.metric import AveragePointwiseEuclideanMetric
 from tqdm.auto import tqdm
 
 from AFQ._fixes import get_simplified_transform
-from AFQ.data.utils import aws_import_msg_error
 from AFQ.registration import read_old_mapping
 from AFQ.utils.path import apply_cmd_to_afq_derivs, drop_extension
 
@@ -2030,10 +2029,7 @@ def fetch_hcp(
            a format for organizing and describing outputs of neuroimaging
            experiments. Scientific Data, 3::160044. DOI: 10.1038/sdata.2016.44.
     """  # noqa
-    try:
-        import boto3
-    except (ImportError, ModuleNotFoundError):
-        aws_import_msg_error("boto3")
+    import boto3
 
     if profile_name:
         boto3.setup_default_session(profile_name=profile_name)
@@ -2160,12 +2156,9 @@ def fetch_hbn_preproc(subjects, path=None, clear_previous_afq=None):
         Scientific Data. 2022;9(1):1-27.
 
     """
-    try:
-        import boto3
-        from botocore import UNSIGNED
-        from botocore.client import Config
-    except (ImportError, ModuleNotFoundError):
-        aws_import_msg_error("boto3")
+    import boto3
+    from botocore import UNSIGNED
+    from botocore.client import Config
 
     # Anonymous access:
     client = boto3.client("s3", config=Config(signature_version=UNSIGNED))
@@ -2296,12 +2289,9 @@ def fetch_hbn_afq(subjects, path=None):
         Scientific Data. 2022;9(1):1-27.
 
     """
-    try:
-        import boto3
-        from botocore import UNSIGNED
-        from botocore.client import Config
-    except (ImportError, ModuleNotFoundError):
-        aws_import_msg_error("boto3")
+    import boto3
+    from botocore import UNSIGNED
+    from botocore.client import Config
 
     # Anonymous access:
     client = boto3.client("s3", config=Config(signature_version=UNSIGNED))

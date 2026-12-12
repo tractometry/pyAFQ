@@ -32,6 +32,7 @@ from AFQ.api.group import GroupAFQ
 import AFQ.data.fetch as afd
 import AFQ.viz.altair as ava
 import AFQ.definitions.image as afm
+from AFQ.definitions.mapping import AntsMap
 ```
 
 ## Example data
@@ -108,6 +109,20 @@ brain_mask_definition = afm.ImageFile(
     suffix="mask", filters={"desc": "brain", "scope": "qsiprep"})
 ```
 
+## Mapping Definition (optional)
+
+By default, pyAFQ will register each subject to the MNI template itself.
+However, QSIPrep already computes this registration, so we can use QSIPrep's
+transforms instead, which is faster. HBN POD2 was processed with an older
+version of QSIPrep, which labels the subject space "T1w" rather than "ACPC".
+Note that this functionality requires `antspyx` to be installed, and installing
+pyAFQ with `pip install 'pyAFQ[examples]'` (or `pip install 'pyAFQ[ants]'` /
+`pip install 'pyAFQ[all]'`) will include that.
+
+```{code-cell} ipython3
+mapping_definition = AntsMap(sub_space="T1w")
+```
+
 ## Initialize a GroupAFQ object:
 
 Creates a GroupAFQ object, that encapsulates tractometry. This object can be
@@ -138,6 +153,7 @@ myafq = GroupAFQ(
     participant_labels=['NDARAA948VFH'],
     pve=pve,
     brain_mask_definition=brain_mask_definition,
+    mapping_definition=mapping_definition,
     tracking_params=tracking_params)
 ```
 
@@ -252,8 +268,6 @@ embed_html(bundle_html["NDARAA948VFH"]["HBNsiteRU"][1])
 
 We can also visualize the tract profiles in all of the bundles. These
 plots show both FA (left) and MD (right) laid out anatomically.
-To make this plot, it is required that you install with
-`pip install pyAFQ[plot]` so that you have the necessary dependencies.
 
 ```{code-cell} ipython3
 fig_files = myafq.export("tract_profile_plots", collapse=False)[
@@ -268,8 +282,6 @@ embed_image(fig_files[0] + ".png")
 We can even use altair to visualize the tract profiles in all
 of the bundles. We provide a more customizable interface for visualizing
 the tract profiles using altair.
-Again, to make this plot, it is required that you install with
-`pip install pyAFQ[plot]` so that you have the necessary dependencies.
 
 ```{code-cell} ipython3
 profiles_df = myafq.combine_profiles()
@@ -323,8 +335,9 @@ As a final note, if you are using QSIPrep preprocessed data,
 you can also initialize the GroupAFQ object using the
 `from_qsiprep` class method. This method will automatically set
 the appropriate BIDS filters to find the preprocessed DWI data.
-Additionally, it will find and use the brain masks and PVE images
-that QSIPrep generates. Outside of BIDS filters, the arguments
+Additionally, it will find and use the brain masks, PVE images, and
+transforms to the MNI template that QSIPrep generates (here, we still need to
+pass the mapping definition, because HBN POD2 uses the older "T1w" name). Outside of BIDS filters, the arguments
 are the same as those used when initializing the GroupAFQ object
 directly.
 
@@ -332,6 +345,7 @@ directly.
 myafq = GroupAFQ.from_qsiprep(
     qsi_dir=op.join(afd.afq_home, 'HBN'),
     participant_labels=['NDARAA948VFH'],
+    mapping_definition=mapping_definition,
     tracking_params=tracking_params)
 ```
 
