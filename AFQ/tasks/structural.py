@@ -41,9 +41,7 @@ def configure_ncpus_nthreads(numba_n_threads=None, low_memory=False):
 
 
 @immlib.calc("onnx_kwargs")
-def onnx_kwargs(
-    low_mem, onnx_execution_provider="CPUExecutionProvider", onnx_inter_threads=1
-):
+def onnx_kwargs(onnx_execution_provider="CPUExecutionProvider", onnx_inter_threads=1):
     """
     The execution provider to use for onnx models
 
@@ -81,9 +79,8 @@ def onnx_kwargs(
     options = ort.SessionOptions()
     options.execution_mode = ort.ExecutionMode.ORT_SEQUENTIAL
     options.inter_op_num_threads = onnx_inter_threads
-    if low_mem:
-        options.enable_cpu_mem_arena = False
-        options.enable_mem_pattern = False
+    options.enable_cpu_mem_arena = False
+    options.enable_mem_pattern = False
 
     if onnx_execution_provider == "CUDAExecutionProvider":
         if hasattr(ort, "preload_dlls"):
@@ -95,6 +92,11 @@ def onnx_kwargs(
                 "cudnn_conv_algo_search": "HEURISTIC",
                 "cudnn_conv_use_max_workspace": "0",
             },
+        )
+    elif onnx_execution_provider == "CPUExecutionProvider":
+        onnx_execution_provider = (
+            "CPUExecutionProvider",
+            {"arena_extend_strategy": "kSameAsRequested"},
         )
 
     onnx_kwargs = {"providers": [onnx_execution_provider], "sess_options": options}
