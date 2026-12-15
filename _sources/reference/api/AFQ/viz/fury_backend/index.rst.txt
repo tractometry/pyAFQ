@@ -55,7 +55,7 @@ Module Contents
    ..
        !! processed by numpydoc !!
 
-.. py:function:: visualize_bundles(seg_sft, img=None, n_points=None, bundle=None, colors=None, color_by_direction=False, n_sls_viz=65536, opacity=1.0, line_width=2.0, flip_axes=None, figure=None, background=(1, 1, 1), interact=False, inline=False, **kwargs)
+.. py:function:: visualize_bundles(seg_sft, img=None, n_points=None, bundle=None, colors=None, color_by_direction=False, n_sls_viz=65536, opacity=1.0, line_width=2.0, outline_thickness=1.0, flip_axes=None, figure=None, background=(1, 1, 1), interact=False, inline=False, **kwargs)
 
    
    Visualize bundles in 3D using VTK.
@@ -96,6 +96,14 @@ Module Contents
 
        **opacity** : float
            Float between 0 and 1 defining the opacity of the bundle.
+           Default: 1.0
+
+       **line_width** : float
+           Float defining the width of the bundle lines.
+           Default: 2.0
+
+       **outline_thickness** : float
+           Float defining the thickness of the outline around the bundle lines.
            Default: 1.0
 
        **background** : tuple, optional

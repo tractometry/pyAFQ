@@ -6,7 +6,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AFQ.data.fetch &#8212; AFQ 3.4 documentation</title>
+    <title>AFQ.data.fetch &#8212; AFQ 3.4.1 documentation</title>
   
   
   
@@ -25,30 +25,31 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=efc0aa2d" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../../_static/scripts/fontawesome.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0" />
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../../../_static/documentation_options.js?v=ed7fbdb4"></script>
+    <script src="../../../_static/documentation_options.js?v=149be4c9"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = '_modules/AFQ/data/fetch';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -98,7 +99,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -122,8 +123,8 @@
       
     
     
-    <img src="../../../_static/logo.png" class="logo__image only-light" alt="AFQ 3.4 documentation - Home"/>
-    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="AFQ 3.4 documentation - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-light" alt="AFQ 3.4.1 documentation - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="AFQ 3.4.1 documentation - Home"/>
   
   
 </a></div>
@@ -202,14 +203,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -256,7 +257,7 @@
       
         
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -327,14 +328,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -408,7 +409,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -435,7 +436,8 @@
                 <article class="bd-article">
                   
   <h1>Source code for AFQ.data.fetch</h1><div class="highlight"><pre>
-<span></span><span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span></span><span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">logging</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">os.path</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">op</span>
@@ -462,7 +464,6 @@
 <span class="kn">from</span><span class="w"> </span><span class="nn">tqdm.auto</span><span class="w"> </span><span class="kn">import</span> <span class="n">tqdm</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">AFQ._fixes</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_simplified_transform</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">AFQ.data.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">aws_import_msg_error</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">AFQ.registration</span><span class="w"> </span><span class="kn">import</span> <span class="n">read_old_mapping</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">AFQ.utils.path</span><span class="w"> </span><span class="kn">import</span> <span class="n">apply_cmd_to_afq_derivs</span><span class="p">,</span> <span class="n">drop_extension</span>
 
@@ -498,7 +499,6 @@
     <span class="s2">"fetch_stanford_hardi_tractography"</span><span class="p">,</span>
     <span class="s2">"read_stanford_hardi_tractography"</span><span class="p">,</span>
     <span class="s2">"organize_stanford_data"</span><span class="p">,</span>
-    <span class="s2">"fetch_stanford_hardi_lv1"</span><span class="p">,</span>
 <span class="p">]</span>
 
 
@@ -509,6 +509,18 @@
     <span class="n">afq_home</span> <span class="o">=</span> <span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">op</span><span class="o">.</span><span class="n">expanduser</span><span class="p">(</span><span class="s2">"~"</span><span class="p">),</span> <span class="s2">"AFQ_data"</span><span class="p">)</span>
 
 <span class="n">baseurl</span> <span class="o">=</span> <span class="s2">"https://ndownloader.figshare.com/files/"</span>
+<span class="n">gh_releases_url</span> <span class="o">=</span> <span class="s2">"https://github.com/tractometry/tractometry-data/releases/download/"</span>
+<span class="n">afq_templates_host</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">gh_releases_url</span><span class="si">}</span><span class="s2">AFQ-templates/"</span>
+<span class="n">afq_extratemplates_host</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">gh_releases_url</span><span class="si">}</span><span class="s2">AFQ-extratemplates/"</span>
+<span class="n">baby_templates_host</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">gh_releases_url</span><span class="si">}</span><span class="s2">baby-templates/"</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_file_md5</span><span class="p">(</span><span class="n">fpath</span><span class="p">):</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">fpath</span><span class="p">,</span> <span class="s2">"rb"</span><span class="p">)</span> <span class="k">as</span> <span class="n">fobj</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">file_digest</span><span class="p">(</span><span class="n">fobj</span><span class="p">,</span> <span class="s2">"md5"</span><span class="p">)</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
+    <span class="k">except</span> <span class="ne">OSError</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_make_reusable_fetcher</span><span class="p">(</span>
@@ -521,12 +533,23 @@
     <span class="n">md5_list</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
     <span class="o">**</span><span class="n">make_fetcher_kwargs</span><span class="p">,</span>
 <span class="p">):</span>
+    <span class="n">verified</span> <span class="o">=</span> <span class="kc">False</span>
+
     <span class="k">def</span><span class="w"> </span><span class="nf">fetcher</span><span class="p">():</span>
+        <span class="k">nonlocal</span> <span class="n">verified</span>
         <span class="n">all_files_downloaded</span> <span class="o">=</span> <span class="kc">True</span>
-        <span class="k">for</span> <span class="n">fname</span> <span class="ow">in</span> <span class="n">local_fnames</span><span class="p">:</span>
-            <span class="k">if</span> <span class="ow">not</span> <span class="n">op</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">folder</span><span class="p">,</span> <span class="n">fname</span><span class="p">)):</span>
+        <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">fname</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">local_fnames</span><span class="p">):</span>
+            <span class="n">fpath</span> <span class="o">=</span> <span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">folder</span><span class="p">,</span> <span class="n">fname</span><span class="p">)</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">op</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="n">fpath</span><span class="p">):</span>
                 <span class="n">all_files_downloaded</span> <span class="o">=</span> <span class="kc">False</span>
+                <span class="n">verified</span> <span class="o">=</span> <span class="kc">False</span>
+                <span class="k">break</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">verified</span> <span class="ow">and</span> <span class="n">md5_list</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">md5_list</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">_file_md5</span><span class="p">(</span><span class="n">fpath</span><span class="p">)</span> <span class="o">!=</span> <span class="n">md5_list</span><span class="p">[</span><span class="n">i</span><span class="p">]:</span>
+                    <span class="n">all_files_downloaded</span> <span class="o">=</span> <span class="kc">False</span>
+                    <span class="k">break</span>
         <span class="k">if</span> <span class="n">all_files_downloaded</span><span class="p">:</span>
+            <span class="n">verified</span> <span class="o">=</span> <span class="kc">True</span>
             <span class="n">files</span> <span class="o">=</span> <span class="p">{}</span>
             <span class="k">for</span> <span class="p">(</span>
                 <span class="n">i</span><span class="p">,</span>
@@ -535,15 +558,18 @@
                 <span class="n">files</span><span class="p">[</span><span class="n">n</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">baseurl</span> <span class="o">+</span> <span class="n">f</span><span class="p">,</span> <span class="n">md5_list</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">if</span> <span class="n">md5_list</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span>
             <span class="k">return</span> <span class="n">files</span><span class="p">,</span> <span class="n">folder</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="k">return</span> <span class="n">_make_fetcher</span><span class="p">(</span>
+            <span class="n">res</span> <span class="o">=</span> <span class="n">_make_fetcher</span><span class="p">(</span>
                 <span class="n">name</span><span class="p">,</span>
                 <span class="n">folder</span><span class="p">,</span>
                 <span class="n">baseurl</span><span class="p">,</span>
                 <span class="n">remote_fnames</span><span class="p">,</span>
                 <span class="n">local_fnames</span><span class="p">,</span>
                 <span class="n">doc</span><span class="o">=</span><span class="n">doc</span><span class="p">,</span>
+                <span class="n">md5_list</span><span class="o">=</span><span class="n">md5_list</span><span class="p">,</span>
                 <span class="o">**</span><span class="n">make_fetcher_kwargs</span><span class="p">,</span>
             <span class="p">)()</span>
+            <span class="n">verified</span> <span class="o">=</span> <span class="kc">True</span>
+            <span class="k">return</span> <span class="n">res</span>
 
     <span class="n">fetcher</span><span class="o">.</span><span class="vm">__name__</span> <span class="o">=</span> <span class="n">name</span>
     <span class="n">fetcher</span><span class="o">.</span><span class="vm">__doc__</span> <span class="o">=</span> <span class="n">doc</span>
@@ -597,26 +623,6 @@
     <span class="s2">"R_Temporal.nii.gz"</span><span class="p">,</span>
 <span class="p">]</span>
 
-<span class="n">callosum_remote_fnames</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s2">"5273794"</span><span class="p">,</span>
-    <span class="s2">"5273797"</span><span class="p">,</span>
-    <span class="s2">"5273800"</span><span class="p">,</span>
-    <span class="s2">"5273803"</span><span class="p">,</span>
-    <span class="s2">"5273806"</span><span class="p">,</span>
-    <span class="s2">"5273809"</span><span class="p">,</span>
-    <span class="s2">"5273812"</span><span class="p">,</span>
-    <span class="s2">"5273815"</span><span class="p">,</span>
-    <span class="s2">"5273821"</span><span class="p">,</span>
-    <span class="s2">"5273818"</span><span class="p">,</span>
-    <span class="s2">"5273824"</span><span class="p">,</span>
-    <span class="s2">"5273827"</span><span class="p">,</span>
-    <span class="s2">"5273830"</span><span class="p">,</span>
-    <span class="s2">"5273833"</span><span class="p">,</span>
-    <span class="s2">"5273836"</span><span class="p">,</span>
-    <span class="s2">"5273839"</span><span class="p">,</span>
-    <span class="s2">"5273842"</span><span class="p">,</span>
-<span class="p">]</span>
-
 <span class="n">callosum_md5_hashes</span> <span class="o">=</span> <span class="p">[</span>
     <span class="s2">"709fa90baadeacd64f1d62b5049a4125"</span><span class="p">,</span>
     <span class="s2">"987c6169de807c4e93dc2cbd7a25d506"</span><span class="p">,</span>
@@ -642,8 +648,8 @@
 <span class="n">fetch_callosum_templates</span> <span class="o">=</span> <span class="n">_make_reusable_fetcher</span><span class="p">(</span>
     <span class="s2">"fetch_callosum_templates"</span><span class="p">,</span>
     <span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">afq_home</span><span class="p">,</span> <span class="s2">"callosum_templates"</span><span class="p">),</span>
-    <span class="n">baseurl</span><span class="p">,</span>
-    <span class="n">callosum_remote_fnames</span><span class="p">,</span>
+    <span class="n">afq_extratemplates_host</span><span class="p">,</span>
+    <span class="n">callosum_fnames</span><span class="p">,</span>
     <span class="n">callosum_fnames</span><span class="p">,</span>
     <span class="n">md5_list</span><span class="o">=</span><span class="n">callosum_md5_hashes</span><span class="p">,</span>
     <span class="n">doc</span><span class="o">=</span><span class="s2">"Download AFQ callosum templates"</span><span class="p">,</span>
@@ -687,23 +693,23 @@
 
 
 
-<span class="n">synthseg_remote_fnames</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"60017432"</span><span class="p">,</span> <span class="s2">"62817277"</span><span class="p">,</span> <span class="s2">"62900542"</span><span class="p">]</span>
-
 <span class="n">synthseg_fnames</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"synthseg2.onnx"</span><span class="p">,</span> <span class="s2">"synthseg2pc_only.onnx"</span><span class="p">,</span> <span class="s2">"synthseg_hypo.onnx"</span><span class="p">]</span>
 
 <span class="n">synthseg_md5_hashes</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s2">"c9e74653b96ce1725ec078bae4d63eb4"</span><span class="p">,</span>
-    <span class="s2">"ab93a9160958f713dee6a5a63fd6fdd8"</span><span class="p">,</span>
-    <span class="s2">"7f4908aebaed11b7edea12ba59a56e20"</span><span class="p">,</span>
+    <span class="s2">"df32c1055baf5b5bc40e87f825a2aa72"</span><span class="p">,</span>
+    <span class="s2">"499e64069f4b196a4ac48615b2798e96"</span><span class="p">,</span>
+    <span class="s2">"ea640cdd5812f469e1a9b68715e4dec7"</span><span class="p">,</span>
 <span class="p">]</span>
+
+<span class="n">synthseg_host</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">gh_releases_url</span><span class="si">}</span><span class="s2">Synthseg_ONNX/"</span>
 
 <div class="viewcode-block" id="fetch_synthseg_models">
 <a class="viewcode-back" href="../../../reference/api/AFQ/data/fetch/index.html#AFQ.data.fetch.fetch_synthseg_models">[docs]</a>
-<span class="n">fetch_synthseg_models</span> <span class="o">=</span> <span class="n">_make_reusable_fetcher</span><span class="p">(</span>
+<span class="n">fetch_synthseg_models</span> <span class="o">=</span> <span class="n">_make_fetcher</span><span class="p">(</span>
     <span class="s2">"fetch_synthseg_models"</span><span class="p">,</span>
     <span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">afq_home</span><span class="p">,</span> <span class="s2">"synthseg_onnx"</span><span class="p">),</span>
-    <span class="n">baseurl</span><span class="p">,</span>
-    <span class="n">synthseg_remote_fnames</span><span class="p">,</span>
+    <span class="n">synthseg_host</span><span class="p">,</span>
+    <span class="n">synthseg_fnames</span><span class="p">,</span>
     <span class="n">synthseg_fnames</span><span class="p">,</span>
     <span class="n">md5_list</span><span class="o">=</span><span class="n">synthseg_md5_hashes</span><span class="p">,</span>
     <span class="n">doc</span><span class="o">=</span><span class="s2">"Download ONNX SynthSeg models"</span><span class="p">,</span>
@@ -808,7 +814,7 @@
 <span class="c1">#</span>
 <span class="c1"># Templates downloaded from:</span>
 <span class="c1">#</span>
-<span class="c1"># - https://figshare.com/articles/dataset/ROIs_probabilistic_maps_and_transform_data_for_pediatric_automated_fiber_quantification/13027487  # noqa</span>
+<span class="c1"># - https://github.com/tractometry/tractometry-data/releases/tag/baby-templates</span>
 <span class="c1">#</span>
 
 <span class="n">pediatric_fnames</span> <span class="o">=</span> <span class="p">[</span>
@@ -955,83 +961,11 @@
     <span class="s2">"4c93bea7a72ac2b7475201acef5a1fc4"</span><span class="p">,</span>
 <span class="p">]</span>
 
-<span class="n">pediatric_remote_fnames</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s2">"24880625"</span><span class="p">,</span>
-    <span class="s2">"24880628"</span><span class="p">,</span>
-    <span class="s2">"24880631"</span><span class="p">,</span>
-    <span class="s2">"24880634"</span><span class="p">,</span>
-    <span class="s2">"24880637"</span><span class="p">,</span>
-    <span class="s2">"24880640"</span><span class="p">,</span>
-    <span class="s2">"24880643"</span><span class="p">,</span>
-    <span class="s2">"24880646"</span><span class="p">,</span>
-    <span class="s2">"24880649"</span><span class="p">,</span>
-    <span class="s2">"24880652"</span><span class="p">,</span>
-    <span class="s2">"24880655"</span><span class="p">,</span>
-    <span class="s2">"24880661"</span><span class="p">,</span>
-    <span class="s2">"24880664"</span><span class="p">,</span>
-    <span class="s2">"24880667"</span><span class="p">,</span>
-    <span class="s2">"46407571"</span><span class="p">,</span>
-    <span class="s2">"46407568"</span><span class="p">,</span>
-    <span class="s2">"24880676"</span><span class="p">,</span>
-    <span class="s2">"24880679"</span><span class="p">,</span>
-    <span class="s2">"24880685"</span><span class="p">,</span>
-    <span class="s2">"24880688"</span><span class="p">,</span>
-    <span class="s2">"24880691"</span><span class="p">,</span>
-    <span class="s2">"24880694"</span><span class="p">,</span>
-    <span class="s2">"24880697"</span><span class="p">,</span>
-    <span class="s2">"24880700"</span><span class="p">,</span>
-    <span class="s2">"24880703"</span><span class="p">,</span>
-    <span class="s2">"24880706"</span><span class="p">,</span>
-    <span class="s2">"24880712"</span><span class="p">,</span>
-    <span class="s2">"24880715"</span><span class="p">,</span>
-    <span class="s2">"24880718"</span><span class="p">,</span>
-    <span class="s2">"24880721"</span><span class="p">,</span>
-    <span class="s2">"24880724"</span><span class="p">,</span>
-    <span class="s2">"24880727"</span><span class="p">,</span>
-    <span class="s2">"24880730"</span><span class="p">,</span>
-    <span class="s2">"24880733"</span><span class="p">,</span>
-    <span class="s2">"24880736"</span><span class="p">,</span>
-    <span class="s2">"24880748"</span><span class="p">,</span>
-    <span class="s2">"24880739"</span><span class="p">,</span>
-    <span class="s2">"24880742"</span><span class="p">,</span>
-    <span class="s2">"24880754"</span><span class="p">,</span>
-    <span class="s2">"24880757"</span><span class="p">,</span>
-    <span class="s2">"24880760"</span><span class="p">,</span>
-    <span class="s2">"24880763"</span><span class="p">,</span>
-    <span class="s2">"24880769"</span><span class="p">,</span>
-    <span class="s2">"24880772"</span><span class="p">,</span>
-    <span class="s2">"24880775"</span><span class="p">,</span>
-    <span class="s2">"24880778"</span><span class="p">,</span>
-    <span class="s2">"24880781"</span><span class="p">,</span>
-    <span class="s2">"24880787"</span><span class="p">,</span>
-    <span class="s2">"24880790"</span><span class="p">,</span>
-    <span class="s2">"24880793"</span><span class="p">,</span>
-    <span class="s2">"24880796"</span><span class="p">,</span>
-    <span class="s2">"24880802"</span><span class="p">,</span>
-    <span class="s2">"24880805"</span><span class="p">,</span>
-    <span class="s2">"24880808"</span><span class="p">,</span>
-    <span class="s2">"24880616"</span><span class="p">,</span>
-    <span class="s2">"24880613"</span><span class="p">,</span>
-    <span class="s2">"54869903"</span><span class="p">,</span>
-    <span class="s2">"42120480"</span><span class="p">,</span>
-    <span class="s2">"42120483"</span><span class="p">,</span>
-    <span class="s2">"42120486"</span><span class="p">,</span>
-    <span class="s2">"42120489"</span><span class="p">,</span>
-    <span class="s2">"42120492"</span><span class="p">,</span>
-    <span class="s2">"42120495"</span><span class="p">,</span>
-    <span class="s2">"42121791"</span><span class="p">,</span>
-    <span class="s2">"42121794"</span><span class="p">,</span>
-    <span class="s2">"42121836"</span><span class="p">,</span>
-    <span class="s2">"42121839"</span><span class="p">,</span>
-    <span class="s2">"42121803"</span><span class="p">,</span>
-    <span class="s2">"42121806"</span><span class="p">,</span>
-<span class="p">]</span>
-
 <span class="n">fetch_pediatric_templates</span> <span class="o">=</span> <span class="n">_make_reusable_fetcher</span><span class="p">(</span>
     <span class="s2">"fetch_pediatric_templates"</span><span class="p">,</span>
     <span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">afq_home</span><span class="p">,</span> <span class="s2">"pediatric_templates"</span><span class="p">),</span>
-    <span class="s2">"https://ndownloader.figshare.com/files/"</span><span class="p">,</span>
-    <span class="n">pediatric_remote_fnames</span><span class="p">,</span>
+    <span class="n">baby_templates_host</span><span class="p">,</span>
+    <span class="n">pediatric_fnames</span><span class="p">,</span>
     <span class="n">pediatric_fnames</span><span class="p">,</span>
     <span class="n">md5_list</span><span class="o">=</span><span class="n">pediatric_md5_hashes</span><span class="p">,</span>
     <span class="n">doc</span><span class="o">=</span><span class="s2">"Download pediatric templates"</span><span class="p">,</span>
@@ -1133,7 +1067,7 @@
         <span class="n">static_affine</span><span class="o">=</span><span class="n">resample_to</span><span class="o">.</span><span class="n">affine</span><span class="p">,</span>
     <span class="p">)</span><span class="o">.</span><span class="n">get_fdata</span><span class="p">()</span>
     <span class="k">if</span> <span class="n">threshold</span><span class="p">:</span>
-        <span class="n">as_array</span> <span class="o">=</span> <span class="p">(</span><span class="n">as_array</span> <span class="o">&gt;</span> <span class="n">threshold</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+        <span class="n">as_array</span> <span class="o">=</span> <span class="p">(</span><span class="n">as_array</span> <span class="o">&gt;</span> <span class="n">threshold</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">uint8</span><span class="p">)</span>
 
     <span class="n">img</span> <span class="o">=</span> <span class="n">nib</span><span class="o">.</span><span class="n">Nifti1Image</span><span class="p">(</span><span class="n">as_array</span><span class="p">,</span> <span class="n">resample_to</span><span class="o">.</span><span class="n">affine</span><span class="p">)</span>
 
@@ -1262,128 +1196,6 @@
 <span class="p">]</span>
 
 
-<span class="n">template_remote_fnames</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s2">"5273680"</span><span class="p">,</span>
-    <span class="s2">"5273683"</span><span class="p">,</span>
-    <span class="s2">"5273686"</span><span class="p">,</span>
-    <span class="s2">"5273689"</span><span class="p">,</span>
-    <span class="s2">"11458274"</span><span class="p">,</span>
-    <span class="s2">"11458277"</span><span class="p">,</span>
-    <span class="s2">"5273695"</span><span class="p">,</span>
-    <span class="s2">"5273692"</span><span class="p">,</span>
-    <span class="s2">"5273698"</span><span class="p">,</span>
-    <span class="s2">"5273701"</span><span class="p">,</span>
-    <span class="s2">"11458268"</span><span class="p">,</span>
-    <span class="s2">"11458271"</span><span class="p">,</span>
-    <span class="s2">"5273704"</span><span class="p">,</span>
-    <span class="s2">"5273707"</span><span class="p">,</span>
-    <span class="s2">"46407574"</span><span class="p">,</span>
-    <span class="s2">"46407577"</span><span class="p">,</span>
-    <span class="s2">"11458262"</span><span class="p">,</span>
-    <span class="s2">"11458265"</span><span class="p">,</span>
-    <span class="s2">"5273716"</span><span class="p">,</span>
-    <span class="s2">"5273719"</span><span class="p">,</span>
-    <span class="s2">"11458220"</span><span class="p">,</span>
-    <span class="s2">"5273722"</span><span class="p">,</span>
-    <span class="s2">"5273725"</span><span class="p">,</span>
-    <span class="s2">"11458226"</span><span class="p">,</span>
-    <span class="s2">"5273728"</span><span class="p">,</span>
-    <span class="s2">"5273731"</span><span class="p">,</span>
-    <span class="s2">"5273734"</span><span class="p">,</span>
-    <span class="s2">"5273746"</span><span class="p">,</span>
-    <span class="s2">"11458259"</span><span class="p">,</span>
-    <span class="s2">"11458256"</span><span class="p">,</span>
-    <span class="s2">"5273737"</span><span class="p">,</span>
-    <span class="s2">"5273740"</span><span class="p">,</span>
-    <span class="s2">"5273743"</span><span class="p">,</span>
-    <span class="s2">"5273749"</span><span class="p">,</span>
-    <span class="s2">"11458250"</span><span class="p">,</span>
-    <span class="s2">"11458253"</span><span class="p">,</span>
-    <span class="s2">"5273752"</span><span class="p">,</span>
-    <span class="s2">"5273755"</span><span class="p">,</span>
-    <span class="s2">"5273758"</span><span class="p">,</span>
-    <span class="s2">"5273761"</span><span class="p">,</span>
-    <span class="s2">"11458244"</span><span class="p">,</span>
-    <span class="s2">"11458247"</span><span class="p">,</span>
-    <span class="s2">"5273764"</span><span class="p">,</span>
-    <span class="s2">"5273767"</span><span class="p">,</span>
-    <span class="s2">"5273770"</span><span class="p">,</span>
-    <span class="s2">"5273773"</span><span class="p">,</span>
-    <span class="s2">"5273776"</span><span class="p">,</span>
-    <span class="s2">"5273791"</span><span class="p">,</span>
-    <span class="s2">"11458238"</span><span class="p">,</span>
-    <span class="s2">"11458241"</span><span class="p">,</span>
-    <span class="s2">"5273779"</span><span class="p">,</span>
-    <span class="s2">"5273782"</span><span class="p">,</span>
-    <span class="s2">"5273785"</span><span class="p">,</span>
-    <span class="s2">"5273788"</span><span class="p">,</span>
-    <span class="s2">"11458223"</span><span class="p">,</span>
-    <span class="s2">"11458229"</span><span class="p">,</span>
-    <span class="s2">"11458232"</span><span class="p">,</span>
-    <span class="s2">"11458235"</span><span class="p">,</span>
-    <span class="s2">"40943972"</span><span class="p">,</span>
-    <span class="s2">"40943975"</span><span class="p">,</span>
-    <span class="s2">"40943978"</span><span class="p">,</span>
-    <span class="s2">"40943981"</span><span class="p">,</span>
-    <span class="s2">"40943984"</span><span class="p">,</span>
-    <span class="s2">"40943987"</span><span class="p">,</span>
-    <span class="s2">"40943990"</span><span class="p">,</span>
-    <span class="s2">"40943993"</span><span class="p">,</span>
-    <span class="s2">"40943996"</span><span class="p">,</span>
-    <span class="s2">"40943999"</span><span class="p">,</span>
-    <span class="s2">"40944002"</span><span class="p">,</span>
-    <span class="s2">"40944005"</span><span class="p">,</span>
-    <span class="s2">"40944008"</span><span class="p">,</span>
-    <span class="s2">"40944011"</span><span class="p">,</span>
-    <span class="s2">"40944014"</span><span class="p">,</span>
-    <span class="s2">"40944017"</span><span class="p">,</span>
-    <span class="s2">"40944020"</span><span class="p">,</span>
-    <span class="s2">"40944023"</span><span class="p">,</span>
-    <span class="s2">"40944026"</span><span class="p">,</span>
-    <span class="s2">"40944029"</span><span class="p">,</span>
-    <span class="s2">"40944032"</span><span class="p">,</span>
-    <span class="s2">"40944035"</span><span class="p">,</span>
-    <span class="s2">"40944038"</span><span class="p">,</span>
-    <span class="s2">"40944041"</span><span class="p">,</span>
-    <span class="s2">"40944044"</span><span class="p">,</span>
-    <span class="s2">"40944047"</span><span class="p">,</span>
-    <span class="s2">"40944050"</span><span class="p">,</span>
-    <span class="s2">"40944053"</span><span class="p">,</span>
-    <span class="s2">"40944056"</span><span class="p">,</span>
-    <span class="s2">"40944059"</span><span class="p">,</span>
-    <span class="s2">"40944062"</span><span class="p">,</span>
-    <span class="s2">"40944065"</span><span class="p">,</span>
-    <span class="s2">"40944068"</span><span class="p">,</span>
-    <span class="s2">"40944074"</span><span class="p">,</span>
-    <span class="s2">"40944077"</span><span class="p">,</span>
-    <span class="s2">"40944080"</span><span class="p">,</span>
-    <span class="s2">"61737616"</span><span class="p">,</span>
-    <span class="s2">"61737619"</span><span class="p">,</span>
-    <span class="s2">"61970155"</span><span class="p">,</span>
-    <span class="s2">"61970158"</span><span class="p">,</span>
-    <span class="s2">"62582581"</span><span class="p">,</span>
-    <span class="s2">"62582587"</span><span class="p">,</span>
-    <span class="s2">"62582584"</span><span class="p">,</span>
-    <span class="s2">"62582590"</span><span class="p">,</span>
-    <span class="s2">"62213933"</span><span class="p">,</span>
-    <span class="s2">"62213936"</span><span class="p">,</span>
-    <span class="s2">"62213939"</span><span class="p">,</span>
-    <span class="s2">"62213942"</span><span class="p">,</span>
-    <span class="s2">"62282968"</span><span class="p">,</span>
-    <span class="s2">"62282971"</span><span class="p">,</span>
-    <span class="s2">"62316400"</span><span class="p">,</span>
-    <span class="s2">"62316403"</span><span class="p">,</span>
-    <span class="s2">"62283226"</span><span class="p">,</span>
-    <span class="s2">"62283229"</span><span class="p">,</span>
-    <span class="s2">"62582593"</span><span class="p">,</span>
-    <span class="s2">"62582596"</span><span class="p">,</span>
-    <span class="s2">"62582599"</span><span class="p">,</span>
-    <span class="s2">"62582602"</span><span class="p">,</span>
-    <span class="s2">"64928463"</span><span class="p">,</span>
-    <span class="s2">"64928466"</span><span class="p">,</span>
-<span class="p">]</span>
-
-
 <span class="n">template_md5_hashes</span> <span class="o">=</span> <span class="p">[</span>
     <span class="s2">"6b7aaed1a2982fd0ea436a223133908b"</span><span class="p">,</span>
     <span class="s2">"fd60d46d4e3cbd906c86e4c9e4fd6e2a"</span><span class="p">,</span>
@@ -1443,7 +1255,6 @@
     <span class="s2">"71a7455cb4062dc39b1677c118c7b5a5"</span><span class="p">,</span>
     <span class="s2">"19590c712f1776da1fdba64d4eb7f1f6"</span><span class="p">,</span>
     <span class="s2">"04d5af0feb2c1b5b52a87ccbbf148e4b"</span><span class="p">,</span>
-    <span class="s2">"53c277be990d00f7de04f2ea35e74d73"</span><span class="p">,</span>
     <span class="s2">"a06b2e2e52c09a601f683dc39859a7f1"</span><span class="p">,</span>
     <span class="s2">"bee876a34fdb03e69a418b791f90975a"</span><span class="p">,</span>
     <span class="s2">"680749c9e4565bc02492019d57d8e7d7"</span><span class="p">,</span>
@@ -1511,8 +1322,8 @@
 <span class="n">fetch_templates</span> <span class="o">=</span> <span class="n">_make_reusable_fetcher</span><span class="p">(</span>
     <span class="s2">"fetch_templates"</span><span class="p">,</span>
     <span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">afq_home</span><span class="p">,</span> <span class="s2">"templates"</span><span class="p">),</span>
-    <span class="n">baseurl</span><span class="p">,</span>
-    <span class="n">template_remote_fnames</span><span class="p">,</span>
+    <span class="n">afq_templates_host</span><span class="p">,</span>
+    <span class="n">template_fnames</span><span class="p">,</span>
     <span class="n">template_fnames</span><span class="p">,</span>
     <span class="n">md5_list</span><span class="o">=</span><span class="n">template_md5_hashes</span><span class="p">,</span>
     <span class="n">doc</span><span class="o">=</span><span class="s2">"Download AFQ templates"</span><span class="p">,</span>
@@ -1648,19 +1459,6 @@
 <span class="p">]</span>
 
 
-<span class="n">org800_remote_fnames</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s2">"61762231"</span><span class="p">,</span>
-    <span class="s2">"61762267"</span><span class="p">,</span>
-    <span class="s2">"61762270"</span><span class="p">,</span>
-    <span class="s2">"61762273"</span><span class="p">,</span>
-    <span class="s2">"61762276"</span><span class="p">,</span>
-    <span class="s2">"61762279"</span><span class="p">,</span>
-    <span class="s2">"61762282"</span><span class="p">,</span>
-    <span class="s2">"61762285"</span><span class="p">,</span>
-    <span class="s2">"61762288"</span><span class="p">,</span>
-<span class="p">]</span>
-
-
 <span class="n">org800_md5_hashes</span> <span class="o">=</span> <span class="p">[</span>
     <span class="s2">"9022799a73359209080ea832b22ec09b"</span><span class="p">,</span>
     <span class="s2">"09bfa384f5c44801dfa382d31392a979"</span><span class="p">,</span>
@@ -1676,8 +1474,8 @@
 <span class="n">fetch_org800_templates</span> <span class="o">=</span> <span class="n">_make_reusable_fetcher</span><span class="p">(</span>
     <span class="s2">"fetch_org800_templates"</span><span class="p">,</span>
     <span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">afq_home</span><span class="p">,</span> <span class="s2">"org800_templates"</span><span class="p">),</span>
-    <span class="n">baseurl</span><span class="p">,</span>
-    <span class="n">org800_remote_fnames</span><span class="p">,</span>
+    <span class="n">afq_extratemplates_host</span><span class="p">,</span>
+    <span class="n">org800_fnames</span><span class="p">,</span>
     <span class="n">org800_fnames</span><span class="p">,</span>
     <span class="n">md5_list</span><span class="o">=</span><span class="n">org800_md5_hashes</span><span class="p">,</span>
     <span class="n">doc</span><span class="o">=</span><span class="s2">"Download AFQ org800 templates"</span><span class="p">,</span>
@@ -1747,16 +1545,22 @@
 <span class="n">massp_fnames</span> <span class="o">=</span> <span class="p">[</span>
     <span class="s2">"left_VTA.nii.gz"</span><span class="p">,</span>
     <span class="s2">"right_VTA.nii.gz"</span><span class="p">,</span>
+    <span class="s2">"left_SN.nii.gz"</span><span class="p">,</span>
+    <span class="s2">"right_SN.nii.gz"</span><span class="p">,</span>
 <span class="p">]</span>
 
 <span class="n">massp_remote_fnames</span> <span class="o">=</span> <span class="p">[</span>
     <span class="s2">"34892325"</span><span class="p">,</span>
     <span class="s2">"34892319"</span><span class="p">,</span>
+    <span class="s2">"34892433"</span><span class="p">,</span>
+    <span class="s2">"34892427"</span><span class="p">,</span>
 <span class="p">]</span>
 
 <span class="n">massp_md5_hashes</span> <span class="o">=</span> <span class="p">[</span>
     <span class="s2">"03d65d85abb161ea25501c343c136e40"</span><span class="p">,</span>
     <span class="s2">"440874b899d2c1057e5fd77b8b350bc4"</span><span class="p">,</span>
+    <span class="s2">"481bd3acf0835306982d924c8f8852ab"</span><span class="p">,</span>
+    <span class="s2">"b48b8e25f1c4dd118c5c2b8e25f61c34"</span><span class="p">,</span>
 <span class="p">]</span>
 
 <span class="n">fetch_massp_templates</span> <span class="o">=</span> <span class="n">_make_reusable_fetcher</span><span class="p">(</span>
@@ -1821,7 +1625,7 @@
 <span class="p">]</span>
 
 <span class="n">cp_remote_fnames</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s2">"40897772"</span><span class="p">,</span>
+    <span class="s2">"40897802"</span><span class="p">,</span>
     <span class="s2">"40897787"</span><span class="p">,</span>
     <span class="s2">"40897805"</span><span class="p">,</span>
     <span class="s2">"40897769"</span><span class="p">,</span>
@@ -1911,19 +1715,6 @@
     <span class="s2">"SLFt_roi2_R.nii.gz"</span><span class="p">,</span>
 <span class="p">]</span>
 
-<span class="n">slf_remote_fnames</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s2">"60885217"</span><span class="p">,</span>
-    <span class="s2">"60885220"</span><span class="p">,</span>
-    <span class="s2">"60885223"</span><span class="p">,</span>
-    <span class="s2">"60885226"</span><span class="p">,</span>
-    <span class="s2">"60885229"</span><span class="p">,</span>
-    <span class="s2">"60885232"</span><span class="p">,</span>
-    <span class="s2">"60885235"</span><span class="p">,</span>
-    <span class="s2">"60885238"</span><span class="p">,</span>
-    <span class="s2">"60885241"</span><span class="p">,</span>
-    <span class="s2">"60885244"</span><span class="p">,</span>
-<span class="p">]</span>
-
 <span class="n">slf_md5_hashes</span> <span class="o">=</span> <span class="p">[</span>
     <span class="s2">"b9515633cb4fce35a1407bc0b73f553b"</span><span class="p">,</span>
     <span class="s2">"7dfdaffb567c8cb11cda6823f199af1a"</span><span class="p">,</span>
@@ -1940,8 +1731,8 @@
 <span class="n">fetch_slf_templates</span> <span class="o">=</span> <span class="n">_make_reusable_fetcher</span><span class="p">(</span>
     <span class="s2">"fetch_slf_templates"</span><span class="p">,</span>
     <span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">afq_home</span><span class="p">,</span> <span class="s2">"slf_templates"</span><span class="p">),</span>
-    <span class="n">baseurl</span><span class="p">,</span>
-    <span class="n">slf_remote_fnames</span><span class="p">,</span>
+    <span class="n">afq_extratemplates_host</span><span class="p">,</span>
+    <span class="n">slf_fnames</span><span class="p">,</span>
     <span class="n">slf_fnames</span><span class="p">,</span>
     <span class="n">md5_list</span><span class="o">=</span><span class="n">slf_md5_hashes</span><span class="p">,</span>
     <span class="n">doc</span><span class="o">=</span><span class="s2">"Download AFQ SLF templates"</span><span class="p">,</span>
@@ -1996,23 +1787,6 @@
     <span class="s2">"right_OR_2.nii.gz"</span><span class="p">,</span>
     <span class="s2">"right_pos_thal_MNI.nii.gz"</span><span class="p">,</span>
     <span class="s2">"right_TP_MNI.nii.gz"</span><span class="p">,</span>
-<span class="p">]</span>
-
-<span class="n">or_remote_fnames</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s2">"36514170"</span><span class="p">,</span>
-    <span class="s2">"26831633"</span><span class="p">,</span>
-    <span class="s2">"36514173"</span><span class="p">,</span>
-    <span class="s2">"26831639"</span><span class="p">,</span>
-    <span class="s2">"26831642"</span><span class="p">,</span>
-    <span class="s2">"26831645"</span><span class="p">,</span>
-    <span class="s2">"26831648"</span><span class="p">,</span>
-    <span class="s2">"63998848"</span><span class="p">,</span>
-    <span class="s2">"26831654"</span><span class="p">,</span>
-    <span class="s2">"26831657"</span><span class="p">,</span>
-    <span class="s2">"26831660"</span><span class="p">,</span>
-    <span class="s2">"26831663"</span><span class="p">,</span>
-    <span class="s2">"26831666"</span><span class="p">,</span>
-    <span class="s2">"26831669"</span><span class="p">,</span>
 <span class="p">]</span>
 
 <span class="n">or_md5_hashes</span> <span class="o">=</span> <span class="p">[</span>
@@ -2103,8 +1877,8 @@
 <span class="n">fetch_or_templates</span> <span class="o">=</span> <span class="n">_make_reusable_fetcher</span><span class="p">(</span>
     <span class="s2">"fetch_or_templates"</span><span class="p">,</span>
     <span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">afq_home</span><span class="p">,</span> <span class="s2">"or_templates"</span><span class="p">),</span>
-    <span class="n">baseurl</span><span class="p">,</span>
-    <span class="n">or_remote_fnames</span><span class="p">,</span>
+    <span class="n">afq_extratemplates_host</span><span class="p">,</span>
+    <span class="n">or_fnames</span><span class="p">,</span>
     <span class="n">or_fnames</span><span class="p">,</span>
     <span class="n">md5_list</span><span class="o">=</span><span class="n">or_md5_hashes</span><span class="p">,</span>
     <span class="n">doc</span><span class="o">=</span><span class="s2">"Download AFQ or templates"</span><span class="p">,</span>
@@ -2389,21 +2163,6 @@
             <span class="s2">"GeneratedBy"</span><span class="p">:</span> <span class="p">[{</span><span class="s2">"Name"</span><span class="p">:</span> <span class="s2">"freesurfer"</span><span class="p">}],</span>
         <span class="p">},</span>
     <span class="p">)</span></div>
-
-
-
-<div class="viewcode-block" id="fetch_stanford_hardi_lv1">
-<a class="viewcode-back" href="../../../reference/api/AFQ/data/fetch/index.html#AFQ.data.fetch.fetch_stanford_hardi_lv1">[docs]</a>
-<span class="n">fetch_stanford_hardi_lv1</span> <span class="o">=</span> <span class="n">_make_reusable_fetcher</span><span class="p">(</span>
-    <span class="s2">"fetch_stanford_hardi_lv1"</span><span class="p">,</span>
-    <span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">afq_home</span><span class="p">,</span> <span class="s2">"stanford_hardi"</span><span class="p">,</span> <span class="s2">"derivatives/freesurfer/sub-01/ses-01/anat"</span><span class="p">),</span>
-    <span class="s2">"https://stacks.stanford.edu/file/druid:ng782rw8378/"</span><span class="p">,</span>
-    <span class="p">[</span><span class="s2">"SUB1_LV1.nii.gz"</span><span class="p">],</span>
-    <span class="p">[</span><span class="s2">"sub-01_ses-01_desc-LV1_anat.nii.gz"</span><span class="p">],</span>
-    <span class="n">md5_list</span><span class="o">=</span><span class="p">[</span><span class="s2">"e403c602e53e5491414f86af5f08a913"</span><span class="p">],</span>
-    <span class="n">doc</span><span class="o">=</span><span class="s2">"Download the LV1 segmentation for the Standord Hardi subject"</span><span class="p">,</span>
-    <span class="n">unzip</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
-<span class="p">)</span></div>
 
 
 
@@ -2747,10 +2506,7 @@
 <span class="sd">           a format for organizing and describing outputs of neuroimaging</span>
 <span class="sd">           experiments. Scientific Data, 3::160044. DOI: 10.1038/sdata.2016.44.</span>
 <span class="sd">    """</span>  <span class="c1"># noqa</span>
-    <span class="k">try</span><span class="p">:</span>
-        <span class="kn">import</span><span class="w"> </span><span class="nn">boto3</span>
-    <span class="k">except</span> <span class="p">(</span><span class="ne">ImportError</span><span class="p">,</span> <span class="ne">ModuleNotFoundError</span><span class="p">):</span>
-        <span class="n">aws_import_msg_error</span><span class="p">(</span><span class="s2">"boto3"</span><span class="p">)</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">boto3</span>
 
     <span class="k">if</span> <span class="n">profile_name</span><span class="p">:</span>
         <span class="n">boto3</span><span class="o">.</span><span class="n">setup_default_session</span><span class="p">(</span><span class="n">profile_name</span><span class="o">=</span><span class="n">profile_name</span><span class="p">)</span>
@@ -2877,12 +2633,9 @@
 <span class="sd">        Scientific Data. 2022;9(1):1-27.</span>
 
 <span class="sd">    """</span>
-    <span class="k">try</span><span class="p">:</span>
-        <span class="kn">import</span><span class="w"> </span><span class="nn">boto3</span>
-        <span class="kn">from</span><span class="w"> </span><span class="nn">botocore</span><span class="w"> </span><span class="kn">import</span> <span class="n">UNSIGNED</span>
-        <span class="kn">from</span><span class="w"> </span><span class="nn">botocore.client</span><span class="w"> </span><span class="kn">import</span> <span class="n">Config</span>
-    <span class="k">except</span> <span class="p">(</span><span class="ne">ImportError</span><span class="p">,</span> <span class="ne">ModuleNotFoundError</span><span class="p">):</span>
-        <span class="n">aws_import_msg_error</span><span class="p">(</span><span class="s2">"boto3"</span><span class="p">)</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">boto3</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">botocore</span><span class="w"> </span><span class="kn">import</span> <span class="n">UNSIGNED</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">botocore.client</span><span class="w"> </span><span class="kn">import</span> <span class="n">Config</span>
 
     <span class="c1"># Anonymous access:</span>
     <span class="n">client</span> <span class="o">=</span> <span class="n">boto3</span><span class="o">.</span><span class="n">client</span><span class="p">(</span><span class="s2">"s3"</span><span class="p">,</span> <span class="n">config</span><span class="o">=</span><span class="n">Config</span><span class="p">(</span><span class="n">signature_version</span><span class="o">=</span><span class="n">UNSIGNED</span><span class="p">))</span>
@@ -3013,12 +2766,9 @@
 <span class="sd">        Scientific Data. 2022;9(1):1-27.</span>
 
 <span class="sd">    """</span>
-    <span class="k">try</span><span class="p">:</span>
-        <span class="kn">import</span><span class="w"> </span><span class="nn">boto3</span>
-        <span class="kn">from</span><span class="w"> </span><span class="nn">botocore</span><span class="w"> </span><span class="kn">import</span> <span class="n">UNSIGNED</span>
-        <span class="kn">from</span><span class="w"> </span><span class="nn">botocore.client</span><span class="w"> </span><span class="kn">import</span> <span class="n">Config</span>
-    <span class="k">except</span> <span class="p">(</span><span class="ne">ImportError</span><span class="p">,</span> <span class="ne">ModuleNotFoundError</span><span class="p">):</span>
-        <span class="n">aws_import_msg_error</span><span class="p">(</span><span class="s2">"boto3"</span><span class="p">)</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">boto3</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">botocore</span><span class="w"> </span><span class="kn">import</span> <span class="n">UNSIGNED</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">botocore.client</span><span class="w"> </span><span class="kn">import</span> <span class="n">Config</span>
 
     <span class="c1"># Anonymous access:</span>
     <span class="n">client</span> <span class="o">=</span> <span class="n">boto3</span><span class="o">.</span><span class="n">client</span><span class="p">(</span><span class="s2">"s3"</span><span class="p">,</span> <span class="n">config</span><span class="o">=</span><span class="n">Config</span><span class="p">(</span><span class="n">signature_version</span><span class="o">=</span><span class="n">UNSIGNED</span><span class="p">))</span>
@@ -3127,8 +2877,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0"></script>
-<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
 
   <footer class="bd-footer">
@@ -3149,7 +2899,7 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.2.0.
   </p>
 </div>
       

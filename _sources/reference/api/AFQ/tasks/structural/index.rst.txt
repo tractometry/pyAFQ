@@ -69,7 +69,7 @@ Module Contents
    ..
        !! processed by numpydoc !!
 
-.. py:function:: onnx_kwargs(low_mem, onnx_execution_provider='CPUExecutionProvider', onnx_inter_threads=1)
+.. py:function:: onnx_kwargs(onnx_execution_provider='CPUExecutionProvider', onnx_inter_threads=1)
 
    
    The execution provider to use for onnx models

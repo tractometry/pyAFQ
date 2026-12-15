@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>AFQ.definitions.mapping &#8212; AFQ 3.4 documentation</title>
+    <title>AFQ.definitions.mapping &#8212; AFQ 3.4.1 documentation</title>
   
   
   
@@ -26,25 +26,25 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../../../_static/styles/theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
-<link href="../../../../../_static/styles/pydata-sphinx-theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
+  <link href="../../../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
-    <link rel="stylesheet" type="text/css" href="../../../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../../../../_static/custom.css?v=efc0aa2d" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../../../../_static/scripts/fontawesome.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0" />
-<link rel="preload" as="script" href="../../../../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0" />
+  <link rel="preload" as="script" href="../../../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../../../../../_static/documentation_options.js?v=ed7fbdb4"></script>
+    <script src="../../../../../_static/documentation_options.js?v=149be4c9"></script>
     <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-    <script src="../../../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'reference/api/AFQ/definitions/mapping/index';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../../../../../genindex.html" />
@@ -52,6 +52,7 @@
     <link rel="next" title="AFQ.definitions.utils" href="../utils/index.html" />
     <link rel="prev" title="AFQ.definitions.image" href="../image/index.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -101,7 +102,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -125,8 +126,8 @@
       
     
     
-    <img src="../../../../../_static/logo.png" class="logo__image only-light" alt="AFQ 3.4 documentation - Home"/>
-    <img src="../../../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="AFQ 3.4 documentation - Home"/>
+    <img src="../../../../../_static/logo.png" class="logo__image only-light" alt="AFQ 3.4.1 documentation - Home"/>
+    <img src="../../../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="AFQ 3.4.1 documentation - Home"/>
   
   
 </a></div>
@@ -205,14 +206,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -247,7 +248,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -261,7 +262,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -332,14 +333,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -509,7 +510,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../../../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -553,8 +554,14 @@
 <tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.definitions.mapping.FnirtMap" title="AFQ.definitions.mapping.FnirtMap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">FnirtMap</span></code></a></p></td>
 <td><p>Use an existing FNIRT map. Expects a warp file</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.definitions.mapping.SynMap" title="AFQ.definitions.mapping.SynMap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SynMap</span></code></a></p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.definitions.mapping.AntsMap" title="AFQ.definitions.mapping.AntsMap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">AntsMap</span></code></a></p></td>
+<td><p>Use an existing pair of ANTs transforms from QSIprep,</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.definitions.mapping.SynMap" title="AFQ.definitions.mapping.SynMap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SynMap</span></code></a></p></td>
 <td><p>Calculate a Syn registration for each subject/session</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.definitions.mapping.FireANTsMap" title="AFQ.definitions.mapping.FireANTsMap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">FireANTsMap</span></code></a></p></td>
+<td><p>Calculate a SyN registration for each subject/session</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.definitions.mapping.SlrMap" title="AFQ.definitions.mapping.SlrMap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SlrMap</span></code></a></p></td>
 <td><p>Calculate a SLR registration for each subject/session</p></td>
@@ -630,6 +637,80 @@ space_filters={“scope”: “TBSS”})</p>
 </dd></dl>
 
 <dl class="py class">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.AntsMap">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">AFQ.definitions.mapping.</span></span><span class="sig-name descname"><span class="pre">AntsMap</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sub_to_tmpl_path</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tmpl_to_sub_path</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sub_space</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'ACPC'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tmpl_space</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'MNI152NLin2009cAsym'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">filters</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#AntsMap"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.AntsMap" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="../utils/index.html#AFQ.definitions.utils.Definition" title="AFQ.definitions.utils.Definition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">AFQ.definitions.utils.Definition</span></code></a></p>
+<p>Use an existing pair of ANTs transforms from QSIprep,
+one in each direction between the
+subject and template. Requires antspyx.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><dl class="simple">
+<dt><strong>sub_to_tmpl_path</strong><span class="classifier">str, optional</span></dt><dd><p>Path to the subject-to-template transform. If this and
+<cite>tmpl_to_sub_path</cite> are None, both are found with BIDS.
+Default: None</p>
+</dd>
+<dt><strong>tmpl_to_sub_path</strong><span class="classifier">str, optional</span></dt><dd><p>Path to the template-to-subject transform.
+Default: None</p>
+</dd>
+<dt><strong>sub_space</strong><span class="classifier">str, optional</span></dt><dd><p>BIDS <cite>from</cite>/<cite>to</cite> label of the subject space.
+Default: “ACPC”</p>
+</dd>
+<dt><strong>tmpl_space</strong><span class="classifier">str, optional</span></dt><dd><p>BIDS <cite>from</cite>/<cite>to</cite> label of the template space.
+Default: “MNI152NLin2009cAsym”</p>
+</dd>
+<dt><strong>filters</strong><span class="classifier">dict, optional</span></dt><dd><p>Additional filters to pass to bids_layout.get() to identify
+the transforms, e.g. {“scope”: “qsiprep”}.
+Default: None</p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p class="rubric">Examples</p>
+<p>api.GroupAFQ(mapping_definition=AntsMap())</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.AntsMap.sub_to_tmpl_path">
+<span class="sig-name descname"><span class="pre">sub_to_tmpl_path</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#AntsMap.sub_to_tmpl_path"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.AntsMap.sub_to_tmpl_path" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.AntsMap.tmpl_to_sub_path">
+<span class="sig-name descname"><span class="pre">tmpl_to_sub_path</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#AntsMap.tmpl_to_sub_path"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.AntsMap.tmpl_to_sub_path" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.AntsMap.sub_space">
+<span class="sig-name descname"><span class="pre">sub_space</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'ACPC'</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#AntsMap.sub_space"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.AntsMap.sub_space" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.AntsMap.tmpl_space">
+<span class="sig-name descname"><span class="pre">tmpl_space</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'MNI152NLin2009cAsym'</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#AntsMap.tmpl_space"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.AntsMap.tmpl_space" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.AntsMap.filters">
+<span class="sig-name descname"><span class="pre">filters</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#AntsMap.filters"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.AntsMap.filters" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.AntsMap.fnames">
+<span class="sig-name descname"><span class="pre">fnames</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#AntsMap.fnames"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.AntsMap.fnames" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.AntsMap.find_path">
+<span class="sig-name descname"><span class="pre">find_path</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">bids_layout</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">from_path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">subject</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">session</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">required</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#AntsMap.find_path"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.AntsMap.find_path" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.AntsMap.get_for_subses">
+<span class="sig-name descname"><span class="pre">get_for_subses</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">base_fname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dwi</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dwi_data_file</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reg_subject</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reg_template</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tmpl_name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#AntsMap.get_for_subses"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.AntsMap.get_for_subses" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
 <dt class="sig sig-object py" id="AFQ.definitions.mapping.SynMap">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">AFQ.definitions.mapping.</span></span><span class="sig-name descname"><span class="pre">SynMap</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">use_prealign</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">affine_kwargs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">syn_kwargs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#SynMap"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.SynMap" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-obj docutils literal notranslate"><span class="pre">GeneratedMapMixin</span></code>, <a class="reference internal" href="../utils/index.html#AFQ.definitions.utils.Definition" title="AFQ.definitions.utils.Definition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">AFQ.definitions.utils.Definition</span></code></a></p>
@@ -668,17 +749,73 @@ initializing the SynMap.</p>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="AFQ.definitions.mapping.SynMap.affine_kwargs">
-<span class="sig-name descname"><span class="pre">affine_kwargs</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#SynMap.affine_kwargs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.SynMap.affine_kwargs" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">affine_kwargs</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#SynMap.affine_kwargs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.SynMap.affine_kwargs" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="AFQ.definitions.mapping.SynMap.syn_kwargs">
-<span class="sig-name descname"><span class="pre">syn_kwargs</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#SynMap.syn_kwargs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.SynMap.syn_kwargs" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">syn_kwargs</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#SynMap.syn_kwargs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.SynMap.syn_kwargs" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="AFQ.definitions.mapping.SynMap.get_for_subses">
 <span class="sig-name descname"><span class="pre">get_for_subses</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">base_fname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dwi</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dwi_data_file</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reg_subject</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reg_template</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tmpl_name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">subject_sls</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">template_sls</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#SynMap.get_for_subses"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.SynMap.get_for_subses" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.SynMap.gen_mapping">
+<span class="sig-name descname"><span class="pre">gen_mapping</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">reg_subject</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reg_template</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reg_prealign</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#SynMap.gen_mapping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.SynMap.gen_mapping" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.FireANTsMap">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">AFQ.definitions.mapping.</span></span><span class="sig-name descname"><span class="pre">FireANTsMap</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">use_prealign</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">affine_kwargs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fireants_kwargs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">device</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'cuda'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#FireANTsMap"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.FireANTsMap" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#AFQ.definitions.mapping.SynMap" title="AFQ.definitions.mapping.SynMap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SynMap</span></code></a></p>
+<p>Calculate a SyN registration for each subject/session
+using FireANTs, which can run on a GPU.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><dl class="simple">
+<dt><strong>use_prealign</strong><span class="classifier">bool</span></dt><dd><p>Whether to perform a linear pre-registration.
+Default: True</p>
+</dd>
+<dt><strong>affine_kwargs</strong><span class="classifier">dictionary, optional</span></dt><dd><p>Parameters to pass to affine_registration
+in dipy.align, which does the linear pre-alignment.
+Only used if use_prealign is True.
+Default: {}</p>
+</dd>
+<dt><strong>fireants_kwargs</strong><span class="classifier">dictionary, optional</span></dt><dd><p>Parameters to pass to SyNRegistration
+in fireants, which does the SyN alignment.
+Default: {“scales”: [4, 2, 1], “iterations”: [100, 50, 20],
+“optimizer_lr”: 0.4}</p>
+</dd>
+<dt><strong>device</strong><span class="classifier">str, optional</span></dt><dd><p>Torch device to register on, e.g. “cuda” or “cpu”.
+Default: “cuda”</p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Requires fireants. On CPU, SynMap is faster;
+use FireANTsMap with a GPU. The FireANTs paper reports that
+registration is insensitive to the learning rate for lr &gt;= 0.4.</p>
+<p class="rubric">Examples</p>
+<p>api.GroupAFQ(mapping=FireANTsMap())</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.FireANTsMap.fireants_kwargs">
+<span class="sig-name descname"><span class="pre">fireants_kwargs</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#FireANTsMap.fireants_kwargs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.FireANTsMap.fireants_kwargs" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.FireANTsMap.device">
+<span class="sig-name descname"><span class="pre">device</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'cuda'</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#FireANTsMap.device"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.FireANTsMap.device" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="AFQ.definitions.mapping.FireANTsMap.gen_mapping">
+<span class="sig-name descname"><span class="pre">gen_mapping</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">reg_subject</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reg_template</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reg_prealign</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#FireANTsMap.gen_mapping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.FireANTsMap.gen_mapping" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 </dd></dl>
@@ -709,7 +846,7 @@ be streamlines when using this registration.</p>
 <p>api.GroupAFQ(mapping=SlrMap())</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="AFQ.definitions.mapping.SlrMap.slr_kwargs">
-<span class="sig-name descname"><span class="pre">slr_kwargs</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#SlrMap.slr_kwargs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.SlrMap.slr_kwargs" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">slr_kwargs</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#SlrMap.slr_kwargs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.SlrMap.slr_kwargs" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py method">
@@ -741,7 +878,7 @@ Default: {}</p>
 <p>api.GroupAFQ(mapping=AffMap())</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="AFQ.definitions.mapping.AffMap.affine_kwargs">
-<span class="sig-name descname"><span class="pre">affine_kwargs</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#AffMap.affine_kwargs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.AffMap.affine_kwargs" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">affine_kwargs</span></span><a class="reference internal" href="../../../../../_modules/AFQ/definitions/mapping.html#AffMap.affine_kwargs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.definitions.mapping.AffMap.affine_kwargs" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py method">
@@ -805,7 +942,7 @@ api.GroupAFQ(mapping=my_example_mapping)</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -824,11 +961,29 @@ api.GroupAFQ(mapping=my_example_mapping)</p>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.FnirtMap.get_for_subses"><code class="docutils literal notranslate"><span class="pre">FnirtMap.get_for_subses()</span></code></a></li>
 </ul>
 </li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.AntsMap"><code class="docutils literal notranslate"><span class="pre">AntsMap</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.AntsMap.sub_to_tmpl_path"><code class="docutils literal notranslate"><span class="pre">AntsMap.sub_to_tmpl_path</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.AntsMap.tmpl_to_sub_path"><code class="docutils literal notranslate"><span class="pre">AntsMap.tmpl_to_sub_path</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.AntsMap.sub_space"><code class="docutils literal notranslate"><span class="pre">AntsMap.sub_space</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.AntsMap.tmpl_space"><code class="docutils literal notranslate"><span class="pre">AntsMap.tmpl_space</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.AntsMap.filters"><code class="docutils literal notranslate"><span class="pre">AntsMap.filters</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.AntsMap.fnames"><code class="docutils literal notranslate"><span class="pre">AntsMap.fnames</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.AntsMap.find_path"><code class="docutils literal notranslate"><span class="pre">AntsMap.find_path()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.AntsMap.get_for_subses"><code class="docutils literal notranslate"><span class="pre">AntsMap.get_for_subses()</span></code></a></li>
+</ul>
+</li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.SynMap"><code class="docutils literal notranslate"><span class="pre">SynMap</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.SynMap.use_prealign"><code class="docutils literal notranslate"><span class="pre">SynMap.use_prealign</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.SynMap.affine_kwargs"><code class="docutils literal notranslate"><span class="pre">SynMap.affine_kwargs</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.SynMap.syn_kwargs"><code class="docutils literal notranslate"><span class="pre">SynMap.syn_kwargs</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.SynMap.get_for_subses"><code class="docutils literal notranslate"><span class="pre">SynMap.get_for_subses()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.SynMap.gen_mapping"><code class="docutils literal notranslate"><span class="pre">SynMap.gen_mapping()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.FireANTsMap"><code class="docutils literal notranslate"><span class="pre">FireANTsMap</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.FireANTsMap.fireants_kwargs"><code class="docutils literal notranslate"><span class="pre">FireANTsMap.fireants_kwargs</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.FireANTsMap.device"><code class="docutils literal notranslate"><span class="pre">FireANTsMap.device</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.FireANTsMap.gen_mapping"><code class="docutils literal notranslate"><span class="pre">FireANTsMap.gen_mapping()</span></code></a></li>
 </ul>
 </li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.definitions.mapping.SlrMap"><code class="docutils literal notranslate"><span class="pre">SlrMap</span></code></a><ul class="nav section-nav flex-column">
@@ -888,8 +1043,8 @@ api.GroupAFQ(mapping=my_example_mapping)</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0"></script>
-<script defer src="../../../../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
 
   <footer class="bd-footer">
@@ -910,7 +1065,7 @@ api.GroupAFQ(mapping=my_example_mapping)</p>
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.2.0.
   </p>
 </div>
       

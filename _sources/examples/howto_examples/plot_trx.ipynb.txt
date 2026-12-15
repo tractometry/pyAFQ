@@ -2,7 +2,7 @@
  "cells": [
   {
    "cell_type": "markdown",
-   "id": "0b9dd39d",
+   "id": "89465cde",
    "metadata": {},
    "source": [
     "# How to use TRX in pyAFQ\n",
@@ -44,7 +44,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "847b92ec",
+   "id": "c78ad551",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -53,7 +53,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "bccbb86e",
+   "id": "251d55e4",
    "metadata": {},
    "source": [
     "Then, we will load data from a TRX file. If you have previously run other examples\n",
@@ -64,7 +64,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "1ac306a7",
+   "id": "30524da5",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -73,7 +73,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "45e145a5",
+   "id": "f4afffb0",
    "metadata": {},
    "source": [
     "We can access the list of tract names in this file using the `groups` dict\n",
@@ -84,7 +84,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "4e4acca4",
+   "id": "10db6028",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -93,7 +93,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "9428391b",
+   "id": "14d7e352",
    "metadata": {},
    "source": [
     "The contents of each group can be accessed using, for example:"
@@ -102,7 +102,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "a94a7d97",
+   "id": "35c7c7a9",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -111,7 +111,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "9b046aed",
+   "id": "c8ee72be",
    "metadata": {},
    "source": [
     "The outcome is another instance of a `TrxFile` object. Within this object,\n",
@@ -122,7 +122,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "e34e72d2",
+   "id": "3e21ef54",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -131,7 +131,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "57e9e782",
+   "id": "f52d9437",
    "metadata": {},
    "source": [
     ":::{only} html\n",

@@ -66,6 +66,7 @@ Functions
    AFQ.tasks.data.dki_md
    AFQ.tasks.data.dki_awf
    AFQ.tasks.data.dki_mk
+   AFQ.tasks.data.dki_mkt
    AFQ.tasks.data.dki_kfa
    AFQ.tasks.data.dki_cl
    AFQ.tasks.data.dki_cp
@@ -158,7 +159,7 @@ Module Contents
    ..
        !! processed by numpydoc !!
 
-.. py:function:: t1w_over_b0(structural_imap, b0, citations, min_b0_for_r1_approximation=0.01)
+.. py:function:: t1w_over_b0(structural_imap, b0, citations, min_b0_for_r1_approximation=1.05)
 
    
    full path to a nifti file containing the T1w over mean b0
@@ -168,9 +169,8 @@ Module Contents
    :Parameters:
 
        **min_b0_for_r1_approximation** : float, optional
-           The minimum value of b0 to consider when doing the division.
-           This is to avoid dividing by small numbers.
-           Default: 1e-2
+           The minimum value of b0 to consider.
+           Default: 1.05
 
 
 
@@ -207,8 +207,7 @@ Module Contents
    :Parameters:
 
        **min_b0_for_logr1_approximation** : float, optional
-           The minimum value of b0 to consider when doing the division.
-           This is to avoid dividing by small numbers.
+           The minimum value of b0 to consider.
            Default: 1.05
 
 
@@ -388,13 +387,22 @@ Module Contents
    ..
        !! processed by numpydoc !!
 
-.. py:function:: dki_params(brain_mask, gtab, data, citations)
+.. py:function:: dki_params(brain_mask, gtab, data, citations, structural_imap, use_robust=False, use_mkcurve=False)
 
    
    full path to a nifti file containing
    parameters for the DKI fit, s0 values of DKI fit
 
 
+   :Parameters:
+
+       **use_robust** : bool, optional
+           Whether to use robust fitting when doing dki [Ra4589bfef6ad-1]_.
+           Default: False
+
+       **use_mkcurve** : bool, optional
+           Whether to correct implausible voxels with MK-Curve [Ra4589bfef6ad-2]_
+           before fitting DKI. Default: False
 
 
 
@@ -405,6 +413,19 @@ Module Contents
 
 
 
+   .. rubric:: References
+
+   .. [Ra4589bfef6ad-1] Coveney S, Afzali M, Mueller L, Teh I, Szczepankiewicz F,
+          Jones DK, Schneider JE. Robust constrained weighted least squares
+          for in vivo human cardiac diffusion kurtosis imaging.
+          Magn Reson Med. 2026 Jan;95(1):220-233. doi: 10.1002/mrm.70037.
+   .. [Ra4589bfef6ad-2] Zhang F, Ning L, O'Donnell LJ, Pasternak O. MK-curve -
+          Characterizing the relation between mean kurtosis and alterations
+          in the diffusion MRI signal. NeuroImage 196 (2019): 68-80.
+
+   .. only:: latex
+
+      [Ra4589bfef6ad-1]_, [Ra4589bfef6ad-2]_
 
 
 
@@ -1416,6 +1437,30 @@ Module Contents
    
    full path to a nifti file containing
    the DKI mean kurtosis file
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:function:: dki_mkt(dki_tf)
+
+   
+   full path to a nifti file containing
+   the DKI mean kurtosis tensor file
 
 
 

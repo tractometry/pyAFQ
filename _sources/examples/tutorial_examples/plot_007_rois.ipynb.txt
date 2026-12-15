@@ -2,7 +2,7 @@
  "cells": [
   {
    "cell_type": "markdown",
-   "id": "c73b870a",
+   "id": "ef5ac590",
    "metadata": {},
    "source": [
     "# Plotting Default Regions of Interest (ROIs) to Understand the Tracts\n",
@@ -18,7 +18,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "7aeff99f",
+   "id": "fc752297",
    "metadata": {},
    "source": [
     "Import libraries, load the default tract templates"
@@ -27,7 +27,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "ede5fc06",
+   "id": "adfc33d9",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -46,7 +46,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "b78d50d2",
+   "id": "6475714b",
    "metadata": {},
    "source": [
     "Define a function to visualize ROIs for a specific tract"
@@ -55,7 +55,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "d2c1dca9",
+   "id": "84fbfa6a",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -195,7 +195,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "1bcaa47a",
+   "id": "2e34bfce",
    "metadata": {},
    "source": [
     "Create visualization for each tract"
@@ -204,7 +204,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "ac9be269",
+   "id": "4c9d9843",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -219,7 +219,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "7a6d6a55",
+   "id": "49a94e08",
    "metadata": {
     "tags": [
      "remove-input"
@@ -237,7 +237,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "0adc3fe5",
+   "id": "7b4ef01b",
    "metadata": {},
    "source": [
     ":::{only} html\n",

@@ -16,6 +16,7 @@ Submodules
    /reference/api/AFQ/models/dki/index
    /reference/api/AFQ/models/dti/index
    /reference/api/AFQ/models/fwdti/index
+   /reference/api/AFQ/models/mkcurve/index
    /reference/api/AFQ/models/msmt/index
    /reference/api/AFQ/models/wmgm_interface/index
 

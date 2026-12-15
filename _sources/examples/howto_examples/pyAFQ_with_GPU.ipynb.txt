@@ -2,7 +2,7 @@
  "cells": [
   {
    "cell_type": "markdown",
-   "id": "0b74e8f1",
+   "id": "65f96de7",
    "metadata": {},
    "source": [
     "# Running pyAFQ using the GPU for tractography\n",
@@ -19,7 +19,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "41b382a4",
+   "id": "bf6a5af9",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -31,7 +31,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "0e606ff8",
+   "id": "a9f28787",
    "metadata": {},
    "source": [
     "We start with some example data. The data we will use here is\n",
@@ -44,7 +44,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "592391f5",
+   "id": "8442e846",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -53,7 +53,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "bc8ecd9b",
+   "id": "480a8aae",
    "metadata": {},
    "source": [
     "## Set tractography parameters\n",
@@ -68,7 +68,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "45ef6096",
+   "id": "17c2ac22",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -81,7 +81,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "eb2a2978",
+   "id": "a82c3e0d",
    "metadata": {},
    "source": [
     "## Running with the GPU\n",
@@ -92,7 +92,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "b3e96951",
+   "id": "e17f6adf",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -108,7 +108,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "3c0d2baa",
+   "id": "999912a7",
    "metadata": {},
    "source": [
     ":::{only} html\n",

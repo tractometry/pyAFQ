@@ -2,7 +2,7 @@
  "cells": [
   {
    "cell_type": "markdown",
-   "id": "abd1da02",
+   "id": "5f1ce578",
    "metadata": {},
    "source": [
     "# Re-running pyAFQ\n",
@@ -22,20 +22,21 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "7b97a99c",
+   "id": "4c70148a",
    "metadata": {},
    "outputs": [],
    "source": [
     "from AFQ.api.group import GroupAFQ\n",
     "import AFQ.data.fetch as afd\n",
     "import AFQ.definitions.image as afm\n",
+    "from AFQ.definitions.mapping import AntsMap\n",
     "import os.path as op\n",
     "import os"
    ]
   },
   {
    "cell_type": "markdown",
-   "id": "79398355",
+   "id": "c8e17b4a",
    "metadata": {},
    "source": [
     "We start with some example data generated from HBN, then setup our\n",
@@ -45,7 +46,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "d8b5d9ea",
+   "id": "0b4ff399",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -69,13 +70,14 @@
     "    dwi_preproc_pipeline='qsiprep',\n",
     "    t1_preproc_pipeline='qsiprep',\n",
     "    participant_labels=['NDARAA948VFH'],\n",
+    "    mapping_definition=AntsMap(sub_space=\"T1w\"),\n",
     "    pve=pve,\n",
     "    tracking_params=tracking_params)"
    ]
   },
   {
    "cell_type": "markdown",
-   "id": "02cd5379",
+   "id": "4fd62fcd",
    "metadata": {},
    "source": [
     "## Delete Everything\n",
@@ -103,7 +105,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "27a9f555",
+   "id": "52886149",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -114,6 +116,7 @@
     "    dwi_preproc_pipeline='qsiprep',\n",
     "    t1_preproc_pipeline='qsiprep',\n",
     "    participant_labels=['NDARAA948VFH'],\n",
+    "    mapping_definition=AntsMap(sub_space=\"T1w\"),\n",
     "    b0_threshold=100,\n",
     "    tracking_params=tracking_params,\n",
     "    pve=pve)\n",
@@ -123,7 +126,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "b13f9e43",
+   "id": "6f3e6c85",
    "metadata": {},
    "source": [
     "## Delete Some Things\n",
@@ -157,7 +160,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "92d09976",
+   "id": "3363a347",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -174,6 +177,7 @@
     "    dwi_preproc_pipeline='qsiprep',\n",
     "    t1_preproc_pipeline='qsiprep',\n",
     "    participant_labels=['NDARAA948VFH'],\n",
+    "    mapping_definition=AntsMap(sub_space=\"T1w\"),\n",
     "    b0_threshold=100,\n",
     "    tracking_params=tracking_params,\n",
     "    pve=pve)\n",
@@ -183,7 +187,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "b7f79e51",
+   "id": "dff927c5",
    "metadata": {},
    "source": [
     "## Move Some Things\n",
@@ -205,7 +209,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "3c70e393",
+   "id": "5d35bc77",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -219,7 +223,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "935d45f9",
+   "id": "ea39c7dd",
    "metadata": {},
    "source": [
     "## How It Works\n",

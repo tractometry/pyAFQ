@@ -24,8 +24,6 @@ Module Contents
 
 
    .. py:attribute:: parallel_params
-      :value: None
-
 
 
    .. py:attribute:: plans_dict
@@ -136,7 +134,7 @@ Module Contents
    .. py:method:: export_up_to(attr_name='help')
 
 
-   .. py:method:: export_all(viz=True, afqbrowser=True, xforms=True, indiv=True, delete_full_tractogram=False)
+   .. py:method:: export_all(viz=True, afqbrowser=False, xforms=True, indiv=True, delete_full_tractogram=False)
 
       
       Exports all the possible outputs
@@ -152,7 +150,7 @@ Module Contents
 
           **afqbrowser** : bool
               Whether to output an AFQ-Browser from this AFQ instance.
-              Default: True
+              Default: False
 
           **xforms** : bool
               Whether to output the reg_template image in subject space and,
@@ -368,7 +366,7 @@ Module Contents
       Transforms a given bundle to reg_template space for all subjects
       then merges them to one trk file.
       Useful for visualizing the variability in the bundle across subjects.
-      Note: currently only implemented using built-in SynMap
+      Note: currently only implemented using SynMap or AntsMap
 
 
       :Parameters:

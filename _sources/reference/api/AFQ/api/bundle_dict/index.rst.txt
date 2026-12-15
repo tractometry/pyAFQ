@@ -162,8 +162,6 @@ Module Contents
        !! processed by numpydoc !!
 
    .. py:attribute:: resample_to
-      :value: None
-
 
 
    .. py:attribute:: resample_subject_to

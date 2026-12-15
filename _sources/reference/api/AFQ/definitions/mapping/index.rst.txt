@@ -10,7 +10,9 @@ Classes
 .. autoapisummary::
 
    AFQ.definitions.mapping.FnirtMap
+   AFQ.definitions.mapping.AntsMap
    AFQ.definitions.mapping.SynMap
+   AFQ.definitions.mapping.FireANTsMap
    AFQ.definitions.mapping.SlrMap
    AFQ.definitions.mapping.AffMap
    AFQ.definitions.mapping.IdentityMap
@@ -93,6 +95,90 @@ Module Contents
    .. py:method:: get_for_subses(base_fname, dwi, dwi_data_file, reg_subject, reg_template, tmpl_name)
 
 
+.. py:class:: AntsMap(sub_to_tmpl_path=None, tmpl_to_sub_path=None, sub_space='ACPC', tmpl_space='MNI152NLin2009cAsym', filters=None)
+
+   Bases: :py:obj:`AFQ.definitions.utils.Definition`
+
+
+   
+   Use an existing pair of ANTs transforms from QSIprep,
+   one in each direction between the
+   subject and template. Requires antspyx.
+
+
+   :Parameters:
+
+       **sub_to_tmpl_path** : str, optional
+           Path to the subject-to-template transform. If this and
+           `tmpl_to_sub_path` are None, both are found with BIDS.
+           Default: None
+
+       **tmpl_to_sub_path** : str, optional
+           Path to the template-to-subject transform.
+           Default: None
+
+       **sub_space** : str, optional
+           BIDS `from`/`to` label of the subject space.
+           Default: "ACPC"
+
+       **tmpl_space** : str, optional
+           BIDS `from`/`to` label of the template space.
+           Default: "MNI152NLin2009cAsym"
+
+       **filters** : dict, optional
+           Additional filters to pass to bids_layout.get() to identify
+           the transforms, e.g. {"scope": "qsiprep"}.
+           Default: None
+
+
+
+
+
+
+
+
+
+
+
+   .. rubric:: Examples
+
+   api.GroupAFQ(mapping_definition=AntsMap())
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+   .. py:attribute:: sub_to_tmpl_path
+
+
+   .. py:attribute:: tmpl_to_sub_path
+
+
+   .. py:attribute:: sub_space
+      :value: 'ACPC'
+
+
+
+   .. py:attribute:: tmpl_space
+      :value: 'MNI152NLin2009cAsym'
+
+
+
+   .. py:attribute:: filters
+      :value: None
+
+
+
+   .. py:attribute:: fnames
+
+
+   .. py:method:: find_path(bids_layout, from_path, subject, session, required=True)
+
+
+   .. py:method:: get_for_subses(base_fname, dwi, dwi_data_file, reg_subject, reg_template, tmpl_name)
+
+
 .. py:class:: SynMap(use_prealign=True, affine_kwargs=None, syn_kwargs=None)
 
    Bases: :py:obj:`GeneratedMapMixin`, :py:obj:`AFQ.definitions.utils.Definition`
@@ -152,16 +238,82 @@ Module Contents
 
 
    .. py:attribute:: affine_kwargs
-      :value: None
-
 
 
    .. py:attribute:: syn_kwargs
-      :value: None
-
 
 
    .. py:method:: get_for_subses(base_fname, dwi, dwi_data_file, reg_subject, reg_template, tmpl_name, subject_sls=None, template_sls=None)
+
+
+   .. py:method:: gen_mapping(reg_subject, reg_template, reg_prealign)
+
+
+.. py:class:: FireANTsMap(use_prealign=True, affine_kwargs=None, fireants_kwargs=None, device='cuda')
+
+   Bases: :py:obj:`SynMap`
+
+
+   
+   Calculate a SyN registration for each subject/session
+   using FireANTs, which can run on a GPU.
+
+
+   :Parameters:
+
+       **use_prealign** : bool
+           Whether to perform a linear pre-registration.
+           Default: True
+
+       **affine_kwargs** : dictionary, optional
+           Parameters to pass to affine_registration
+           in dipy.align, which does the linear pre-alignment.
+           Only used if use_prealign is True.
+           Default: {}
+
+       **fireants_kwargs** : dictionary, optional
+           Parameters to pass to SyNRegistration
+           in fireants, which does the SyN alignment.
+           Default: {"scales": [4, 2, 1], "iterations": [100, 50, 20],
+           "optimizer_lr": 0.4}
+
+       **device** : str, optional
+           Torch device to register on, e.g. "cuda" or "cpu".
+           Default: "cuda"
+
+
+
+
+
+
+
+
+
+   .. rubric:: Notes
+
+   Requires fireants. On CPU, SynMap is faster;
+   use FireANTsMap with a GPU. The FireANTs paper reports that
+   registration is insensitive to the learning rate for lr >= 0.4.
+
+
+   .. rubric:: Examples
+
+   api.GroupAFQ(mapping=FireANTsMap())
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+   .. py:attribute:: fireants_kwargs
+
+
+   .. py:attribute:: device
+      :value: 'cuda'
+
+
+
+   .. py:method:: gen_mapping(reg_subject, reg_template, reg_prealign)
 
 
 .. py:class:: SlrMap(slr_kwargs=None)
@@ -208,8 +360,6 @@ Module Contents
        !! processed by numpydoc !!
 
    .. py:attribute:: slr_kwargs
-      :value: None
-
 
 
    .. py:method:: gen_mapping(reg_subject, reg_template, subject_sls, template_sls)
@@ -255,8 +405,6 @@ Module Contents
        !! processed by numpydoc !!
 
    .. py:attribute:: affine_kwargs
-      :value: None
-
 
 
    .. py:method:: gen_mapping(reg_subject, reg_template, subject_sls, template_sls)

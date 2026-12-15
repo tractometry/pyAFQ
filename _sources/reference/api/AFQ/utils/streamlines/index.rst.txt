@@ -40,8 +40,6 @@ Module Contents
 .. py:class:: SegmentedSFT(bundles, sidecar_info=None)
 
    .. py:attribute:: sidecar_info
-      :value: None
-
 
 
    .. py:attribute:: bundle_names
@@ -70,7 +68,7 @@ Module Contents
    .. py:method:: get_bundle_param_info(b_name)
 
 
-   .. py:method:: fromfile(trk_or_trx_file, reference='same', sidecar_file=None)
+   .. py:method:: fromfile(trk_or_trx_file, reference='same', sidecar_file=None, data_dtype=np.float32)
       :classmethod:
 
 
@@ -81,8 +79,6 @@ Module Contents
 
 
    .. py:attribute:: sidecar_info
-      :value: None
-
 
 
    .. py:attribute:: bundle_names

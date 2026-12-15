@@ -17,7 +17,6 @@ Attributes
    AFQ.data.fetch.fetch_templates
    AFQ.data.fetch.fetch_or_templates
    AFQ.data.fetch.fetch_stanford_hardi_tractography
-   AFQ.data.fetch.fetch_stanford_hardi_lv1
 
 
 Functions
@@ -245,6 +244,4 @@ Module Contents
 
    ..
        !! processed by numpydoc !!
-
-.. py:data:: fetch_stanford_hardi_lv1
 

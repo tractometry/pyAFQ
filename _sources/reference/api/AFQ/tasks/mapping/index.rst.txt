@@ -103,7 +103,7 @@ Module Contents
    ..
        !! processed by numpydoc !!
 
-.. py:function:: mapping(base_fname, dwi_data_file, reg_subject, data_imap, mapping_definition=None)
+.. py:function:: mapping(base_fname, dwi_data_file, reg_subject, data_imap, citations, mapping_definition=None)
 
    
    mapping from subject to template space.

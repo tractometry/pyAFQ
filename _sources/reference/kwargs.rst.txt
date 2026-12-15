@@ -46,13 +46,19 @@ b0_threshold: int
 	The value of b under which it is considered to be b0. Default: 50.
 
 min_b0_for_r1_approximation: float
-	The minimum value of b0 to consider when doing the division. This is to avoid dividing by small numbers. Default: 1e-2
+	The minimum value of b0 to consider. Default: 1.05
 
 min_b0_for_logr1_approximation: float
-	The minimum value of b0 to consider when doing the division. This is to avoid dividing by small numbers. Default: 1.05
+	The minimum value of b0 to consider. Default: 1.05
 
 robust_tensor_fitting: bool
 	Whether to use robust_tensor_fitting when doing dti. Only applies to dti. Default: False
+
+use_robust: bool
+	Whether to use robust fitting when doing dki [1]_. Default: False
+
+use_mkcurve: bool
+	Whether to correct implausible voxels with MK-Curve [2]_ before fitting DKI. Default: False
 
 csd_response: tuple or None
 	The response function to be used by CSD, as a tuple with two elements. The first is the eigen-values as an (3,) ndarray and the second is the signal value for the response function without diffusion-weighting (i.e. S0). If not provided, auto_response will be used to calculate these values. Default: None

@@ -2,7 +2,7 @@
  "cells": [
   {
    "cell_type": "markdown",
-   "id": "52a78e4c",
+   "id": "25816821",
    "metadata": {},
    "source": [
     "# Understanding the different stages of tractometry with videos\n",
@@ -20,7 +20,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "0721fa49",
+   "id": "386df47e",
    "metadata": {},
    "source": [
     "## Imports"
@@ -29,7 +29,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "886b09be",
+   "id": "8c466f24",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -57,7 +57,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "fcdd9ad2",
+   "id": "22e9af88",
    "metadata": {},
    "source": [
     "## Get data from HBN POD2\n",
@@ -67,7 +67,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "618032ce",
+   "id": "bfd6d73c",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -77,7 +77,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "e597817e",
+   "id": "d2c4b366",
    "metadata": {},
    "source": [
     "## Visualize the processed dMRI data\n",
@@ -101,7 +101,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "5f7b8ee0",
+   "id": "7ed28fc1",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -173,7 +173,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "b4d1854a",
+   "id": "0f01a608",
    "metadata": {
     "tags": [
      "remove-input"
@@ -189,7 +189,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "0d5fe883",
+   "id": "fd797142",
    "metadata": {
     "tags": [
      "remove-input"
@@ -203,7 +203,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "a31a4052",
+   "id": "6e4bb546",
    "metadata": {
     "tags": [
      "remove-input"
@@ -216,7 +216,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "0bfcb9cb",
+   "id": "e9522313",
    "metadata": {},
    "source": [
     "## Visualizing whole-brain tractography\n",
@@ -239,7 +239,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "c3ac4271",
+   "id": "ddbead77",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -268,7 +268,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "9324c021",
+   "id": "90238d27",
    "metadata": {},
    "source": [
     "## Visualize the streamlines\n",
@@ -278,7 +278,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "d2954143",
+   "id": "4d9348a3",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -308,7 +308,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "4fa85497",
+   "id": "0d1231f9",
    "metadata": {
     "tags": [
      "remove-input"
@@ -321,7 +321,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "f95383f7",
+   "id": "847901c2",
    "metadata": {},
    "source": [
     "## Whole brain with waypoints\n",
@@ -337,7 +337,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "ff5959d3",
+   "id": "ffc2b5b2",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -391,7 +391,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "ff38c210",
+   "id": "ef4d8bc2",
    "metadata": {
     "tags": [
      "remove-input"
@@ -404,7 +404,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "3fb7d62c",
+   "id": "7e3c17ba",
    "metadata": {},
    "source": [
     "## Define the bundles\n",
@@ -420,7 +420,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "7dae5b7d",
+   "id": "5974a484",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -477,7 +477,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "876a3e95",
+   "id": "02ef12bb",
    "metadata": {},
    "source": [
     "## Visualize the arcuate bundle\n",
@@ -487,7 +487,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "abadf868",
+   "id": "cd6ae897",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -521,7 +521,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "f6042282",
+   "id": "95efa804",
    "metadata": {
     "tags": [
      "remove-input"
@@ -534,7 +534,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "75f5de70",
+   "id": "4e21f955",
    "metadata": {},
    "source": [
     "## Clean bundle\n",
@@ -545,7 +545,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "d56caae2",
+   "id": "b4a2af61",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -588,7 +588,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "10792541",
+   "id": "7d6f41cb",
    "metadata": {
     "tags": [
      "remove-input"
@@ -602,7 +602,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "195dc892",
+   "id": "41d9eb2e",
    "metadata": {
     "tags": [
      "remove-input"
@@ -615,7 +615,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "42bb3f80",
+   "id": "a57874c6",
    "metadata": {},
    "source": [
     "## Show the values of tissue properties along the bundle\n",
@@ -631,7 +631,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "a8e9b6ea",
+   "id": "06fd6851",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -660,7 +660,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "2357b733",
+   "id": "95ddacef",
    "metadata": {
     "tags": [
      "remove-input"
@@ -673,7 +673,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "2bbc9f8f",
+   "id": "83ab6375",
    "metadata": {},
    "source": [
     "## Core of the bundle and tract profile\n",
@@ -685,7 +685,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "20739c6f",
+   "id": "90afe290",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -723,7 +723,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "a0645a12",
+   "id": "79764653",
    "metadata": {
     "tags": [
      "remove-input"
@@ -736,7 +736,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "022008a9",
+   "id": "6c9a4842",
    "metadata": {},
    "source": [
     "## Core of all bundles and their tract profiles\n",
@@ -746,7 +746,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "c9daebe7",
+   "id": "00ae946f",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -813,7 +813,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "a9336219",
+   "id": "1247dba6",
    "metadata": {
     "tags": [
      "remove-input"
@@ -827,7 +827,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "01ff6cfc",
+   "id": "de3dfe07",
    "metadata": {
     "tags": [
      "remove-input"
@@ -840,7 +840,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "56991ab8",
+   "id": "da4bf86c",
    "metadata": {},
    "source": [
     "## Tract profiles as a table\n",
@@ -854,7 +854,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "dfb27682",
+   "id": "7b66a009",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -876,7 +876,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "6292e417",
+   "id": "d8b7769e",
    "metadata": {
     "tags": [
      "remove-input"
@@ -889,7 +889,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "1b1cdbf7",
+   "id": "ff3d8aae",
    "metadata": {},
    "source": [
     ":::{only} html\n",

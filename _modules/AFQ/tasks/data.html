@@ -6,7 +6,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AFQ.tasks.data &#8212; AFQ 3.4 documentation</title>
+    <title>AFQ.tasks.data &#8212; AFQ 3.4.1 documentation</title>
   
   
   
@@ -25,30 +25,31 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=efc0aa2d" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../../_static/scripts/fontawesome.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0" />
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../../../_static/documentation_options.js?v=ed7fbdb4"></script>
+    <script src="../../../_static/documentation_options.js?v=149be4c9"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = '_modules/AFQ/tasks/data';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -98,7 +99,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -122,8 +123,8 @@
       
     
     
-    <img src="../../../_static/logo.png" class="logo__image only-light" alt="AFQ 3.4 documentation - Home"/>
-    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="AFQ 3.4 documentation - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-light" alt="AFQ 3.4.1 documentation - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="AFQ 3.4.1 documentation - Home"/>
   
   
 </a></div>
@@ -202,14 +203,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -256,7 +257,7 @@
       
         
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -327,14 +328,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -408,7 +409,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -436,6 +437,7 @@
                   
   <h1>Source code for AFQ.tasks.data</h1><div class="highlight"><pre>
 <span></span><span class="kn">import</span><span class="w"> </span><span class="nn">logging</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">dipy.core.gradients</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">dpg</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">dipy.reconst.dki</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">dpy_dki</span>
@@ -452,9 +454,11 @@
 <span class="kn">from</span><span class="w"> </span><span class="nn">dipy.reconst.dki_micro</span><span class="w"> </span><span class="kn">import</span> <span class="n">axonal_water_fraction</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">dipy.reconst.gqi</span><span class="w"> </span><span class="kn">import</span> <span class="n">GeneralizedQSamplingModel</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">dipy.reconst.rumba</span><span class="w"> </span><span class="kn">import</span> <span class="n">RumbaSDModel</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dipy.reconst.weights_method</span><span class="w"> </span><span class="kn">import</span> <span class="n">weights_method_wls_m_est</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">AFQ.api.bundle_dict</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">abd</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">AFQ.data.fetch</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">afd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">AFQ.models.mkcurve</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">mkc</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">AFQ._fixes</span><span class="w"> </span><span class="kn">import</span> <span class="n">gwi_odf</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">AFQ.definitions.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">Definition</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">AFQ.models.asym_filtering</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
@@ -566,7 +570,7 @@
 <span class="nd">@as_img</span>
 <div class="viewcode-block" id="t1w_over_b0">
 <a class="viewcode-back" href="../../../reference/api/AFQ/tasks/data/index.html#AFQ.tasks.data.t1w_over_b0">[docs]</a>
-<span class="k">def</span><span class="w"> </span><span class="nf">t1w_over_b0</span><span class="p">(</span><span class="n">structural_imap</span><span class="p">,</span> <span class="n">b0</span><span class="p">,</span> <span class="n">citations</span><span class="p">,</span> <span class="n">min_b0_for_r1_approximation</span><span class="o">=</span><span class="mf">1e-2</span><span class="p">):</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">t1w_over_b0</span><span class="p">(</span><span class="n">structural_imap</span><span class="p">,</span> <span class="n">b0</span><span class="p">,</span> <span class="n">citations</span><span class="p">,</span> <span class="n">min_b0_for_r1_approximation</span><span class="o">=</span><span class="mf">1.05</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    full path to a nifti file containing the T1w over mean b0</span>
 <span class="sd">    which is a proxy for R1 [1]_</span>
@@ -574,9 +578,8 @@
 <span class="sd">    Parameters</span>
 <span class="sd">    ----------</span>
 <span class="sd">    min_b0_for_r1_approximation : float, optional</span>
-<span class="sd">        The minimum value of b0 to consider when doing the division.</span>
-<span class="sd">        This is to avoid dividing by small numbers.</span>
-<span class="sd">        Default: 1e-2</span>
+<span class="sd">        The minimum value of b0 to consider.</span>
+<span class="sd">        Default: 1.05</span>
 
 <span class="sd">    References</span>
 <span class="sd">    ----------</span>
@@ -617,8 +620,7 @@
 <span class="sd">    Parameters</span>
 <span class="sd">    ----------</span>
 <span class="sd">    min_b0_for_logr1_approximation : float, optional</span>
-<span class="sd">        The minimum value of b0 to consider when doing the division.</span>
-<span class="sd">        This is to avoid dividing by small numbers.</span>
+<span class="sd">        The minimum value of b0 to consider.</span>
 <span class="sd">        Default: 1.05</span>
 
 <span class="sd">    References</span>
@@ -825,12 +827,41 @@
 <span class="nd">@as_img</span>
 <div class="viewcode-block" id="dki_params">
 <a class="viewcode-back" href="../../../reference/api/AFQ/tasks/data/index.html#AFQ.tasks.data.dki_params">[docs]</a>
-<span class="k">def</span><span class="w"> </span><span class="nf">dki_params</span><span class="p">(</span><span class="n">brain_mask</span><span class="p">,</span> <span class="n">gtab</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">citations</span><span class="p">):</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">dki_params</span><span class="p">(</span>
+    <span class="n">brain_mask</span><span class="p">,</span>
+    <span class="n">gtab</span><span class="p">,</span>
+    <span class="n">data</span><span class="p">,</span>
+    <span class="n">citations</span><span class="p">,</span>
+    <span class="n">structural_imap</span><span class="p">,</span>
+    <span class="n">use_robust</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+    <span class="n">use_mkcurve</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+<span class="p">):</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    full path to a nifti file containing</span>
 <span class="sd">    parameters for the DKI fit, s0 values of DKI fit</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    use_robust : bool, optional</span>
+<span class="sd">        Whether to use robust fitting when doing dki [1]_.</span>
+<span class="sd">        Default: False</span>
+<span class="sd">    use_mkcurve : bool, optional</span>
+<span class="sd">        Whether to correct implausible voxels with MK-Curve [2]_</span>
+<span class="sd">        before fitting DKI. Default: False</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    .. [1] Coveney S, Afzali M, Mueller L, Teh I, Szczepankiewicz F,</span>
+<span class="sd">           Jones DK, Schneider JE. Robust constrained weighted least squares</span>
+<span class="sd">           for in vivo human cardiac diffusion kurtosis imaging.</span>
+<span class="sd">           Magn Reson Med. 2026 Jan;95(1):220-233. doi: 10.1002/mrm.70037.</span>
+<span class="sd">    .. [2] Zhang F, Ning L, O'Donnell LJ, Pasternak O. MK-curve -</span>
+<span class="sd">           Characterizing the relation between mean kurtosis and alterations</span>
+<span class="sd">           in the diffusion MRI signal. NeuroImage 196 (2019): 68-80.</span>
 <span class="sd">    """</span>
     <span class="n">citations</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"henriques2021diffusional"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">use_robust</span><span class="p">:</span>
+        <span class="n">citations</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"Coveney2026-oa"</span><span class="p">)</span>
     <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">dpg</span><span class="o">.</span><span class="n">unique_bvals_magnitude</span><span class="p">(</span><span class="n">gtab</span><span class="o">.</span><span class="n">bvals</span><span class="p">))</span> <span class="o">&lt;</span> <span class="mi">3</span><span class="p">:</span>
         <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
             <span class="p">(</span>
@@ -839,19 +870,52 @@
                 <span class="s2">" b-values (including b=0)."</span>
             <span class="p">)</span>
         <span class="p">)</span>
+    <span class="k">if</span> <span class="n">use_robust</span><span class="p">:</span>
+        <span class="n">dkimodel_kwargs</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">weights_method</span><span class="o">=</span><span class="n">weights_method_wls_m_est</span><span class="p">,</span> <span class="n">num_iter</span><span class="o">=</span><span class="mi">6</span><span class="p">)</span>
+        <span class="n">fit_method</span> <span class="o">=</span> <span class="s2">"rwls"</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">dkimodel_kwargs</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">()</span>
+        <span class="n">fit_method</span> <span class="o">=</span> <span class="s2">"wls"</span>
+
     <span class="n">mask</span> <span class="o">=</span> <span class="n">nib</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">brain_mask</span><span class="p">)</span><span class="o">.</span><span class="n">get_fdata</span><span class="p">()</span>
-    <span class="n">dkimodel</span> <span class="o">=</span> <span class="n">dpy_dki</span><span class="o">.</span><span class="n">DiffusionKurtosisModel</span><span class="p">(</span><span class="n">gtab</span><span class="p">,</span> <span class="n">return_S0_hat</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">use_mkcurve</span><span class="p">:</span>
+        <span class="n">citations</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"zhang2019mk"</span><span class="p">)</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="n">mkc</span><span class="o">.</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">with_name</span><span class="p">(</span><span class="s2">"LICENSE_MKCURVE.txt"</span><span class="p">)</span><span class="o">.</span><span class="n">read_text</span><span class="p">())</span>
+        <span class="k">except</span> <span class="ne">OSError</span><span class="p">:</span>
+            <span class="n">logger</span><span class="o">.</span><span class="n">warning</span><span class="p">(</span>
+                <span class="s2">"MK-Curve is used under license from The Brigham and Women's "</span>
+                <span class="s2">"Hospital, Inc. (https://github.com/zhangfanmark/MK-Curve); "</span>
+                <span class="s2">"the full license text, LICENSE_MKCURVE.txt, could not be read."</span>
+            <span class="p">)</span>
+        <span class="n">data</span><span class="p">,</span> <span class="n">gtab</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">mkc</span><span class="o">.</span><span class="n">mkcurve_correct</span><span class="p">(</span>
+            <span class="n">data</span><span class="p">,</span> <span class="n">gtab</span><span class="p">,</span> <span class="n">mask</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">,</span> <span class="n">n_threads</span><span class="o">=</span><span class="n">structural_imap</span><span class="p">[</span><span class="s2">"n_threads"</span><span class="p">]</span>
+        <span class="p">)</span>
+        <span class="n">outlier_rejection_method</span> <span class="o">=</span> <span class="s2">"MK-Curve"</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">outlier_rejection_method</span> <span class="o">=</span> <span class="n">_or_to_text</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+
+    <span class="n">dkimodel</span> <span class="o">=</span> <span class="n">dpy_dki</span><span class="o">.</span><span class="n">DiffusionKurtosisModel</span><span class="p">(</span>
+        <span class="n">gtab</span><span class="p">,</span>
+        <span class="n">return_S0_hat</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+        <span class="o">**</span><span class="n">dkimodel_kwargs</span><span class="p">,</span>
+    <span class="p">)</span>
     <span class="n">dkf</span> <span class="o">=</span> <span class="n">dkimodel</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span>
         <span class="n">data</span><span class="p">,</span>
-        <span class="n">mask</span><span class="o">=</span><span class="n">mask</span><span class="p">,</span>
+        <span class="n">mask</span><span class="o">=</span><span class="n">mask</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">,</span>
     <span class="p">)</span>
+
     <span class="n">meta</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span>
         <span class="n">Description</span><span class="o">=</span><span class="p">(</span>
             <span class="s2">"Diffusion Coefficient, encoded as a kurtosis tensor representation"</span>
         <span class="p">),</span>
         <span class="n">Units</span><span class="o">=</span><span class="s2">"mm^2/s"</span><span class="p">,</span>
         <span class="n">Model</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span>
-            <span class="n">Parameters</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">FitMethod</span><span class="o">=</span><span class="s2">"wls"</span><span class="p">,</span> <span class="n">OutlierRejectionMethod</span><span class="o">=</span><span class="n">_or_to_text</span><span class="p">(</span><span class="kc">False</span><span class="p">)),</span>
+            <span class="n">Parameters</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span>
+                <span class="n">FitMethod</span><span class="o">=</span><span class="n">fit_method</span><span class="p">,</span>
+                <span class="n">OutlierRejectionMethod</span><span class="o">=</span><span class="n">outlier_rejection_method</span><span class="p">,</span>
+            <span class="p">),</span>
             <span class="n">ModelURL</span><span class="o">=</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">DIPY_GH</span><span class="si">}</span><span class="s2">reconst/dki.py"</span><span class="p">,</span>
         <span class="p">),</span>
         <span class="n">OrientationEncoding</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span>
@@ -1855,6 +1919,20 @@
 
 
 
+<span class="nd">@immlib</span><span class="o">.</span><span class="n">calc</span><span class="p">(</span><span class="s2">"dki_mkt"</span><span class="p">)</span>
+<span class="nd">@as_file</span><span class="p">(</span><span class="s2">"_model-kurtosis_param-mkt_dwimap.nii.gz"</span><span class="p">,</span> <span class="n">subfolder</span><span class="o">=</span><span class="s2">"models"</span><span class="p">)</span>
+<span class="nd">@as_fit_deriv</span><span class="p">(</span><span class="s2">"DKI"</span><span class="p">)</span>
+<div class="viewcode-block" id="dki_mkt">
+<a class="viewcode-back" href="../../../reference/api/AFQ/tasks/data/index.html#AFQ.tasks.data.dki_mkt">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">dki_mkt</span><span class="p">(</span><span class="n">dki_tf</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    full path to a nifti file containing</span>
+<span class="sd">    the DKI mean kurtosis tensor file</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">dki_tf</span><span class="o">.</span><span class="n">mkt</span><span class="p">(),</span> <span class="p">{</span><span class="s2">"Description"</span><span class="p">:</span> <span class="s2">"Mean Kurtosis Tensor"</span><span class="p">}</span></div>
+
+
+
 <span class="nd">@immlib</span><span class="o">.</span><span class="n">calc</span><span class="p">(</span><span class="s2">"dki_kfa"</span><span class="p">)</span>
 <span class="nd">@as_file</span><span class="p">(</span><span class="s2">"_model-kurtosis_param-kfa_dwimap.nii.gz"</span><span class="p">,</span> <span class="n">subfolder</span><span class="o">=</span><span class="s2">"models"</span><span class="p">)</span>
 <span class="nd">@as_fit_deriv</span><span class="p">(</span><span class="s2">"DKI"</span><span class="p">)</span>
@@ -1996,9 +2074,9 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    full path to a nifti file containing the brain mask</span>
 <span class="sd">    """</span>
-    <span class="k">return</span> <span class="n">resample</span><span class="p">(</span><span class="n">structural_imap</span><span class="p">[</span><span class="s2">"t1w_brain_mask"</span><span class="p">],</span> <span class="n">b0</span><span class="p">),</span> <span class="nb">dict</span><span class="p">(</span>
-        <span class="n">BrainMaskinT1w</span><span class="o">=</span><span class="n">structural_imap</span><span class="p">[</span><span class="s2">"t1w_brain_mask"</span><span class="p">]</span>
-    <span class="p">)</span></div>
+    <span class="k">return</span> <span class="n">afd</span><span class="o">.</span><span class="n">read_resample_roi</span><span class="p">(</span>
+        <span class="n">structural_imap</span><span class="p">[</span><span class="s2">"t1w_brain_mask"</span><span class="p">],</span> <span class="n">resample_to</span><span class="o">=</span><span class="n">b0</span><span class="p">,</span> <span class="n">threshold</span><span class="o">=</span><span class="mf">0.5</span>
+    <span class="p">),</span> <span class="nb">dict</span><span class="p">(</span><span class="n">BrainMaskinT1w</span><span class="o">=</span><span class="n">structural_imap</span><span class="p">[</span><span class="s2">"t1w_brain_mask"</span><span class="p">])</span></div>
 
 
 
@@ -2134,6 +2212,7 @@
             <span class="n">dki_md</span><span class="p">,</span>
             <span class="n">dki_awf</span><span class="p">,</span>
             <span class="n">dki_mk</span><span class="p">,</span>
+            <span class="n">dki_mkt</span><span class="p">,</span>
             <span class="n">dki_kfa</span><span class="p">,</span>
             <span class="n">dki_cfa</span><span class="p">,</span>
             <span class="n">dki_ga</span><span class="p">,</span>
@@ -2160,14 +2239,13 @@
         <span class="n">bvals</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">read_bvals_bvecs</span><span class="p">(</span><span class="n">kwargs</span><span class="p">[</span><span class="s2">"bval_file"</span><span class="p">],</span> <span class="n">kwargs</span><span class="p">[</span><span class="s2">"bvec_file"</span><span class="p">])</span>
         <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">dpg</span><span class="o">.</span><span class="n">unique_bvals_magnitude</span><span class="p">(</span><span class="n">bvals</span><span class="p">))</span> <span class="o">&gt;</span> <span class="mi">2</span><span class="p">:</span>
             <span class="n">kwargs</span><span class="p">[</span><span class="s2">"scalars"</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span>
-                <span class="s2">"dti_fa"</span><span class="p">,</span>
-                <span class="s2">"dti_md"</span><span class="p">,</span>
-                <span class="s2">"t1w_over_b0"</span><span class="p">,</span>
-                <span class="s2">"msdki_msd"</span><span class="p">,</span>
-                <span class="s2">"msdki_msk"</span><span class="p">,</span>
+                <span class="s2">"dki_fa"</span><span class="p">,</span>
+                <span class="s2">"dki_md"</span><span class="p">,</span>
+                <span class="s2">"dki_mkt"</span><span class="p">,</span>
+                <span class="s2">"t1w_over_log_b0"</span><span class="p">,</span>
             <span class="p">]</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="n">kwargs</span><span class="p">[</span><span class="s2">"scalars"</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"dti_fa"</span><span class="p">,</span> <span class="s2">"dti_md"</span><span class="p">,</span> <span class="s2">"t1w_over_b0"</span><span class="p">]</span>
+            <span class="n">kwargs</span><span class="p">[</span><span class="s2">"scalars"</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"dti_fa"</span><span class="p">,</span> <span class="s2">"dti_md"</span><span class="p">,</span> <span class="s2">"t1w_over_log_b0"</span><span class="p">]</span>
     <span class="k">else</span><span class="p">:</span>
         <span class="n">scalars</span> <span class="o">=</span> <span class="p">[]</span>
         <span class="k">for</span> <span class="n">scalar</span> <span class="ow">in</span> <span class="n">kwargs</span><span class="p">[</span><span class="s2">"scalars"</span><span class="p">]:</span>
@@ -2208,8 +2286,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0"></script>
-<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
 
   <footer class="bd-footer">
@@ -2230,7 +2308,7 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.2.0.
   </p>
 </div>
       

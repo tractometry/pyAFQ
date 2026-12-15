@@ -415,6 +415,10 @@ dki_mk:
     full path to a nifti file containing the DKI mean kurtosis file
 
 
+dki_mkt:
+    full path to a nifti file containing the DKI mean kurtosis tensor file
+
+
 dki_kfa:
     full path to a nifti file containing the DKI kurtosis FA file
 

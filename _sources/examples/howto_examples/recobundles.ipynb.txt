@@ -2,7 +2,7 @@
  "cells": [
   {
    "cell_type": "markdown",
-   "id": "208da207",
+   "id": "643f2ff1",
    "metadata": {},
    "source": [
     "# Using RecoBundles for bundle recognition\n",
@@ -19,7 +19,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "e343b254",
+   "id": "1f27d934",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -37,7 +37,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "696ede38",
+   "id": "38912a60",
    "metadata": {},
    "source": [
     "## Defining the segmentation params\n",
@@ -52,7 +52,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "0a8437a3",
+   "id": "a641da19",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -72,7 +72,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "b36f3f1f",
+   "id": "8088293f",
    "metadata": {},
    "source": [
     "## References\n",

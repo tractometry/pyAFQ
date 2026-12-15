@@ -6,7 +6,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AFQ.definitions.mapping &#8212; AFQ 3.4 documentation</title>
+    <title>AFQ.definitions.mapping &#8212; AFQ 3.4.1 documentation</title>
   
   
   
@@ -25,30 +25,31 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=efc0aa2d" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../../_static/scripts/fontawesome.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0" />
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../../../_static/documentation_options.js?v=ed7fbdb4"></script>
+    <script src="../../../_static/documentation_options.js?v=149be4c9"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = '_modules/AFQ/definitions/mapping';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -98,7 +99,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -122,8 +123,8 @@
       
     
     
-    <img src="../../../_static/logo.png" class="logo__image only-light" alt="AFQ 3.4 documentation - Home"/>
-    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="AFQ 3.4 documentation - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-light" alt="AFQ 3.4.1 documentation - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="AFQ 3.4.1 documentation - Home"/>
   
   
 </a></div>
@@ -202,14 +203,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -256,7 +257,7 @@
       
         
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -327,14 +328,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -408,7 +409,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -437,12 +438,16 @@
   <h1>Source code for AFQ.definitions.mapping</h1><div class="highlight"><pre>
 <span></span><span class="kn">import</span><span class="w"> </span><span class="nn">logging</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">os.path</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">op</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">tempfile</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">time</span><span class="w"> </span><span class="kn">import</span> <span class="n">time</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">nibabel</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">nib</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">dipy.align</span><span class="w"> </span><span class="kn">import</span> <span class="n">affine_registration</span><span class="p">,</span> <span class="n">syn_registration</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dipy.align.imaffine</span><span class="w"> </span><span class="kn">import</span> <span class="n">AffineMap</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">dipy.align.streamlinear</span><span class="w"> </span><span class="kn">import</span> <span class="n">whole_brain_slr</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dipy.tracking.streamline</span><span class="w"> </span><span class="kn">import</span> <span class="n">Streamlines</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">AFQ.registration</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">reg</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">AFQ._fixes</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_simplified_transform</span>
@@ -459,7 +464,23 @@
 <span class="k">except</span> <span class="ne">ModuleNotFoundError</span><span class="p">:</span>
     <span class="n">has_fslpy</span> <span class="o">=</span> <span class="kc">False</span>
 
-<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"FnirtMap"</span><span class="p">,</span> <span class="s2">"SynMap"</span><span class="p">,</span> <span class="s2">"SlrMap"</span><span class="p">,</span> <span class="s2">"AffMap"</span><span class="p">,</span> <span class="s2">"IdentityMap"</span><span class="p">]</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">ants</span>
+
+    <span class="n">has_ants</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="k">except</span> <span class="ne">ModuleNotFoundError</span><span class="p">:</span>
+    <span class="n">has_ants</span> <span class="o">=</span> <span class="kc">False</span>
+
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"FnirtMap"</span><span class="p">,</span>
+    <span class="s2">"AntsMap"</span><span class="p">,</span>
+    <span class="s2">"SynMap"</span><span class="p">,</span>
+    <span class="s2">"FireANTsMap"</span><span class="p">,</span>
+    <span class="s2">"SlrMap"</span><span class="p">,</span>
+    <span class="s2">"AffMap"</span><span class="p">,</span>
+    <span class="s2">"IdentityMap"</span><span class="p">,</span>
+<span class="p">]</span>
 
 
 <span class="n">logger</span> <span class="o">=</span> <span class="n">logging</span><span class="o">.</span><span class="n">getLogger</span><span class="p">(</span><span class="s2">"AFQ"</span><span class="p">)</span>
@@ -643,6 +664,205 @@
         <span class="p">)</span>
 
 
+<div class="viewcode-block" id="AntsMap">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.AntsMap">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">AntsMap</span><span class="p">(</span><span class="n">Definition</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Use an existing pair of ANTs transforms from QSIprep,</span>
+<span class="sd">    one in each direction between the</span>
+<span class="sd">    subject and template. Requires antspyx.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    sub_to_tmpl_path : str, optional</span>
+<span class="sd">        Path to the subject-to-template transform. If this and</span>
+<span class="sd">        `tmpl_to_sub_path` are None, both are found with BIDS.</span>
+<span class="sd">        Default: None</span>
+<span class="sd">    tmpl_to_sub_path : str, optional</span>
+<span class="sd">        Path to the template-to-subject transform.</span>
+<span class="sd">        Default: None</span>
+<span class="sd">    sub_space : str, optional</span>
+<span class="sd">        BIDS `from`/`to` label of the subject space.</span>
+<span class="sd">        Default: "ACPC"</span>
+<span class="sd">    tmpl_space : str, optional</span>
+<span class="sd">        BIDS `from`/`to` label of the template space.</span>
+<span class="sd">        Default: "MNI152NLin2009cAsym"</span>
+<span class="sd">    filters : dict, optional</span>
+<span class="sd">        Additional filters to pass to bids_layout.get() to identify</span>
+<span class="sd">        the transforms, e.g. {"scope": "qsiprep"}.</span>
+<span class="sd">        Default: None</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    api.GroupAFQ(mapping_definition=AntsMap())</span>
+<span class="sd">    """</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">sub_to_tmpl_path</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+        <span class="n">tmpl_to_sub_path</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+        <span class="n">sub_space</span><span class="o">=</span><span class="s2">"ACPC"</span><span class="p">,</span>
+        <span class="n">tmpl_space</span><span class="o">=</span><span class="s2">"MNI152NLin2009cAsym"</span><span class="p">,</span>
+        <span class="n">filters</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+    <span class="p">):</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">has_ants</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ImportError</span><span class="p">(</span><span class="s2">"Please install antspyx if you want to use AntsMap"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="p">(</span><span class="n">sub_to_tmpl_path</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">)</span> <span class="o">!=</span> <span class="p">(</span><span class="n">tmpl_to_sub_path</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="s2">"Pass both `sub_to_tmpl_path` and `tmpl_to_sub_path`, "</span>
+                <span class="s2">"or neither to find them with BIDS."</span>
+            <span class="p">)</span>
+<div class="viewcode-block" id="AntsMap.sub_to_tmpl_path">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.AntsMap.sub_to_tmpl_path">[docs]</a>
+        <span class="bp">self</span><span class="o">.</span><span class="n">sub_to_tmpl_path</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="n">op</span><span class="o">.</span><span class="n">expanduser</span><span class="p">(</span><span class="n">sub_to_tmpl_path</span><span class="p">)</span> <span class="k">if</span> <span class="n">sub_to_tmpl_path</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span>
+        <span class="p">)</span></div>
+
+<div class="viewcode-block" id="AntsMap.tmpl_to_sub_path">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.AntsMap.tmpl_to_sub_path">[docs]</a>
+        <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_to_sub_path</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="n">op</span><span class="o">.</span><span class="n">expanduser</span><span class="p">(</span><span class="n">tmpl_to_sub_path</span><span class="p">)</span> <span class="k">if</span> <span class="n">tmpl_to_sub_path</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span>
+        <span class="p">)</span></div>
+
+<div class="viewcode-block" id="AntsMap.sub_space">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.AntsMap.sub_space">[docs]</a>
+        <span class="bp">self</span><span class="o">.</span><span class="n">sub_space</span> <span class="o">=</span> <span class="n">sub_space</span></div>
+
+<div class="viewcode-block" id="AntsMap.tmpl_space">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.AntsMap.tmpl_space">[docs]</a>
+        <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_space</span> <span class="o">=</span> <span class="n">tmpl_space</span></div>
+
+<div class="viewcode-block" id="AntsMap.filters">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.AntsMap.filters">[docs]</a>
+        <span class="bp">self</span><span class="o">.</span><span class="n">filters</span> <span class="o">=</span> <span class="n">filters</span></div>
+
+<div class="viewcode-block" id="AntsMap.fnames">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.AntsMap.fnames">[docs]</a>
+        <span class="bp">self</span><span class="o">.</span><span class="n">fnames</span> <span class="o">=</span> <span class="p">{}</span></div>
+
+
+<div class="viewcode-block" id="AntsMap.find_path">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.AntsMap.find_path">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">find_path</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">bids_layout</span><span class="p">,</span> <span class="n">from_path</span><span class="p">,</span> <span class="n">subject</span><span class="p">,</span> <span class="n">session</span><span class="p">,</span> <span class="n">required</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">sub_to_tmpl_path</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">return</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">fnames</span><span class="p">[</span><span class="n">from_path</span><span class="p">]</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span>
+            <span class="n">find_file</span><span class="p">(</span>
+                <span class="n">bids_layout</span><span class="p">,</span>
+                <span class="n">from_path</span><span class="p">,</span>
+                <span class="p">{</span><span class="s2">"extension"</span><span class="p">:</span> <span class="s2">".h5"</span><span class="p">,</span> <span class="o">**</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">filters</span> <span class="ow">or</span> <span class="p">{}),</span> <span class="s2">"from"</span><span class="p">:</span> <span class="n">src</span><span class="p">,</span> <span class="s2">"to"</span><span class="p">:</span> <span class="n">dst</span><span class="p">},</span>
+                <span class="s2">"xfm"</span><span class="p">,</span>
+                <span class="n">session</span><span class="p">,</span>
+                <span class="n">subject</span><span class="p">,</span>
+                <span class="n">required</span><span class="o">=</span><span class="n">required</span><span class="p">,</span>
+            <span class="p">)</span>
+            <span class="k">for</span> <span class="n">src</span><span class="p">,</span> <span class="n">dst</span> <span class="ow">in</span> <span class="p">[</span>
+                <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">sub_space</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_space</span><span class="p">),</span>
+                <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">tmpl_space</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">sub_space</span><span class="p">),</span>
+            <span class="p">]</span>
+        <span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="AntsMap.get_for_subses">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.AntsMap.get_for_subses">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_for_subses</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span> <span class="n">base_fname</span><span class="p">,</span> <span class="n">dwi</span><span class="p">,</span> <span class="n">dwi_data_file</span><span class="p">,</span> <span class="n">reg_subject</span><span class="p">,</span> <span class="n">reg_template</span><span class="p">,</span> <span class="n">tmpl_name</span>
+    <span class="p">):</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">sub_to_tmpl_path</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">xfms</span> <span class="o">=</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">sub_to_tmpl_path</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_to_sub_path</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">xfms</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">fnames</span><span class="p">[</span><span class="n">dwi_data_file</span><span class="p">]</span>
+        <span class="k">return</span> <span class="n">AntsMapping</span><span class="p">(</span><span class="o">*</span><span class="n">xfms</span><span class="p">,</span> <span class="n">dwi</span><span class="p">,</span> <span class="n">reg_template</span><span class="p">)</span></div>
+</div>
+
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">AntsMapping</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Mapping from ANTs transforms which matches the generic mapping API.</span>
+<span class="sd">    transform / transform_points go from template to subject / subject</span>
+<span class="sd">    to template, as for the DIPY mappings.</span>
+<span class="sd">    """</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sub_to_tmpl</span><span class="p">,</span> <span class="n">tmpl_to_sub</span><span class="p">,</span> <span class="n">sub_img</span><span class="p">,</span> <span class="n">tmpl_img</span><span class="p">):</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">sub_img</span><span class="p">,</span> <span class="nb">str</span><span class="p">):</span>
+            <span class="n">sub_img</span> <span class="o">=</span> <span class="n">nib</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">sub_img</span><span class="p">)</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">tmpl_img</span><span class="p">,</span> <span class="nb">str</span><span class="p">):</span>
+            <span class="n">tmpl_img</span> <span class="o">=</span> <span class="n">nib</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">tmpl_img</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">sub_to_tmpl</span> <span class="o">=</span> <span class="n">sub_to_tmpl</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_to_sub</span> <span class="o">=</span> <span class="n">tmpl_to_sub</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">sub_affine</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">sub_shape</span> <span class="o">=</span> <span class="n">sub_img</span><span class="o">.</span><span class="n">affine</span><span class="p">,</span> <span class="n">sub_img</span><span class="o">.</span><span class="n">shape</span><span class="p">[:</span><span class="mi">3</span><span class="p">]</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_affine</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_shape</span> <span class="o">=</span> <span class="n">tmpl_img</span><span class="o">.</span><span class="n">affine</span><span class="p">,</span> <span class="n">tmpl_img</span><span class="o">.</span><span class="n">shape</span><span class="p">[:</span><span class="mi">3</span><span class="p">]</span>
+
+        <span class="c1"># ITK/ANTs world coordinates are LPS, NIfTI affines are RAS</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_RAS2LPS</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">diag</span><span class="p">([</span><span class="o">-</span><span class="mf">1.0</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">])</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_to_ants</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">affine</span><span class="p">):</span>
+        <span class="n">lps</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_RAS2LPS</span> <span class="o">@</span> <span class="n">affine</span>
+        <span class="n">spacing</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">lps</span><span class="p">[:</span><span class="mi">3</span><span class="p">,</span> <span class="p">:</span><span class="mi">3</span><span class="p">],</span> <span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">ants</span><span class="o">.</span><span class="n">from_numpy</span><span class="p">(</span>
+            <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">),</span>
+            <span class="n">origin</span><span class="o">=</span><span class="n">lps</span><span class="p">[:</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span>
+            <span class="n">spacing</span><span class="o">=</span><span class="n">spacing</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span>
+            <span class="n">direction</span><span class="o">=</span><span class="n">lps</span><span class="p">[:</span><span class="mi">3</span><span class="p">,</span> <span class="p">:</span><span class="mi">3</span><span class="p">]</span> <span class="o">/</span> <span class="n">spacing</span><span class="p">,</span>
+        <span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_ants_warp</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">from_affine</span><span class="p">,</span> <span class="n">to_affine</span><span class="p">,</span> <span class="n">to_shape</span><span class="p">,</span> <span class="n">xfm</span><span class="p">,</span> <span class="n">interpolation</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">ants</span><span class="o">.</span><span class="n">apply_transforms</span><span class="p">(</span>
+            <span class="n">fixed</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_to_ants</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">to_shape</span><span class="p">),</span> <span class="n">to_affine</span><span class="p">),</span>
+            <span class="n">moving</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_to_ants</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">from_affine</span><span class="p">),</span>
+            <span class="n">transformlist</span><span class="o">=</span><span class="p">[</span><span class="n">xfm</span><span class="p">],</span>
+            <span class="n">interpolator</span><span class="o">=</span><span class="p">{</span><span class="s2">"nearest"</span><span class="p">:</span> <span class="s2">"nearestNeighbor"</span><span class="p">}</span><span class="o">.</span><span class="n">get</span><span class="p">(</span>
+                <span class="n">interpolation</span><span class="p">,</span> <span class="n">interpolation</span>
+            <span class="p">),</span>
+        <span class="p">)</span><span class="o">.</span><span class="n">numpy</span><span class="p">()</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">transform</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">interpolation</span><span class="o">=</span><span class="s2">"linear"</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_ants_warp</span><span class="p">(</span>
+            <span class="n">data</span><span class="p">,</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_affine</span><span class="p">,</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">sub_affine</span><span class="p">,</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">sub_shape</span><span class="p">,</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_to_sub</span><span class="p">,</span>
+            <span class="n">interpolation</span><span class="p">,</span>
+        <span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">transform_inverse</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">interpolation</span><span class="o">=</span><span class="s2">"linear"</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_ants_warp</span><span class="p">(</span>
+            <span class="n">data</span><span class="p">,</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">sub_affine</span><span class="p">,</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_affine</span><span class="p">,</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_shape</span><span class="p">,</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">sub_to_tmpl</span><span class="p">,</span>
+            <span class="n">interpolation</span><span class="p">,</span>
+        <span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_ants_move_sls</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sls</span><span class="p">,</span> <span class="n">from_affine</span><span class="p">,</span> <span class="n">to_affine</span><span class="p">,</span> <span class="n">xfm</span><span class="p">):</span>
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">sls</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">sls</span>
+        <span class="n">lengths</span> <span class="o">=</span> <span class="p">[</span><span class="nb">len</span><span class="p">(</span><span class="n">sl</span><span class="p">)</span> <span class="k">for</span> <span class="n">sl</span> <span class="ow">in</span> <span class="n">sls</span><span class="p">]</span>
+        <span class="n">pts</span> <span class="o">=</span> <span class="n">nib</span><span class="o">.</span><span class="n">affines</span><span class="o">.</span><span class="n">apply_affine</span><span class="p">(</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_RAS2LPS</span> <span class="o">@</span> <span class="n">from_affine</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">sls</span><span class="p">))</span>
+        <span class="p">)</span>
+        <span class="n">pts</span> <span class="o">=</span> <span class="n">ants</span><span class="o">.</span><span class="n">apply_transforms_to_points</span><span class="p">(</span>
+            <span class="mi">3</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">pts</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"y"</span><span class="p">,</span> <span class="s2">"z"</span><span class="p">]),</span> <span class="p">[</span><span class="n">xfm</span><span class="p">]</span>
+        <span class="p">)[[</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"y"</span><span class="p">,</span> <span class="s2">"z"</span><span class="p">]]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+        <span class="n">pts</span> <span class="o">=</span> <span class="n">nib</span><span class="o">.</span><span class="n">affines</span><span class="o">.</span><span class="n">apply_affine</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">inv</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_RAS2LPS</span> <span class="o">@</span> <span class="n">to_affine</span><span class="p">),</span> <span class="n">pts</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">Streamlines</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="n">pts</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">cumsum</span><span class="p">(</span><span class="n">lengths</span><span class="p">)[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]))</span>
+
+    <span class="c1"># ANTs moves points in the opposite direction to images, so the</span>
+    <span class="c1"># template-to-subject image transform moves points subject-to-template</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">transform_points</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sls</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_ants_move_sls</span><span class="p">(</span>
+            <span class="n">sls</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">sub_affine</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_affine</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_to_sub</span>
+        <span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">transform_points_inverse</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sls</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_ants_move_sls</span><span class="p">(</span>
+            <span class="n">sls</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">tmpl_affine</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">sub_affine</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">sub_to_tmpl</span>
+        <span class="p">)</span>
+
+
 <span class="k">class</span><span class="w"> </span><span class="nc">GeneratedMapMixin</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Helper Class</span>
@@ -800,15 +1020,7 @@
                 <span class="n">reg_prealign</span> <span class="o">=</span> <span class="kc">None</span>
 
             <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s2">"Calculating SyN registration..."</span><span class="p">)</span>
-            <span class="n">_</span><span class="p">,</span> <span class="n">mapping</span> <span class="o">=</span> <span class="n">syn_registration</span><span class="p">(</span>
-                <span class="n">reg_subject</span><span class="o">.</span><span class="n">get_fdata</span><span class="p">(),</span>
-                <span class="n">reg_template</span><span class="o">.</span><span class="n">get_fdata</span><span class="p">(),</span>
-                <span class="n">moving_affine</span><span class="o">=</span><span class="n">reg_subject</span><span class="o">.</span><span class="n">affine</span><span class="p">,</span>
-                <span class="n">static_affine</span><span class="o">=</span><span class="n">reg_template</span><span class="o">.</span><span class="n">affine</span><span class="p">,</span>
-                <span class="n">prealign</span><span class="o">=</span><span class="n">reg_prealign</span><span class="p">,</span>
-                <span class="o">**</span><span class="bp">self</span><span class="o">.</span><span class="n">syn_kwargs</span><span class="p">,</span>
-            <span class="p">)</span>
-            <span class="n">mapping</span> <span class="o">=</span> <span class="n">get_simplified_transform</span><span class="p">(</span><span class="n">mapping</span><span class="p">)</span>
+            <span class="n">mapping</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">gen_mapping</span><span class="p">(</span><span class="n">reg_subject</span><span class="p">,</span> <span class="n">reg_template</span><span class="p">,</span> <span class="n">reg_prealign</span><span class="p">)</span>
 
             <span class="n">total_time</span> <span class="o">=</span> <span class="n">time</span><span class="p">()</span> <span class="o">-</span> <span class="n">start_time</span>
             <span class="n">meta</span><span class="p">[</span><span class="s2">"total_time"</span><span class="p">]</span> <span class="o">=</span> <span class="n">total_time</span>
@@ -827,6 +1039,125 @@
             <span class="n">write_json</span><span class="p">(</span><span class="n">meta_backward_fname</span><span class="p">,</span> <span class="n">meta</span><span class="p">)</span>
         <span class="n">mapping</span> <span class="o">=</span> <span class="n">reg</span><span class="o">.</span><span class="n">read_syn_mapping</span><span class="p">(</span><span class="n">mapping_file_forward</span><span class="p">,</span> <span class="n">mapping_file_backward</span><span class="p">)</span>
         <span class="k">return</span> <span class="n">mapping</span></div>
+
+
+<div class="viewcode-block" id="SynMap.gen_mapping">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.SynMap.gen_mapping">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">gen_mapping</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">reg_subject</span><span class="p">,</span> <span class="n">reg_template</span><span class="p">,</span> <span class="n">reg_prealign</span><span class="p">):</span>
+        <span class="n">_</span><span class="p">,</span> <span class="n">mapping</span> <span class="o">=</span> <span class="n">syn_registration</span><span class="p">(</span>
+            <span class="n">reg_subject</span><span class="o">.</span><span class="n">get_fdata</span><span class="p">(),</span>
+            <span class="n">reg_template</span><span class="o">.</span><span class="n">get_fdata</span><span class="p">(),</span>
+            <span class="n">moving_affine</span><span class="o">=</span><span class="n">reg_subject</span><span class="o">.</span><span class="n">affine</span><span class="p">,</span>
+            <span class="n">static_affine</span><span class="o">=</span><span class="n">reg_template</span><span class="o">.</span><span class="n">affine</span><span class="p">,</span>
+            <span class="n">prealign</span><span class="o">=</span><span class="n">reg_prealign</span><span class="p">,</span>
+            <span class="o">**</span><span class="bp">self</span><span class="o">.</span><span class="n">syn_kwargs</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="k">return</span> <span class="n">get_simplified_transform</span><span class="p">(</span><span class="n">mapping</span><span class="p">)</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="FireANTsMap">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.FireANTsMap">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">FireANTsMap</span><span class="p">(</span><span class="n">SynMap</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Calculate a SyN registration for each subject/session</span>
+<span class="sd">    using FireANTs, which can run on a GPU.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    use_prealign : bool</span>
+<span class="sd">        Whether to perform a linear pre-registration.</span>
+<span class="sd">        Default: True</span>
+<span class="sd">    affine_kwargs : dictionary, optional</span>
+<span class="sd">        Parameters to pass to affine_registration</span>
+<span class="sd">        in dipy.align, which does the linear pre-alignment.</span>
+<span class="sd">        Only used if use_prealign is True.</span>
+<span class="sd">        Default: {}</span>
+<span class="sd">    fireants_kwargs : dictionary, optional</span>
+<span class="sd">        Parameters to pass to SyNRegistration</span>
+<span class="sd">        in fireants, which does the SyN alignment.</span>
+<span class="sd">        Default: {"scales": [4, 2, 1], "iterations": [100, 50, 20],</span>
+<span class="sd">        "optimizer_lr": 0.4}</span>
+<span class="sd">    device : str, optional</span>
+<span class="sd">        Torch device to register on, e.g. "cuda" or "cpu".</span>
+<span class="sd">        Default: "cuda"</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Requires fireants. On CPU, SynMap is faster;</span>
+<span class="sd">    use FireANTsMap with a GPU. The FireANTs paper reports that</span>
+<span class="sd">    registration is insensitive to the learning rate for lr &gt;= 0.4.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    api.GroupAFQ(mapping=FireANTsMap())</span>
+<span class="sd">    """</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span> <span class="n">use_prealign</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">affine_kwargs</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">fireants_kwargs</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="s2">"cuda"</span>
+    <span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">use_prealign</span><span class="o">=</span><span class="n">use_prealign</span><span class="p">,</span> <span class="n">affine_kwargs</span><span class="o">=</span><span class="n">affine_kwargs</span><span class="p">)</span>
+<div class="viewcode-block" id="FireANTsMap.fireants_kwargs">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.FireANTsMap.fireants_kwargs">[docs]</a>
+        <span class="bp">self</span><span class="o">.</span><span class="n">fireants_kwargs</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">"scales"</span><span class="p">:</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+            <span class="s2">"iterations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">100</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">20</span><span class="p">],</span>
+            <span class="s2">"optimizer_lr"</span><span class="p">:</span> <span class="mf">0.4</span><span class="p">,</span>
+        <span class="p">}</span></div>
+
+        <span class="k">if</span> <span class="n">fireants_kwargs</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">fireants_kwargs</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">fireants_kwargs</span><span class="p">)</span>
+<div class="viewcode-block" id="FireANTsMap.device">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.FireANTsMap.device">[docs]</a>
+        <span class="bp">self</span><span class="o">.</span><span class="n">device</span> <span class="o">=</span> <span class="n">device</span></div>
+
+
+<div class="viewcode-block" id="FireANTsMap.gen_mapping">
+<a class="viewcode-back" href="../../../reference/api/AFQ/definitions/mapping/index.html#AFQ.definitions.mapping.FireANTsMap.gen_mapping">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">gen_mapping</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">reg_subject</span><span class="p">,</span> <span class="n">reg_template</span><span class="p">,</span> <span class="n">reg_prealign</span><span class="p">):</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="kn">from</span><span class="w"> </span><span class="nn">fireants.io.image</span><span class="w"> </span><span class="kn">import</span> <span class="n">BatchedImages</span><span class="p">,</span> <span class="n">Image</span>
+            <span class="kn">from</span><span class="w"> </span><span class="nn">fireants.registration.syn</span><span class="w"> </span><span class="kn">import</span> <span class="n">SyNRegistration</span>
+        <span class="k">except</span> <span class="ne">ImportError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ImportError</span><span class="p">(</span>
+                <span class="s2">"Please install fireants if you want to use FireANTsMap"</span>
+            <span class="p">)</span> <span class="kn">from</span><span class="w"> </span><span class="nn">e</span>
+
+        <span class="c1"># FireANTs registers images on one grid, so resample the</span>
+        <span class="c1"># (prealigned) subject onto the template grid first</span>
+        <span class="n">moving</span> <span class="o">=</span> <span class="n">AffineMap</span><span class="p">(</span>
+            <span class="n">reg_prealign</span><span class="p">,</span>
+            <span class="n">domain_grid_shape</span><span class="o">=</span><span class="n">reg_template</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span>
+            <span class="n">domain_grid2world</span><span class="o">=</span><span class="n">reg_template</span><span class="o">.</span><span class="n">affine</span><span class="p">,</span>
+            <span class="n">codomain_grid_shape</span><span class="o">=</span><span class="n">reg_subject</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span>
+            <span class="n">codomain_grid2world</span><span class="o">=</span><span class="n">reg_subject</span><span class="o">.</span><span class="n">affine</span><span class="p">,</span>
+        <span class="p">)</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">reg_subject</span><span class="o">.</span><span class="n">get_fdata</span><span class="p">(</span><span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">))</span>
+        <span class="n">images</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">with</span> <span class="n">tempfile</span><span class="o">.</span><span class="n">TemporaryDirectory</span><span class="p">()</span> <span class="k">as</span> <span class="n">tmpdir</span><span class="p">:</span>
+            <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">data</span> <span class="ow">in</span> <span class="p">(</span>
+                <span class="p">(</span><span class="s2">"fixed"</span><span class="p">,</span> <span class="n">reg_template</span><span class="o">.</span><span class="n">get_fdata</span><span class="p">(</span><span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">)),</span>
+                <span class="p">(</span><span class="s2">"moving"</span><span class="p">,</span> <span class="n">moving</span><span class="p">),</span>
+            <span class="p">):</span>
+                <span class="n">fname</span> <span class="o">=</span> <span class="n">op</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tmpdir</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">.nii"</span><span class="p">)</span>
+                <span class="n">nib</span><span class="o">.</span><span class="n">save</span><span class="p">(</span>
+                    <span class="n">nib</span><span class="o">.</span><span class="n">Nifti1Image</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">),</span> <span class="n">reg_template</span><span class="o">.</span><span class="n">affine</span><span class="p">),</span>
+                    <span class="n">fname</span><span class="p">,</span>
+                <span class="p">)</span>
+                <span class="n">images</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+                    <span class="n">BatchedImages</span><span class="p">([</span><span class="n">Image</span><span class="o">.</span><span class="n">load_file</span><span class="p">(</span><span class="n">fname</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">device</span><span class="p">)])</span>
+                <span class="p">)</span>
+        <span class="n">fixed</span><span class="p">,</span> <span class="n">moving</span> <span class="o">=</span> <span class="n">images</span>
+
+        <span class="n">registration</span> <span class="o">=</span> <span class="n">SyNRegistration</span><span class="p">(</span>
+            <span class="n">fixed_images</span><span class="o">=</span><span class="n">fixed</span><span class="p">,</span> <span class="n">moving_images</span><span class="o">=</span><span class="n">moving</span><span class="p">,</span> <span class="o">**</span><span class="bp">self</span><span class="o">.</span><span class="n">fireants_kwargs</span>
+        <span class="p">)</span>
+        <span class="n">registration</span><span class="o">.</span><span class="n">optimize</span><span class="p">()</span>
+        <span class="n">coords</span> <span class="o">=</span> <span class="n">registration</span><span class="o">.</span><span class="n">get_warped_coordinates</span><span class="p">(</span><span class="n">fixed</span><span class="p">,</span> <span class="n">moving</span><span class="p">)</span>
+        <span class="n">mapping</span> <span class="o">=</span> <span class="n">reg</span><span class="o">.</span><span class="n">read_fireants_mapping</span><span class="p">(</span>
+            <span class="n">coords</span><span class="o">.</span><span class="n">detach</span><span class="p">()</span><span class="o">.</span><span class="n">cpu</span><span class="p">()</span><span class="o">.</span><span class="n">numpy</span><span class="p">(),</span> <span class="n">reg_subject</span><span class="p">,</span> <span class="n">reg_template</span><span class="p">,</span> <span class="n">reg_prealign</span>
+        <span class="p">)</span>
+        <span class="k">return</span> <span class="n">get_simplified_transform</span><span class="p">(</span><span class="n">mapping</span><span class="p">)</span></div>
 </div>
 
 
@@ -986,8 +1317,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0"></script>
-<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
 
   <footer class="bd-footer">
@@ -1008,7 +1339,7 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.2.0.
   </p>
 </div>
       

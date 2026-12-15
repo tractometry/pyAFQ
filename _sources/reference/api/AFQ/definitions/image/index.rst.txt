@@ -621,8 +621,6 @@ Module Contents
        !! processed by numpydoc !!
 
    .. py:attribute:: pve_order
-      :value: None
-
 
 
    .. py:method:: get_image_getter(task_name)

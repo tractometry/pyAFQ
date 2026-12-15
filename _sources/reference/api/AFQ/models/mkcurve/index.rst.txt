@@ -1,0 +1,88 @@
+AFQ.models.mkcurve
+==================
+
+.. py:module:: AFQ.models.mkcurve
+
+.. autoapi-nested-parse::
+
+   MK-Curve correction of implausible DKI voxels.
+
+   Zhang F, Ning L, O'Donnell LJ, Pasternak O. MK-curve - Characterizing the
+   relation between mean kurtosis and alterations in the diffusion MRI signal.
+   NeuroImage 196 (2019): 68-80.
+
+   Python implementation written with assistance from Claude (Anthropic),
+   reviewed and tested by John Kruper.
+
+   License: this file is a modified version of MK-Curve
+   (https://github.com/zhangfanmark/MK-Curve, Fan Zhang, The Brigham and
+   Women's Hospital, Inc.); it is not the original MK-Curve software. All or
+   portions of this licensed product (such portions are the "Software") have
+   been obtained under license from The Brigham and Women's Hospital, Inc. and
+   are subject to the terms and conditions in LICENSE_MKCURVE.txt, located
+   next to this file.
+
+   ..
+       !! processed by numpydoc !!
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   AFQ.models.mkcurve.mkcurve_correct
+
+
+Module Contents
+---------------
+
+.. py:function:: mkcurve_correct(data, gtab, mask, threshold=0.5, syn_b0=None, n_threads=1)
+
+   
+   Correct implausible DKI voxels with MK-Curve.
+
+
+   :Parameters:
+
+       **data** : 4D array of DWIs.
+           ..
+
+       **gtab** : GradientTable.
+           ..
+
+       **mask** : 3D boolean brain mask.
+           ..
+
+       **threshold** : float, MK-Curve's lambda (0.5 recommended).
+           ..
+
+       **syn_b0** : 1D array of synthetic b0 values. Default, as in MK-Curve: from
+           0.1x to 2x the mean in-mask b0 in about 200 steps.
+
+   :Returns:
+
+       **data** : 4D float array: [mean b0 (corrected), non-b0 volumes].
+           ..
+
+       **gtab** : GradientTable matching the returned data.
+           ..
+
+       **flagged** : 3D boolean array of corrected voxels.
+           ..
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+

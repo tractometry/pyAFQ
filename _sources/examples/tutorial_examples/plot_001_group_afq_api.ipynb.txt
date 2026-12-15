@@ -2,7 +2,7 @@
  "cells": [
   {
    "cell_type": "markdown",
-   "id": "fdb4099c",
+   "id": "53e8a9a7",
    "metadata": {},
    "source": [
     "# Getting started with pyAFQ - GroupAFQ\n",
@@ -16,7 +16,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "30db853b",
+   "id": "b119b356",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -30,12 +30,13 @@
     "from AFQ.api.group import GroupAFQ\n",
     "import AFQ.data.fetch as afd\n",
     "import AFQ.viz.altair as ava\n",
-    "import AFQ.definitions.image as afm"
+    "import AFQ.definitions.image as afm\n",
+    "from AFQ.definitions.mapping import AntsMap"
    ]
   },
   {
    "cell_type": "markdown",
-   "id": "56e29628",
+   "id": "138c9ec3",
    "metadata": {},
    "source": [
     "## Example data\n",
@@ -64,7 +65,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "7f45f192",
+   "id": "136343cd",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -75,7 +76,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "eb4eaf47",
+   "id": "f4ba9f6c",
    "metadata": {},
    "source": [
     "## Set tractography parameters (optional)\n",
@@ -88,7 +89,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "72943684",
+   "id": "0f97aa4c",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -100,7 +101,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "97688842",
+   "id": "63720823",
    "metadata": {},
    "source": [
     "## Define PVE images (optional)\n",
@@ -118,7 +119,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "c3b6c0d0",
+   "id": "0a790637",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -133,7 +134,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "8da6ec5e",
+   "id": "f6da687a",
    "metadata": {},
    "source": [
     "## Brain Mask Definition (optional)\n",
@@ -147,7 +148,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "2fd7b1a3",
+   "id": "5565dc8b",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -157,7 +158,33 @@
   },
   {
    "cell_type": "markdown",
-   "id": "e21176bc",
+   "id": "e1afd568",
+   "metadata": {},
+   "source": [
+    "## Mapping Definition (optional)\n",
+    "\n",
+    "By default, pyAFQ will register each subject to the MNI template itself.\n",
+    "However, QSIPrep already computes this registration, so we can use QSIPrep's\n",
+    "transforms instead, which is faster. HBN POD2 was processed with an older\n",
+    "version of QSIPrep, which labels the subject space \"T1w\" rather than \"ACPC\".\n",
+    "Note that this functionality requires `antspyx` to be installed, and installing\n",
+    "pyAFQ with `pip install 'pyAFQ[examples]'` (or `pip install 'pyAFQ[ants]'` /\n",
+    "`pip install 'pyAFQ[all]'`) will include that."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "8f576808",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "mapping_definition = AntsMap(sub_space=\"T1w\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "0383647d",
    "metadata": {},
    "source": [
     "## Initialize a GroupAFQ object:\n",
@@ -186,7 +213,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "d197d626",
+   "id": "c9575d9f",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -197,12 +224,13 @@
     "    participant_labels=['NDARAA948VFH'],\n",
     "    pve=pve,\n",
     "    brain_mask_definition=brain_mask_definition,\n",
+    "    mapping_definition=mapping_definition,\n",
     "    tracking_params=tracking_params)"
    ]
   },
   {
    "cell_type": "markdown",
-   "id": "b4d3125a",
+   "id": "57ebf174",
    "metadata": {},
    "source": [
     "## Calculating DTI FA (Diffusion Tensor Imaging Fractional Anisotropy)\n",
@@ -232,7 +260,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "7418268a",
+   "id": "1f603e2e",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -247,7 +275,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "d1a5bc1d",
+   "id": "2c2b8895",
    "metadata": {},
    "source": [
     "## Visualize the result with Matplotlib\n",
@@ -265,7 +293,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "81fadddc",
+   "id": "ad2e757b",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -278,7 +306,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "fe739a5f",
+   "id": "a76327f5",
    "metadata": {
     "tags": [
      "remove-input"
@@ -293,7 +321,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "729c67bf",
+   "id": "6935a0c4",
    "metadata": {},
    "source": [
     "## Recognizing the bundles and calculating tract profiles:\n",
@@ -314,7 +342,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "38139a5e",
+   "id": "1aeb757f",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -323,7 +351,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "c5d41d9a",
+   "id": "e392d189",
    "metadata": {},
    "source": [
     "## Visualizing the bundles and calculating tract profiles:\n",
@@ -351,7 +379,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "ed2c3eb2",
+   "id": "fada2eac",
    "metadata": {
     "tags": [
      "remove-execution"
@@ -366,7 +394,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "748d77b1",
+   "id": "1f774b90",
    "metadata": {
     "tags": [
      "remove-input"
@@ -380,19 +408,17 @@
   },
   {
    "cell_type": "markdown",
-   "id": "9402a9a2",
+   "id": "5b371bd5",
    "metadata": {},
    "source": [
     "We can also visualize the tract profiles in all of the bundles. These\n",
-    "plots show both FA (left) and MD (right) laid out anatomically.\n",
-    "To make this plot, it is required that you install with\n",
-    "`pip install pyAFQ[plot]` so that you have the necessary dependencies."
+    "plots show both FA (left) and MD (right) laid out anatomically."
    ]
   },
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "05f87c68",
+   "id": "ff67a3d9",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -403,7 +429,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "524c18bb",
+   "id": "056ef8be",
    "metadata": {
     "tags": [
      "remove-input"
@@ -416,20 +442,18 @@
   },
   {
    "cell_type": "markdown",
-   "id": "8397c8b0",
+   "id": "4541610e",
    "metadata": {},
    "source": [
     "We can even use altair to visualize the tract profiles in all\n",
     "of the bundles. We provide a more customizable interface for visualizing\n",
-    "the tract profiles using altair.\n",
-    "Again, to make this plot, it is required that you install with\n",
-    "`pip install pyAFQ[plot]` so that you have the necessary dependencies."
+    "the tract profiles using altair."
    ]
   },
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "870dc221",
+   "id": "c50a8226",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -437,11 +461,10 @@
     "altair_df = ava.combined_profiles_df_to_altair_df(\n",
     "    profiles_df,\n",
     "    tissue_properties=[\n",
-    "        \"dti_fa\",\n",
-    "        \"dti_md\",\n",
-    "        \"t1w_over_b0\",\n",
-    "        \"msdki_msd\",\n",
-    "        \"msdki_msk\"])\n",
+    "        \"dki_fa\",\n",
+    "        \"dki_md\",\n",
+    "        \"dki_mkt\",\n",
+    "        \"t1w_over_log_b0\"])\n",
     "altair_chart = ava.altair_df_to_chart(altair_df)\n",
     "altair_chart.save(\"profiles_chart.html\")"
    ]
@@ -449,7 +472,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "74928b34",
+   "id": "3b160921",
    "metadata": {
     "tags": [
      "remove-input"
@@ -462,7 +485,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "6f751417",
+   "id": "6d71388c",
    "metadata": {},
    "source": [
     "## Exporting citations\n",
@@ -474,7 +497,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "2e7af4a7",
+   "id": "c18cee3d",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -483,7 +506,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "0d815d2a",
+   "id": "4a94ecff",
    "metadata": {},
    "source": [
     "We can check the number of streamlines per bundle, to make sure\n",
@@ -493,7 +516,7 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "ee6a7610",
+   "id": "256145da",
    "metadata": {},
    "outputs": [],
    "source": [
@@ -515,7 +538,7 @@
   },
   {
    "cell_type": "markdown",
-   "id": "97ab3ff2",
+   "id": "7fe93ed8",
    "metadata": {},
    "source": [
     "## Alternative way to initialize GroupAFQ when using QSIPrep data\n",
@@ -523,8 +546,9 @@
     "you can also initialize the GroupAFQ object using the\n",
     "`from_qsiprep` class method. This method will automatically set\n",
     "the appropriate BIDS filters to find the preprocessed DWI data.\n",
-    "Additionally, it will find and use the brain masks and PVE images\n",
-    "that QSIPrep generates. Outside of BIDS filters, the arguments\n",
+    "Additionally, it will find and use the brain masks, PVE images, and\n",
+    "transforms to the MNI template that QSIPrep generates (here, we still need to\n",
+    "pass the mapping definition, because HBN POD2 uses the older \"T1w\" name). Outside of BIDS filters, the arguments\n",
     "are the same as those used when initializing the GroupAFQ object\n",
     "directly."
    ]
@@ -532,19 +556,20 @@
   {
    "cell_type": "code",
    "execution_count": null,
-   "id": "20a40943",
+   "id": "0e820673",
    "metadata": {},
    "outputs": [],
    "source": [
     "myafq = GroupAFQ.from_qsiprep(\n",
     "    qsi_dir=op.join(afd.afq_home, 'HBN'),\n",
     "    participant_labels=['NDARAA948VFH'],\n",
+    "    mapping_definition=mapping_definition,\n",
     "    tracking_params=tracking_params)"
    ]
   },
   {
    "cell_type": "markdown",
-   "id": "deb7a07e",
+   "id": "9cbb5a2e",
    "metadata": {},
    "source": [
     "## References\n",

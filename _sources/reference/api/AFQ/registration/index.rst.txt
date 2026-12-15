@@ -17,6 +17,7 @@ Functions
 .. autoapisummary::
 
    AFQ.registration.read_syn_mapping
+   AFQ.registration.read_fireants_mapping
    AFQ.registration.read_affine_mapping
    AFQ.registration.read_old_mapping
 
@@ -41,6 +42,49 @@ Module Contents
            If string, file must of an image or ndarray.
            If image, contains the mapping displacement field in each voxel
            from template to subject
+
+   :Returns:
+
+       **A** : class:`DiffeomorphicMap` object
+           ..
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:function:: read_fireants_mapping(coords, domain_img, codomain_img, prealign=None)
+
+   
+   Read a syn registration mapping from FireANTs warped coordinates
+
+
+   :Parameters:
+
+       **coords** : ndarray, shape (1, Z, Y, X, 3)
+           Normalized sampling coordinates (x, y, z order, align_corners=True)
+           on the codomain grid, from FireANTs get_warped_coordinates.
+
+       **domain_img** : Nifti1Image
+           Subject image.
+
+       **codomain_img** : Nifti1Image
+           Template image. FireANTs registered the prealigned subject
+           on this grid.
+
+       **prealign** : ndarray, shape (4, 4), optional
+           Affine from template world to subject world
+           applied before FireANTs.
 
    :Returns:
 

@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>AFQ.tasks.data &#8212; AFQ 3.4 documentation</title>
+    <title>AFQ.tasks.data &#8212; AFQ 3.4.1 documentation</title>
   
   
   
@@ -26,25 +26,25 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../../../_static/styles/theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
-<link href="../../../../../_static/styles/pydata-sphinx-theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
+  <link href="../../../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
-    <link rel="stylesheet" type="text/css" href="../../../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../../../../_static/custom.css?v=efc0aa2d" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../../../../_static/scripts/fontawesome.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0" />
-<link rel="preload" as="script" href="../../../../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0" />
+  <link rel="preload" as="script" href="../../../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../../../../../_static/documentation_options.js?v=ed7fbdb4"></script>
+    <script src="../../../../../_static/documentation_options.js?v=149be4c9"></script>
     <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-    <script src="../../../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'reference/api/AFQ/tasks/data/index';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../../../../../genindex.html" />
@@ -52,6 +52,7 @@
     <link rel="next" title="AFQ.tasks.decorators" href="../decorators/index.html" />
     <link rel="prev" title="AFQ.tasks" href="../index.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -101,7 +102,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -125,8 +126,8 @@
       
     
     
-    <img src="../../../../../_static/logo.png" class="logo__image only-light" alt="AFQ 3.4 documentation - Home"/>
-    <img src="../../../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="AFQ 3.4 documentation - Home"/>
+    <img src="../../../../../_static/logo.png" class="logo__image only-light" alt="AFQ 3.4.1 documentation - Home"/>
+    <img src="../../../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="AFQ 3.4.1 documentation - Home"/>
   
   
 </a></div>
@@ -205,14 +206,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -247,7 +248,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -261,7 +262,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -332,14 +333,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -509,7 +510,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../../../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -597,7 +598,7 @@
 <tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_fit" title="AFQ.tasks.data.dki_fit"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_fit</span></code></a>(dki_params, gtab)</p></td>
 <td><p>DKI DiffusionKurtosisFit object</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_params" title="AFQ.tasks.data.dki_params"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_params</span></code></a>(brain_mask, gtab, data, citations)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_params" title="AFQ.tasks.data.dki_params"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_params</span></code></a>(brain_mask, gtab, data, citations, ...[, ...])</p></td>
 <td><p>full path to a nifti file containing</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.msdki_fit" title="AFQ.tasks.data.msdki_fit"><code class="xref py py-obj docutils literal notranslate"><span class="pre">msdki_fit</span></code></a>(msdki_params, gtab)</p></td>
@@ -708,40 +709,43 @@
 <tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_mk" title="AFQ.tasks.data.dki_mk"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_mk</span></code></a>(dki_tf)</p></td>
 <td><p>full path to a nifti file containing</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_kfa" title="AFQ.tasks.data.dki_kfa"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_kfa</span></code></a>(dki_tf)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_mkt" title="AFQ.tasks.data.dki_mkt"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_mkt</span></code></a>(dki_tf)</p></td>
 <td><p>full path to a nifti file containing</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_cl" title="AFQ.tasks.data.dki_cl"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_cl</span></code></a>(dki_tf)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_kfa" title="AFQ.tasks.data.dki_kfa"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_kfa</span></code></a>(dki_tf)</p></td>
 <td><p>full path to a nifti file containing</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_cp" title="AFQ.tasks.data.dki_cp"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_cp</span></code></a>(dki_tf)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_cl" title="AFQ.tasks.data.dki_cl"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_cl</span></code></a>(dki_tf)</p></td>
 <td><p>full path to a nifti file containing</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_cs" title="AFQ.tasks.data.dki_cs"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_cs</span></code></a>(dki_tf)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_cp" title="AFQ.tasks.data.dki_cp"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_cp</span></code></a>(dki_tf)</p></td>
 <td><p>full path to a nifti file containing</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_ga" title="AFQ.tasks.data.dki_ga"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_ga</span></code></a>(dki_tf)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_cs" title="AFQ.tasks.data.dki_cs"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_cs</span></code></a>(dki_tf)</p></td>
 <td><p>full path to a nifti file containing</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_rd" title="AFQ.tasks.data.dki_rd"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_rd</span></code></a>(dki_tf)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_ga" title="AFQ.tasks.data.dki_ga"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_ga</span></code></a>(dki_tf)</p></td>
 <td><p>full path to a nifti file containing</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_ad" title="AFQ.tasks.data.dki_ad"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_ad</span></code></a>(dki_tf)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_rd" title="AFQ.tasks.data.dki_rd"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_rd</span></code></a>(dki_tf)</p></td>
 <td><p>full path to a nifti file containing</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_rk" title="AFQ.tasks.data.dki_rk"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_rk</span></code></a>(dki_tf)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_ad" title="AFQ.tasks.data.dki_ad"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_ad</span></code></a>(dki_tf)</p></td>
 <td><p>full path to a nifti file containing</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_ak" title="AFQ.tasks.data.dki_ak"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_ak</span></code></a>(dki_tf)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_rk" title="AFQ.tasks.data.dki_rk"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_rk</span></code></a>(dki_tf)</p></td>
 <td><p>full path to a nifti file containing</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.brain_mask" title="AFQ.tasks.data.brain_mask"><code class="xref py py-obj docutils literal notranslate"><span class="pre">brain_mask</span></code></a>(structural_imap, b0)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.dki_ak" title="AFQ.tasks.data.dki_ak"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dki_ak</span></code></a>(dki_tf)</p></td>
+<td><p>full path to a nifti file containing</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.brain_mask" title="AFQ.tasks.data.brain_mask"><code class="xref py py-obj docutils literal notranslate"><span class="pre">brain_mask</span></code></a>(structural_imap, b0)</p></td>
 <td><p>full path to a nifti file containing the brain mask</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.get_bundle_dict" title="AFQ.tasks.data.get_bundle_dict"><code class="xref py py-obj docutils literal notranslate"><span class="pre">get_bundle_dict</span></code></a>(b0, citations[, bundle_info, ...])</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.get_bundle_dict" title="AFQ.tasks.data.get_bundle_dict"><code class="xref py py-obj docutils literal notranslate"><span class="pre">get_bundle_dict</span></code></a>(b0, citations[, bundle_info, ...])</p></td>
 <td><p>Dictionary defining the different bundles to be segmented,</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#AFQ.tasks.data.get_data_plan" title="AFQ.tasks.data.get_data_plan"><code class="xref py py-obj docutils literal notranslate"><span class="pre">get_data_plan</span></code></a>(kwargs)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#AFQ.tasks.data.get_data_plan" title="AFQ.tasks.data.get_data_plan"><code class="xref py py-obj docutils literal notranslate"><span class="pre">get_data_plan</span></code></a>(kwargs)</p></td>
 <td><p></p></td>
 </tr>
 </tbody>
@@ -802,15 +806,14 @@ Default: 50</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="AFQ.tasks.data.t1w_over_b0">
-<span class="sig-prename descclassname"><span class="pre">AFQ.tasks.data.</span></span><span class="sig-name descname"><span class="pre">t1w_over_b0</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">structural_imap</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">citations</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">min_b0_for_r1_approximation</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.01</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/tasks/data.html#t1w_over_b0"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.tasks.data.t1w_over_b0" title="Link to this definition">#</a></dt>
+<span class="sig-prename descclassname"><span class="pre">AFQ.tasks.data.</span></span><span class="sig-name descname"><span class="pre">t1w_over_b0</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">structural_imap</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">citations</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">min_b0_for_r1_approximation</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.05</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/tasks/data.html#t1w_over_b0"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.tasks.data.t1w_over_b0" title="Link to this definition">#</a></dt>
 <dd><p>full path to a nifti file containing the T1w over mean b0
 which is a proxy for R1 <a class="reference internal" href="#rf2229f7a2e07-1" id="id1">[1]</a></p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><dl class="simple">
-<dt><strong>min_b0_for_r1_approximation</strong><span class="classifier">float, optional</span></dt><dd><p>The minimum value of b0 to consider when doing the division.
-This is to avoid dividing by small numbers.
-Default: 1e-2</p>
+<dt><strong>min_b0_for_r1_approximation</strong><span class="classifier">float, optional</span></dt><dd><p>The minimum value of b0 to consider.
+Default: 1.05</p>
 </dd>
 </dl>
 </dd>
@@ -834,8 +837,7 @@ which is a proxy for R1 <a class="reference internal" href="#r14588a3dab63-1" id
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><dl class="simple">
-<dt><strong>min_b0_for_logr1_approximation</strong><span class="classifier">float, optional</span></dt><dd><p>The minimum value of b0 to consider when doing the division.
-This is to avoid dividing by small numbers.
+<dt><strong>min_b0_for_logr1_approximation</strong><span class="classifier">float, optional</span></dt><dd><p>The minimum value of b0 to consider.
 Default: 1.05</p>
 </dd>
 </dl>
@@ -907,9 +909,37 @@ for the free-water DTI fit.</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="AFQ.tasks.data.dki_params">
-<span class="sig-prename descclassname"><span class="pre">AFQ.tasks.data.</span></span><span class="sig-name descname"><span class="pre">dki_params</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">brain_mask</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gtab</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">data</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">citations</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/tasks/data.html#dki_params"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.tasks.data.dki_params" title="Link to this definition">#</a></dt>
+<span class="sig-prename descclassname"><span class="pre">AFQ.tasks.data.</span></span><span class="sig-name descname"><span class="pre">dki_params</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">brain_mask</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gtab</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">data</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">citations</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">structural_imap</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_robust</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_mkcurve</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/tasks/data.html#dki_params"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.tasks.data.dki_params" title="Link to this definition">#</a></dt>
 <dd><p>full path to a nifti file containing
 parameters for the DKI fit, s0 values of DKI fit</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><dl class="simple">
+<dt><strong>use_robust</strong><span class="classifier">bool, optional</span></dt><dd><p>Whether to use robust fitting when doing dki <a class="reference internal" href="#ra4589bfef6ad-1" id="id5">[1]</a>.
+Default: False</p>
+</dd>
+<dt><strong>use_mkcurve</strong><span class="classifier">bool, optional</span></dt><dd><p>Whether to correct implausible voxels with MK-Curve <a class="reference internal" href="#ra4589bfef6ad-2" id="id6">[2]</a>
+before fitting DKI. Default: False</p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p class="rubric">References</p>
+<div role="list" class="citation-list">
+<div class="citation" id="ra4589bfef6ad-1" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">1</a><span class="fn-bracket">]</span></span>
+<p>Coveney S, Afzali M, Mueller L, Teh I, Szczepankiewicz F,
+Jones DK, Schneider JE. Robust constrained weighted least squares
+for in vivo human cardiac diffusion kurtosis imaging.
+Magn Reson Med. 2026 Jan;95(1):220-233. doi: 10.1002/mrm.70037.</p>
+</div>
+<div class="citation" id="ra4589bfef6ad-2" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id6">2</a><span class="fn-bracket">]</span></span>
+<p>Zhang F, Ning L, O’Donnell LJ, Pasternak O. MK-curve -
+Characterizing the relation between mean kurtosis and alterations
+in the diffusion MRI signal. NeuroImage 196 (2019): 68-80.</p>
+</div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -968,7 +998,7 @@ fODF is assumed to be zero.  Ideally, tau should be set to
 zero. However, to improve the stability of the algorithm, tau is
 set to tau*100 percent of the mean fODF amplitude (here, 10 percent
 by default)
-(see <a class="reference internal" href="#r528d7c93b1c5-1" id="id5">[1]</a>).
+(see <a class="reference internal" href="#r528d7c93b1c5-1" id="id9">[1]</a>).
 Default: 0.1</p>
 </dd>
 <dt><strong>csd_fa_thr</strong><span class="classifier">float, optional.</span></dt><dd><p>The threshold on the FA used to calculate the single shell auto
@@ -981,7 +1011,7 @@ Default: 0.7</p>
 <p class="rubric">References</p>
 <div role="list" class="citation-list">
 <div class="citation" id="r528d7c93b1c5-1" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">1</a><span class="fn-bracket">]</span></span>
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id9">1</a><span class="fn-bracket">]</span></span>
 <p>Tournier, J.D., et al. NeuroImage 2007. Robust determination of
 the fibre orientation distribution in diffusion MRI:
 Non-negativity constrained super-resolved spherical
@@ -1332,6 +1362,13 @@ the DKI mean kurtosis file</p>
 </dd></dl>
 
 <dl class="py function">
+<dt class="sig sig-object py" id="AFQ.tasks.data.dki_mkt">
+<span class="sig-prename descclassname"><span class="pre">AFQ.tasks.data.</span></span><span class="sig-name descname"><span class="pre">dki_mkt</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dki_tf</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/tasks/data.html#dki_mkt"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.tasks.data.dki_mkt" title="Link to this definition">#</a></dt>
+<dd><p>full path to a nifti file containing
+the DKI mean kurtosis tensor file</p>
+</dd></dl>
+
+<dl class="py function">
 <dt class="sig sig-object py" id="AFQ.tasks.data.dki_kfa">
 <span class="sig-prename descclassname"><span class="pre">AFQ.tasks.data.</span></span><span class="sig-name descname"><span class="pre">dki_kfa</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dki_tf</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../../../../_modules/AFQ/tasks/data.html#dki_kfa"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#AFQ.tasks.data.dki_kfa" title="Link to this definition">#</a></dt>
 <dd><p>full path to a nifti file containing
@@ -1485,7 +1522,7 @@ Default: “mni”</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1550,6 +1587,7 @@ Default: “mni”</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.tasks.data.dki_md"><code class="docutils literal notranslate"><span class="pre">dki_md()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.tasks.data.dki_awf"><code class="docutils literal notranslate"><span class="pre">dki_awf()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.tasks.data.dki_mk"><code class="docutils literal notranslate"><span class="pre">dki_mk()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.tasks.data.dki_mkt"><code class="docutils literal notranslate"><span class="pre">dki_mkt()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.tasks.data.dki_kfa"><code class="docutils literal notranslate"><span class="pre">dki_kfa()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.tasks.data.dki_cl"><code class="docutils literal notranslate"><span class="pre">dki_cl()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#AFQ.tasks.data.dki_cp"><code class="docutils literal notranslate"><span class="pre">dki_cp()</span></code></a></li>
@@ -1605,8 +1643,8 @@ Default: “mni”</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../../../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0"></script>
-<script defer src="../../../../../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0"></script>
+  <script defer src="../../../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
 
   <footer class="bd-footer">
@@ -1627,7 +1665,7 @@ Default: “mni”</p>
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.2.0.
   </p>
 </div>
       
