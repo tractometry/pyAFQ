@@ -1,3 +1,17 @@
+3.4.1 (December 15, 2026)
+=========================
+Moves default templates to be downloaded from Github instead of Figshare.
+Adds support for QSIprep mappings, improves the DKI model,
+allows FireANTsMap GPU registration, and other fixes.
+  * [ENH] Support for QSIprep mappings (#227)
+  * [ENH] switch back to dki as default, use better fit (#224)
+  * [FIX] move default AFQ and babyAFQ templates to Github (#237)
+  * [ENH] Add optional FireANTsMap GPU registration backend (#231)
+  * [ENH] Use better optimized synthseg models, hosted on github (#236)
+  *  (#234)
+  * [ENH] control outline in fury (#229)
+  * [FIX] afq browser fix when working with missing bundles (#228)
+
 3.4 (October 06, 2026)
 ======================
 Fixes problem where, in some custom ROIs, holes or disconnected components 
