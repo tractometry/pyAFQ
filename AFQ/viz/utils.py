@@ -600,7 +600,8 @@ def tract_generator(
         if bundle is None:
             # No selection: visualize all of them:
             streamlines = seg_sft.sft.streamlines
-            for bundle_name in tqdm(sorted(seg_sft.bundle_names)):
+            # Sort by the displayed name, so that the legend is alphabetical
+            for bundle_name in tqdm(sorted(seg_sft.bundle_names, key=display_string)):
                 idx = seg_sft.get_bundle_idxs(bundle_name)
                 if len(idx) == 0:
                     continue
